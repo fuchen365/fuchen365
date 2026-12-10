@@ -20,7 +20,7 @@
 
 ---
 
-## 📦 红米 Note 11 Pro ROM（13）
+## 📦 红米 Note 11 Pro ROM（15）
 
 > 红米 Note 11 Pro 可用的类原生 ROM、自定义内核与相关移植资源。
 
@@ -56,11 +56,13 @@
 |---|---|---|
 | **[android_kernel_xiaomi_pissarro-hydrogen](https://github.com/pissarro-development/android_kernel_xiaomi_pissarro-hydrogen)**<br>👤 [pissarro-development](https://github.com/pissarro-development) | Hydrogen Kernel 在 pissarro（MT6877）上的内核源码，与下面的 Releases 发布页配套。<br><sub>内核源码 · Hydrogen · 天玑920 · 配套发布</sub> | [Releases](https://github.com/pissarro-development/android_kernel_xiaomi_pissarro-hydrogen/releases)<br>🕒 2026-11-08 |
 
-### 自研实验系统（非安卓）
+### 优秀项目推荐
 
 | 项目 | 介绍 · 特点 | 发行 · 更新 |
 |---|---|---|
-| **[ArkOS](https://github.com/ArkUI-Project/ArkOS)**<br>👤 [ArkUI-Project](https://github.com/ArkUI-Project) | ArkOS 是一个完全自研的实验操作系统：用 C 语言写了 x86-64 内核、Ring3 图形桌面、存储/输入/网络栈，不使用 Linux 内核，通过 QEMU 启动。它跟安卓手机 ROM 没有关系，是纯技术实验。<br><sub>自研内核 · 非 Linux · 实验 OS · x86-64 · QEMU 运行</sub> | [Releases](https://github.com/ArkUI-Project/ArkOS/releases)<br>🕒 2026-10-06 |
+| **[AviumUI](https://github.com/AviumUI/android_manifests)**<br>👤 [AviumUI](https://github.com/AviumUI) | AviumUI 的主仓库（manifests）。AviumUI 是一个国内发起、基于 LineageOS 的定制 ROM，理念是美观界面、原汁原味、强化功能：状态栏歌词、黑胶唱片锁屏、万象时钟、景深壁纸、NFC 无感支付、气泡小窗等特性，吸取各家 ROM 之长又自成风格。<br><sub>类原生 ROM · 基于 LineageOS · 国行定制 · 状态栏歌词 · 气泡小窗</sub> | [Releases](https://github.com/AviumUI/android_manifests/releases)<br>🕒 2026-12-10 |
+| **[uwuAOSP](https://github.com/uwuAOSP/platform_manifests)**<br>👤 [uwuAOSP](https://github.com/uwuAOSP) | uwuAOSP 的主仓库（manifests）。uwuAOSP 是一个基于 AOSP 的类原生 ROM，主打面向国内使用习惯的本地化适配——在本地化输入法、语音唤醒、国行传感器校准和国内应用兼容性上做了修正，在保持原生体验的同时补上纯净 AOSP 在本地化上的断层。<br><sub>类原生 ROM · 国行本地化 · AOSP · 持续更新 · manifests</sub> | [Releases](https://github.com/uwuAOSP/platform_manifests/releases)<br>🕒 2026-12-09 |
+| **[ArkOS](https://github.com/ArkUI-Project/ArkOS)**<br>👤 [ArkUI-Project](https://github.com/ArkUI-Project) | ArkOS 是一个用 C 语言从零编写的操作系统：包含 x86-64 内核、Ring3 图形桌面、存储/输入/网络栈，不依赖 Linux 内核，通过 QEMU 启动运行。<br><sub>自研内核 · 非 Linux · x86-64 · QEMU 运行</sub> | [Releases](https://github.com/ArkUI-Project/ArkOS/releases)<br>🕒 2026-10-06 |
 
 ---
 
