@@ -2,9 +2,9 @@
 
 # fuchen365 GitHub Recommendation
 
-**我在 GitHub 上搜索并发现的精品开源项目合集**
+**值得收藏的精品开源项目**
 
-从红米 Note 11 Pro 的 ROM、内核，到日常实用的开源 App，再到 root 模块 —— 都是我自己在 GitHub 上搜索、筛选、发现的精品项目，逐个核实用途、精细分类、写清楚每一个是干什么的。
+一份给玩机朋友的开源项目清单：红米 Note 11 Pro 能刷的 ROM 和内核、好用的开源 App、Root 与 Magisk / KernelSU 模块。按用途分好类，每个都写清楚能干什么、有什么特点，方便按需取用。
 
 [![可刷ROM](https://img.shields.io/badge/可刷ROM-5-ff7b72?style=for-the-badge)](https://github.com/fuchen365/fuchen365.github.io)
 [![APP](https://img.shields.io/badge/APP-61-3fb950?style=for-the-badge)](https://github.com/fuchen365/fuchen365.github.io)
@@ -20,23 +20,28 @@
 
 ---
 
-> 排序规则：**仍在更新**、未归档的项目优先；已归档（只读）项目排在各区末尾并标注 🔴 与最后更新日期。
+> 仍在更新、未归档的项目排在前面；已归档（只读）项目排在末尾并标注 🔴 与最后更新日期。
 
 ## 📦 红米 Note 11 Pro ROM（18）
 
-> 真正能下载刷入的 ROM 只有 5 个（加上主推开发者的 2 个内核合成主推组）；其他 ROM/内核、编译素材、Recovery 各自单独归类。
+> 真正能下载刷入的 ROM 是 5 个，连同开发者随附的内核放在一组；内核源码仓库（发行里没有刷机包）、其他 ROM、设备树/vendor、Recovery 各归各类。
 
 ### ★ 主推 · pissarro-development（ROM + 内核）
 
 | 项目 | 介绍 | 特点 |
 |---|---|---|
-| ★主推1 **[PixelOS-Releases](https://github.com/pissarro-development/PixelOS-Releases)** · 👤[pissarro-development](https://github.com/pissarro-development) · 🕒更新 2026-12-08 | 你在用的这套系统：PixelOS 在红米 Note 11 Pro（pissarro）上的非官方构建与发布页，含 Releases 下载、问题追踪和 Telegram 推送频道。PixelOS 是"AOSP + 谷歌应用 + Pixel 特性"的类原生 ROM，主打接近原生 Pixel 的体验。 | 类原生 ROM · Pixel 风格 · 内置 GApps · 非官方构建 · 持续更新 |
-| ★主推2 **[LineageOS-Releases](https://github.com/pissarro-development/LineageOS-Releases)** · 👤[pissarro-development](https://github.com/pissarro-development) · 🕒更新 2026-12-08 | 老牌类原生 ROM LineageOS 在 pissarro 上的非官方构建发布页。LineageOS 是公认最纯净、最稳定的类原生系统之一，默认不带谷歌服务，隐私友好、更新周期长。 | 类原生 ROM · 纯净无 GApps · 稳定 · 隐私友好 · 非官方构建 |
-| ★主推3 **[crDroid-Releases](https://github.com/pissarro-development/crDroid-Releases)** · 👤[pissarro-development](https://github.com/pissarro-development) · 🕒更新 2026-12-08 | 功能丰富的类原生 ROM crDroid 在 pissarro 上的非官方构建发布页。crDroid 在 LineageOS 基础上加入大量自定义选项，主打高度可定制与性能调校。 | 类原生 ROM · 高度可定制 · 内置 GApps · 性能调校 · 非官方构建 |
-| **[HydrogenKernel-Releases](https://github.com/pissarro-development/HydrogenKernel-Releases)** · 👤[pissarro-development](https://github.com/pissarro-development) · 🕒更新 2026-12-08 | Hydrogen Kernel 在 pissarro 上的编译发布页。Hydrogen 是这台机子上较活跃的自定义内核，常用来配合 root / KSU。 | 自定义内核 · Hydrogen · 编译发布 · root 友好 |
-| **[BlissROM-Releases](https://github.com/pissarro-development/BlissROM-Releases)** · 👤[pissarro-development](https://github.com/pissarro-development) · 🕒更新 2026-12-08 | BlissROM 在 pissarro 上的非官方构建发布页。BlissROM 以流畅动画、主题自定义和独特交互细节著称的类原生 ROM。 | 类原生 ROM · 主题自定义 · 动画流畅 · 非官方构建 |
+| **[PixelOS-Releases](https://github.com/pissarro-development/PixelOS-Releases)** · 👤[z3rokwq](https://github.com/z3rokwq) · 🕒更新 2026-12-08 | 由 z3rokwq 维护的 PixelOS 红米 Note 11 Pro（pissarro）非官方构建发布页，含 Releases 下载、问题追踪和 Telegram 推送。PixelOS 是"AOSP + 谷歌应用 + Pixel 特性"的类原生 ROM，主打接近原生 Pixel 的体验。 | 类原生 ROM · Pixel 风格 · 内置 GApps · 非官方构建 · 持续更新 |
+| **[LineageOS-Releases](https://github.com/pissarro-development/LineageOS-Releases)** · 👤[z3rokwq](https://github.com/z3rokwq) · 🕒更新 2026-12-08 | 由 z3rokwq 维护的老牌类原生 ROM LineageOS 在 pissarro 上的非官方构建发布页。LineageOS 是公认最纯净、最稳定的类原生系统之一，默认不带谷歌服务，隐私友好、更新周期长。 | 类原生 ROM · 纯净无 GApps · 稳定 · 隐私友好 · 非官方构建 |
+| **[crDroid-Releases](https://github.com/pissarro-development/crDroid-Releases)** · 👤[z3rokwq](https://github.com/z3rokwq) · 🕒更新 2026-12-08 | 由 z3rokwq 维护的功能丰富类原生 ROM crDroid 在 pissarro 上的非官方构建发布页。crDroid 在 LineageOS 基础上加入大量自定义选项，主打高度可定制与性能调校。 | 类原生 ROM · 高度可定制 · 内置 GApps · 性能调校 · 非官方构建 |
+| **[HydrogenKernel-Releases](https://github.com/pissarro-development/HydrogenKernel-Releases)** · 👤[z3rokwq](https://github.com/z3rokwq) · 🕒更新 2026-12-08 | 由 z3rokwq 维护的 Hydrogen Kernel 在 pissarro 上的编译发布页。Hydrogen 是这台机子上较活跃的自定义内核，常用来配合 root / KSU。 | 自定义内核 · Hydrogen · 编译发布 · root 友好 |
+| **[BlissROM-Releases](https://github.com/pissarro-development/BlissROM-Releases)** · 👤[z3rokwq](https://github.com/z3rokwq) · 🕒更新 2026-12-08 | 由 z3rokwq 维护的 BlissROM 在 pissarro 上的非官方构建发布页。BlissROM 以流畅动画、主题自定义和独特交互细节著称的类原生 ROM。 | 类原生 ROM · 主题自定义 · 动画流畅 · 非官方构建 |
+| **[AxionOS-Releases](https://github.com/pissarro-development/AxionOS-Releases)** · 👤[z3rokwq](https://github.com/z3rokwq) · 🕒更新 2026-12-08 | 由 z3rokwq 维护的 AxionOS 在 pissarro 上的非官方构建发布页。AxionOS 是一个较新的类原生 ROM，主打干净、流畅与现代 Material 设计。 | 类原生 ROM · Material 设计 · 轻快 · 非官方构建 |
+
+### 发行为空 · 仅源码仓库（无可刷包）
+
+| 项目 | 介绍 | 特点 |
+|---|---|---|
 | **[android_kernel_xiaomi_pissarro-hydrogen](https://github.com/pissarro-development/android_kernel_xiaomi_pissarro-hydrogen)** · 👤[pissarro-development](https://github.com/pissarro-development) · 🕒更新 2026-11-08 | Hydrogen Kernel 在 pissarro（MT6877）上的内核源码，与下面的 Releases 发布页配套。 | 内核源码 · Hydrogen · 天玑920 · 配套发布 |
-| **[AxionOS-Releases](https://github.com/pissarro-development/AxionOS-Releases)** · 👤[pissarro-development](https://github.com/pissarro-development) · 🕒更新 2026-12-08 | AxionOS 在 pissarro 上的非官方构建发布页。AxionOS 是一个较新的类原生 ROM，主打干净、流畅与现代 Material 设计。 | 类原生 ROM · Material 设计 · 轻快 · 非官方构建 |
 
 ### 其他开发者的 ROM / 内核
 
@@ -73,14 +78,14 @@
 
 ## 📱 收集的 APPS（61）
 
-> 日常实用的开源 App，工具类优先、仍在更新的排前，逐个写清楚用途和特点。
+> 按用途分成二十多类：输入法、工具、通讯、图库、音乐、天气等，每个都写清楚能干什么、有什么特点。
 
 ### 输入法
 
 | 项目 | 介绍 | 特点 |
 |---|---|---|
-| ★主推1 **[SimeApp](https://github.com/Ismantic/SimeApp)** · 👤[Ismantic](https://github.com/Ismantic) · 🕒更新 2026-08-17 | 【主推】是语输入法的 Android / macOS / Fcitx5 前端应用。全拼、简拼、混拼、九宫格、手写输入全支持，本地 GRU 整句排序器和手写识别模型完全离线运行，不联网也能用，准确率自评媲美微信/豆包输入法。 | 主推 · 端上输入法 · 全拼/九宫格 · 手写键盘 · 完全离线 · 准确率媲美商业 |
-| ★主推2 **[Sime](https://github.com/Ismantic/Sime)** · 👤[Ismantic](https://github.com/Ismantic) · 🕒更新 2026-08-17 | 【主推】是语输入法引擎（SimeApp 的核心）：C++20 编写的本地中文输入引擎，含解码器、词典、语言模型与训练流水线。支持中英混合整句解码、上下文联想、用户学习、繁简转换，mmap 加载模型，完全端上运行。 | 主推 · C++20 引擎 · 端上推理 · 中英混输 · 用户学习 · 开源模型 |
+| **[SimeApp](https://github.com/Ismantic/SimeApp)** · 👤[Ismantic](https://github.com/Ismantic) · 🕒更新 2026-08-17 | 【主推】是语输入法的 Android / macOS / Fcitx5 前端应用。全拼、简拼、混拼、九宫格、手写输入全支持，本地 GRU 整句排序器和手写识别模型完全离线运行，不联网也能用，准确率自评媲美微信/豆包输入法。 | 主推 · 端上输入法 · 全拼/九宫格 · 手写键盘 · 完全离线 · 准确率媲美商业 |
+| **[Sime](https://github.com/Ismantic/Sime)** · 👤[Ismantic](https://github.com/Ismantic) · 🕒更新 2026-08-17 | 【主推】是语输入法引擎（SimeApp 的核心）：C++20 编写的本地中文输入引擎，含解码器、词典、语言模型与训练流水线。支持中英混合整句解码、上下文联想、用户学习、繁简转换，mmap 加载模型，完全端上运行。 | 主推 · C++20 引擎 · 端上推理 · 中英混输 · 用户学习 · 开源模型 |
 | **[Keyboard](https://github.com/FossifyOrg/Keyboard)** · 👤[FossifyOrg](https://github.com/FossifyOrg) · [F-Droid](https://f-droid.org/packages/org.fossify.keyboard/) · 🕒更新 2026-12-09 | Fossify 系列的输入法，可轻松插入各种文本、特殊字符和数字。完全离线、无网络权限，隐私友好，是 Gboard 的轻量开源替代。 | F-Droid · 完全离线 · 无网络权限 · 隐私友好 · Gboard 替代 |
 
 ### APK 安装器
@@ -96,7 +101,6 @@
 | **[LibChecker](https://github.com/LibChecker/LibChecker)** · 👤[LibChecker](https://github.com/LibChecker) · [F-Droid](https://f-droid.org/packages/com.absinthe.libchecker/) · 🕒更新 2026-12-10 | 查看设备里每个 App 用了哪些原生库（.so）的工具：分析已装应用、APK、分包，展示库匹配规则、签名信息、权限、组件和版本变化。查隐私 SDK、看库依赖必备。 | F-Droid · 库分析 · APK  inspection · 签名信息 · 隐私审计 |
 | **[ObtainX](https://github.com/bikram-agarwal/ObtainX)** · 👤[bikram-agarwal](https://github.com/bikram-agarwal) · [F-Droid](https://f-droid.org/packages/dev.bikram.obtainx/) · 🕒更新 2026-12-09 | ObtainX 是 Obtainium 的现代强化分支：Material 3 Expressive 界面，直接从 GitHub/F-Droid 等源更新应用，免商店装 App 的利器，带大量高级工具。 | F-Droid · 应用更新器 · Obtainium 分支 · Material 3 · 免商店 |
 | **[ActivityManager](https://github.com/sdex/ActivityManager)** · 👤[sdex](https://github.com/sdex) · [F-Droid](https://f-droid.org/packages/com.activitymanager/) · 🕒更新 2026-12-10 | 隐藏 Activity 启动器：发现已安装应用的所有 Activity 并启动它们，可为任意 Activity 创建自定义快捷方式和图标，还能用 Intent Builder 启动任意 Intent。配合 root 或 Shizuku 可启动未导出的 Activity。 | F-Droid · Activity 启动器 · 快捷方式 · Intent 构建 · root/Shizuku |
-| **[Modern-Apps](https://github.com/vayun-mathur/Modern-Apps)** · 👤[vayun-mathur](https://github.com/vayun-mathur) · [F-Droid](https://f-droid.org/packages/com.vayunmathur.appstore/) · 🕒更新 2026-12-09 | Modern Apps：一套 100% 开源的 App 集合，目标是用现代技术（Jetpack Compose、Material 3 You）复刻 Apple/Google 封闭生态的整体体验，代码易读、适合新手学习。 | F-Droid · 开源应用集 · Material 3 You · Compose · 生态替代 |
 
 ### GitHub 工具
 
@@ -211,14 +215,20 @@
 | **[OpenVitals](https://github.com/Hale-MTU/OpenVitals)** · 👤[Hale-MTU](https://github.com/Hale-MTU) · 🕒更新 2026-12-07 | 隐私优先的健康数据面板：本地读取/记录 Health Connect 数据，查看活动、恢复与就绪度指标，默认只读，无需账号，全本地处理。 | 健康数据 · Health Connect · 隐私优先 · 本地运行 · 无账号 |
 | **[SleepGuard](https://github.com/OlafDrechsler/SleepGuard)** · 👤[OlafDrechsler](https://github.com/OlafDrechsler) · 🕒更新 2026-11-25 | 睡前防沉迷工具：看视频/听音频睡着后，屏幕出现红点让你定时确认清醒，不点就自动锁屏，避免整夜耗电和丢失播放进度；也支持纯睡眠定时器。 | 睡眠定时 · 防沉迷 · 自动锁屏 · 省电 · 开源 |
 
-### 图库与图片处理
+### 图库主推
 
 | 项目 | 介绍 | 特点 |
 |---|---|---|
+| **[PickPic](https://github.com/1Beyond1/PickPic)** · 👤[1Beyond1](https://github.com/1Beyond1) · 🕒更新 2026-11-26 | PickPic：离线优先的本地照片/视频整理工具，逐张决定保留、跳过或加入待删除队列，设备端完成模糊检测、相似照片对比和图像分类，整理进度在本地安全记录，支持浅色/深色界面。照片多又懒得手动清理时很实用。 | 图库推荐 · 离线优先 · 照片整理 · 端上 AI 分析 · 相似去重 · 本地加密记录 |
+| **[Modern-Apps](https://github.com/vayun-mathur/Modern-Apps)** · 👤[vayun-mathur](https://github.com/vayun-mathur) · [F-Droid](https://f-droid.org/packages/com.vayunmathur.appstore/) · 🕒更新 2026-12-09 | MA Photos：Modern Apps 开源套件里的相册应用，Material You 风格的图库。可调网格浏览，自带非破坏性编辑器（曲线 / HSL / 色阶 / 修图 / 液化 / 图层），以图搜图、按人物归类、文字搜图全部端侧完成，还有地图浏览、指纹加密私密相册和桌面小组件，F-Droid 可直接安装。同套件还有 MA 系列的邮件、音乐、地图等应用。 | F-Droid · 图库推荐 · Material You · 端侧 AI 搜图 · 完整编辑器 · 私密相册 |
 | **[Gallery](https://github.com/FossifyOrg/Gallery)** · 👤[FossifyOrg](https://github.com/FossifyOrg) · 🕒更新 2026-12-08 | Fossify 图库：无广告、无多余权限的照片和视频浏览器，内置裁剪、旋转、绘制、滤镜等编辑功能，隐私优先，可完全离线使用。 | F-Droid · 图库相册 · 隐私优先 · 无广告 · 图片编辑 · 离线可用 |
 | **[ReFra](https://github.com/IacobIonut01/ReFra)** · 👤[IacobIonut01](https://github.com/IacobIonut01) · [F-Droid](https://f-droid.org/packages/com.dot.gallery/) · 🕒更新 2026-12-09 | 用 Jetpack Compose 编写的现代 Android 图库，目标是做"大家想要的图库"，纯 FOSS 开源，无追踪。 | F-Droid · 图库相册 · Jetpack Compose · FOSS 开源 · 无追踪 |
-| **[PickPic](https://github.com/1Beyond1/PickPic)** · 👤[1Beyond1](https://github.com/1Beyond1) · 🕒更新 2026-11-26 | 离线优先的本地照片/视频整理工具：逐张决定保留、跳过或加入待删除队列，设备端完成模糊检测、相似照片对比和图像分类，整理进度本地安全记录。 | 离线优先 · 照片整理 · 端上 AI 分析 · 相似去重 · 本地加密记录 |
 | **[polang](https://github.com/littleseven/polang)** · 👤[littleseven](https://github.com/littleseven) · 🕒更新 2026-12-05 | PoLang（破浪相册）：AI Agent 驱动的智能相册，用自然语言对话调度搜索/编辑/抠图/证件照/打标。MobileCLIP 语义搜索、以图搜图、人脸图谱全端侧，自研 OpenGL ES 美颜引擎。 | AI Agent 相册 · 端侧语义搜索 · 以图搜图 · 人脸识别 · 自研美颜引擎 |
+
+### GKUI 图库 / 图像工具
+
+| 项目 | 介绍 | 特点 |
+|---|---|---|
 | **[GKUIPhotos](https://github.com/gx-bangsong/GKUIPhotos)** · 👤[gx-bangsong](https://github.com/gx-bangsong) · 🕒更新 2026-12-10 | 基于 LineageOS Glimpse 改造的 GKUI 图库：在浏览播放之外加了照片编辑、证件照制作、图像工具箱、视频转 GIF、拼图、私密相册和证件夹。 | GKUI 移植 · 图库相册 · 证件照 · 私密相册 · GIF 编辑 |
 | **[GKUICanvas](https://github.com/gx-bangsong/GKUICanvas)** · 👤[gx-bangsong](https://github.com/gx-bangsong) · 🕒更新 2026-10-23 | 基于 LineageOS 图像编辑工具改造，作为 GKUI 相册配套的最新图像编辑器。 | GKUI 移植 · 图像编辑 · 相册配套 |
 
@@ -375,7 +385,7 @@
 
 <div align="center">
 
-**共 108 个开源项目 · 逐个核实整理于 2025-12**
+**共 108 个开源项目**
 
 <a href="https://fuchen365.github.io">🔗 访问收藏主页</a>
 
