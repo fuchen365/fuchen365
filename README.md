@@ -37,12 +37,6 @@
 | **[BlissROM-Releases](https://github.com/pissarro-development/BlissROM-Releases)** · 👤[z3rokwq](https://github.com/z3rokwq) · 🕒更新 2026-12-08 | 由 z3rokwq 维护的 BlissROM 在 pissarro 上的非官方构建发布页。BlissROM 以流畅动画、主题自定义和独特交互细节著称的类原生 ROM。 | 类原生 ROM · 主题自定义 · 动画流畅 · 非官方构建 |
 | **[AxionOS-Releases](https://github.com/pissarro-development/AxionOS-Releases)** · 👤[z3rokwq](https://github.com/z3rokwq) · 🕒更新 2026-12-08 | 由 z3rokwq 维护的 AxionOS 在 pissarro 上的非官方构建发布页。AxionOS 是一个较新的类原生 ROM，主打干净、流畅与现代 Material 设计。 | 类原生 ROM · Material 设计 · 轻快 · 非官方构建 |
 
-### 发行为空 · 仅源码仓库（无可刷包）
-
-| 项目 | 介绍 | 特点 |
-|---|---|---|
-| **[android_kernel_xiaomi_pissarro-hydrogen](https://github.com/pissarro-development/android_kernel_xiaomi_pissarro-hydrogen)** · 👤[pissarro-development](https://github.com/pissarro-development) · 🕒更新 2026-11-08 | Hydrogen Kernel 在 pissarro（MT6877）上的内核源码，与下面的 Releases 发布页配套。 | 内核源码 · Hydrogen · 天玑920 · 配套发布 |
-
 ### 其他开发者的 ROM / 内核
 
 | 项目 | 介绍 | 特点 |
@@ -51,16 +45,6 @@
 | **[kernel_xiaomi_pissarro](https://github.com/AbzRaider/kernel_xiaomi_pissarro)** · 👤[AbzRaider](https://github.com/AbzRaider) · 🕒更新 2024-08-30 | Azrael Kernel —— 针对 pissarro / pissarro-IN 的第三方自定义内核，主打性能优化与可调参数。 | 自定义内核 · 性能优化 · 可调参 · pissarro |
 | **[projectmaxos](https://github.com/sujithmax/projectmaxos)** · 👤[sujithmax](https://github.com/sujithmax) · 🕒更新 2026-11-01 | 基于小米 HyperOS 二次开发的 Project MaxOS 项目展示页（HTML），属于 ROM 实验/展示性质，不是可直接刷入的完整构建。 | HyperOS 衍生 · 实验项目 · 展示页 |
 | **[pissarro_kernel](https://github.com/sujithmax/pissarro_kernel)** · 👤[sujithmax](https://github.com/sujithmax) · 🕒更新 2026-08-03 | 另一位开发者维护的 pissarro 内核开发仓库，用于实验和编译自定义内核。 | 内核源码 · pissarro · 开发实验 |
-| 🔴已归档 **[kernel_xiaomi_mt6877](https://github.com/pissarro-dev/kernel_xiaomi_mt6877)** · 👤[pissarro-dev](https://github.com/pissarro-dev) · 🕒更新 2025-07-02 | pissarro（天玑 920 / mt6877）的内核源码仓库，是给这台机器编译各种自定义内核、打 KSU/SuSFS 补丁的基础。 | 内核源码 · 天玑920 · mt6877 · KSU 基础 |
-
-### 设备树 / vendor / OTA（ROM 编译素材）
-
-| 项目 | 介绍 | 特点 |
-|---|---|---|
-| 🔴已归档 **[OTA](https://github.com/pissarro-dev/OTA)** · 👤[pissarro-dev](https://github.com/pissarro-dev) · 🕒更新 2024-03-12 | pissarro 各 ROM 的 OTA 在线升级配置文件仓库，负责让系统检测到更新并推送。 | OTA 配置 · 在线升级 · 更新推送 |
-| 🔴已归档 **[device_xiaomi_pissarro](https://github.com/pissarro-dev/device_xiaomi_pissarro)** · 👤[pissarro-dev](https://github.com/pissarro-dev) · 🕒更新 2024-07-20 | pissarro 的 LineageOS 设备树（device tree）—— 编译 ROM 必需的设备配置文件，定义了分区、驱动、硬件参数等。 | 设备树 · LineageOS · ROM 编译必需 · pissarro |
-| 🔴已归档 **[vendor_xiaomi_pissarro](https://github.com/pissarro-dev/vendor_xiaomi_pissarro)** · 👤[pissarro-dev](https://github.com/pissarro-dev) · 🕒更新 2024-07-10 | pissarro 的厂商 vendor 专有文件配置，编译 ROM 时提供闭源驱动与 HAL。 | vendor 文件 · 专有驱动 · ROM 编译必需 |
-| 🔴已归档 **[vendor_xiaomi_miuicamera-pissarro](https://github.com/pissarro-dev/vendor_xiaomi_miuicamera-pissarro)** · 👤[pissarro-dev](https://github.com/pissarro-dev) · 🕒更新 2024-03-19 | 把小米 MIUI 相机（MiuiCamera）移植到 pissarro 类原生 ROM 的 vendor 配置，让原生系统上也能用成像更好的小米相机。 | 小米相机移植 · vendor 配置 · 成像增强 · 类原生可用 |
 
 ### Recovery 刷机环境
 
@@ -68,11 +52,27 @@
 |---|---|---|
 | **[recovery_device_xiaomi_pissarro](https://github.com/pjgowtham/recovery_device_xiaomi_pissarro)** · 👤[pjgowtham](https://github.com/pjgowtham) · 🕒更新 2022-02-02 | pissarro / Redmi Note 11 Pro 系列的 TWRP Recovery 设备树，用来编译第三方 Recovery（刷机、备份、救砖用）。 | TWRP · Recovery · 刷机必备 · 设备树 |
 
+### 发行为空 · 仅源码仓库（无可刷包）
+
+| 项目 | 介绍 | 特点 |
+|---|---|---|
+| **[android_kernel_xiaomi_pissarro-hydrogen](https://github.com/pissarro-development/android_kernel_xiaomi_pissarro-hydrogen)** · 👤[pissarro-development](https://github.com/pissarro-development) · 🕒更新 2026-11-08 | Hydrogen Kernel 在 pissarro（MT6877）上的内核源码，与下面的 Releases 发布页配套。 | 内核源码 · Hydrogen · 天玑920 · 配套发布 |
+
 ### 自研实验系统（非安卓）
 
 | 项目 | 介绍 | 特点 |
 |---|---|---|
 | **[ArkOS](https://github.com/ArkUI-Project/ArkOS)** · 👤[ArkUI-Project](https://github.com/ArkUI-Project) · 🕒更新 2026-10-06 | ArkOS 是一个完全自研的实验操作系统：用 C 语言写了 x86-64 内核、Ring3 图形桌面、存储/输入/网络栈，不使用 Linux 内核，通过 QEMU 启动。它跟安卓手机 ROM 没有关系，是纯技术实验。 | 自研内核 · 非 Linux · 实验 OS · x86-64 · QEMU 运行 |
+
+### 🔴 已归档 · 只读
+
+| 项目 | 介绍 | 特点 |
+|---|---|---|
+| 🔴已归档 **[OTA](https://github.com/pissarro-dev/OTA)** · 👤[pissarro-dev](https://github.com/pissarro-dev) · 🕒更新 2024-03-12 | pissarro 各 ROM 的 OTA 在线升级配置文件仓库，负责让系统检测到更新并推送。 | OTA 配置 · 在线升级 · 更新推送 |
+| 🔴已归档 **[device_xiaomi_pissarro](https://github.com/pissarro-dev/device_xiaomi_pissarro)** · 👤[pissarro-dev](https://github.com/pissarro-dev) · 🕒更新 2024-07-20 | pissarro 的 LineageOS 设备树（device tree）—— 编译 ROM 必需的设备配置文件，定义了分区、驱动、硬件参数等。 | 设备树 · LineageOS · ROM 编译必需 · pissarro |
+| 🔴已归档 **[kernel_xiaomi_mt6877](https://github.com/pissarro-dev/kernel_xiaomi_mt6877)** · 👤[pissarro-dev](https://github.com/pissarro-dev) · 🕒更新 2025-07-02 | pissarro（天玑 920 / mt6877）的内核源码仓库，是给这台机器编译各种自定义内核、打 KSU/SuSFS 补丁的基础。 | 内核源码 · 天玑920 · mt6877 · KSU 基础 |
+| 🔴已归档 **[vendor_xiaomi_pissarro](https://github.com/pissarro-dev/vendor_xiaomi_pissarro)** · 👤[pissarro-dev](https://github.com/pissarro-dev) · 🕒更新 2024-07-10 | pissarro 的厂商 vendor 专有文件配置，编译 ROM 时提供闭源驱动与 HAL。 | vendor 文件 · 专有驱动 · ROM 编译必需 |
+| 🔴已归档 **[vendor_xiaomi_miuicamera-pissarro](https://github.com/pissarro-dev/vendor_xiaomi_miuicamera-pissarro)** · 👤[pissarro-dev](https://github.com/pissarro-dev) · 🕒更新 2024-03-19 | 把小米 MIUI 相机（MiuiCamera）移植到 pissarro 类原生 ROM 的 vendor 配置，让原生系统上也能用成像更好的小米相机。 | 小米相机移植 · vendor 配置 · 成像增强 · 类原生可用 |
 
 ---
 
@@ -225,13 +225,6 @@
 | **[ReFra](https://github.com/IacobIonut01/ReFra)** · 👤[IacobIonut01](https://github.com/IacobIonut01) · [F-Droid](https://f-droid.org/packages/com.dot.gallery/) · 🕒更新 2026-12-09 | 用 Jetpack Compose 编写的现代 Android 图库，目标是做"大家想要的图库"，纯 FOSS 开源，无追踪。 | F-Droid · 图库相册 · Jetpack Compose · FOSS 开源 · 无追踪 |
 | **[polang](https://github.com/littleseven/polang)** · 👤[littleseven](https://github.com/littleseven) · 🕒更新 2026-12-05 | PoLang（破浪相册）：AI Agent 驱动的智能相册，用自然语言对话调度搜索/编辑/抠图/证件照/打标。MobileCLIP 语义搜索、以图搜图、人脸图谱全端侧，自研 OpenGL ES 美颜引擎。 | AI Agent 相册 · 端侧语义搜索 · 以图搜图 · 人脸识别 · 自研美颜引擎 |
 
-### GKUI 图库 / 图像工具
-
-| 项目 | 介绍 | 特点 |
-|---|---|---|
-| **[GKUIPhotos](https://github.com/gx-bangsong/GKUIPhotos)** · 👤[gx-bangsong](https://github.com/gx-bangsong) · 🕒更新 2026-12-10 | 基于 LineageOS Glimpse 改造的 GKUI 图库：在浏览播放之外加了照片编辑、证件照制作、图像工具箱、视频转 GIF、拼图、私密相册和证件夹。 | GKUI 移植 · 图库相册 · 证件照 · 私密相册 · GIF 编辑 |
-| **[GKUICanvas](https://github.com/gx-bangsong/GKUICanvas)** · 👤[gx-bangsong](https://github.com/gx-bangsong) · 🕒更新 2026-10-23 | 基于 LineageOS 图像编辑工具改造，作为 GKUI 相册配套的最新图像编辑器。 | GKUI 移植 · 图像编辑 · 相册配套 |
-
 ### 音乐播放
 
 | 项目 | 介绍 | 特点 |
@@ -262,12 +255,12 @@
 |---|---|---|
 | **[Eta](https://github.com/Mangi-11/Eta)** · 👤[Mangi-11](https://github.com/Mangi-11) · 🕒更新 2026-12-10 | Eta：大模型时代的 Android 系统级 AI 助手 / 手机 Agent，对标厂商预装的一方助手。直连系统与 ROM 底层数据和"小布记忆"，按需检索通知、验证码、相册、录音、便签、健康等个人上下文，跨应用执行任务。（需要 LSPosed 等环境） | 系统级 AI · 手机 Agent · 个人上下文 · 跨应用操作 · 需 LSPosed |
 
-### 开源资源清单
+### GKUI 图库 / 图像工具
 
 | 项目 | 介绍 | 特点 |
 |---|---|---|
-| **[HelloGitHub](https://github.com/521xueweihan/HelloGitHub)** · 👤[521xueweihan](https://github.com/521xueweihan) · 🕒更新 2026-11-27 | HelloGitHub：分享 GitHub 上有趣、入门级开源项目的月刊/清单，中文社区发现好项目的经典资源（star 极高）。属于资源合集，不是 App。 | 资源合集 · 开源月刊 · 入门项目 · 中文社区 |
-| 🔴已归档 **[degoogle](https://github.com/tycrek/degoogle)** · 👤[tycrek](https://github.com/tycrek) · 🕒更新 2025-11-08 | 一份"去谷歌化"资源清单：列出 Google 产品的开源/隐私替代品、隐私技巧与链接。仓库已迁移到作者自建站，属于资料合集而非 App。 | 去谷歌清单 · 资源合集 · 隐私指南 · 替代品索引 |
+| **[GKUIPhotos](https://github.com/gx-bangsong/GKUIPhotos)** · 👤[gx-bangsong](https://github.com/gx-bangsong) · 🕒更新 2026-12-10 | 基于 LineageOS Glimpse 改造的 GKUI 图库：在浏览播放之外加了照片编辑、证件照制作、图像工具箱、视频转 GIF、拼图、私密相册和证件夹。 | GKUI 移植 · 图库相册 · 证件照 · 私密相册 · GIF 编辑 |
+| **[GKUICanvas](https://github.com/gx-bangsong/GKUICanvas)** · 👤[gx-bangsong](https://github.com/gx-bangsong) · 🕒更新 2026-10-23 | 基于 LineageOS 图像编辑工具改造，作为 GKUI 相册配套的最新图像编辑器。 | GKUI 移植 · 图像编辑 · 相册配套 |
 
 ### 锤子/GKUI 移植计划
 
@@ -275,6 +268,18 @@
 |---|---|---|
 | **[android](https://github.com/SmartisanTech/android)** · 👤[SmartisanTech](https://github.com/SmartisanTech) · 🕒更新 2023-01-13 | 锤子科技开源的一步（One Step）与大爆炸（Big Bang）功能源码：拖拽跨应用分享、按压文字智能拆词。供其他厂商/ROM 集成，是系统级功能源码，不是可安装的 ROM。 | 锤子开源 · 一步 OneStep · 大爆炸 BigBang · 系统功能源码 |
 | **[SmartisanOS_APP_Port](https://github.com/People-11/SmartisanOS_APP_Port)** · 👤[People-11](https://github.com/People-11) · 🕒更新 2026-12-01 | Smartisan OS 应用移植计划：把锤子系统的经典应用移植到现代类原生系统上的项目集合与 Wiki，并推荐更现代的复刻版本。 | 锤子移植 · 应用合集 · Wiki · 类原生适配 |
+
+### 开源资源清单
+
+| 项目 | 介绍 | 特点 |
+|---|---|---|
+| **[HelloGitHub](https://github.com/521xueweihan/HelloGitHub)** · 👤[521xueweihan](https://github.com/521xueweihan) · 🕒更新 2026-11-27 | HelloGitHub：分享 GitHub 上有趣、入门级开源项目的月刊/清单，中文社区发现好项目的经典资源（star 极高）。属于资源合集，不是 App。 | 资源合集 · 开源月刊 · 入门项目 · 中文社区 |
+
+### 🔴 已归档 · 只读
+
+| 项目 | 介绍 | 特点 |
+|---|---|---|
+| 🔴已归档 **[degoogle](https://github.com/tycrek/degoogle)** · 👤[tycrek](https://github.com/tycrek) · 🕒更新 2025-11-08 | 一份"去谷歌化"资源清单：列出 Google 产品的开源/隐私替代品、隐私技巧与链接。仓库已迁移到作者自建站，属于资料合集而非 App。 | 去谷歌清单 · 资源合集 · 隐私指南 · 替代品索引 |
 
 ---
 
@@ -302,7 +307,6 @@
 | 项目 | 介绍 | 特点 |
 |---|---|---|
 | **[LSPosed](https://github.com/LSPosed/LSPosed)** · 👤[LSPosed](https://github.com/LSPosed) · 🕒更新 2026-10-14 | LSPosed Framework：基于 LSPlant 的 ART Hook 框架，以 Riru/Zygisk 模块形式运行，提供与经典 Xposed 一致的 API。不改动 APK 就能让模块改变系统和应用行为，是安卓增强模块生态的基石。 | Hook 框架 · Xposed 继承 · LSPosed · Zygisk · ART Hook |
-| 🔴已归档 **[LSPatch](https://github.com/LSPosed/LSPatch)** · 👤[LSPosed](https://github.com/LSPosed) · 🕒更新 2023-12-13 | LSPatch：从 LSPosed 延伸的免 root Xposed 框架，通过重打包 APK 注入实现模块功能，适合没有 root 的设备。 | 免 Root · Xposed 框架 · APK 注入 · LSPosed 衍生 |
 
 ### Zygisk 实现
 
@@ -316,7 +320,6 @@
 |---|---|---|
 | **[susfs4ksu-module](https://github.com/sidex15/susfs4ksu-module)** · 👤[sidex15](https://github.com/sidex15) · 🕒更新 2026-11-22 | susfs4ksu：给打了 SUSFS 补丁的内核用的 KernelSU 模块，安装 ksu_susfs / sus_su 用户态工具和与内核通信的脚本，在内核层实现 root 隐藏（需 SUSFS 1.5.2+ 内核）。 | Root 隐藏 · SUSFS · KernelSU 模块 · 内核层隐藏 · 防检测 |
 | **[BRENE](https://github.com/lvdao222/BRENE)** · 👤[lvdao222](https://github.com/lvdao222) · 🕒更新 2026-12-01 | BRENE 中文版：SuSFS WebUI 的汉化 fork，加了 English / 简体中文 语言切换（跟随上游更新），AGPL-3.0 协议。 | Root 隐藏 · SuSFS WebUI · 中文汉化 · 语言切换 · AGPL |
-| 🔴已归档 **[ReSuSFS](https://github.com/KernelSU-Modules-Repo/ReSuSFS)** · 👤[KernelSU-Modules-Repo](https://github.com/KernelSU-Modules-Repo) · 🕒更新 2026-09-12 | ReSuSFS：把 SuSFS 变成开箱即用的 KernelSU 模块 + WebUI，内置防检测/隐藏脚本，一键强隐藏，还提供脚本管理器给高级用户，全在 WebUI 里操作。 | Root 隐藏 · KernelSU 模块 · SuSFS · WebUI · 一键隐藏 |
 
 ### VFS 路径重定向
 
@@ -380,6 +383,13 @@
 |---|---|---|
 | **[nfc-wallet-compat](https://github.com/jimmywang620/nfc-wallet-compat)** · 👤[jimmywang620](https://github.com/jimmywang620) · 🕒更新 2026-12-06 | OPPO / 一加钱包 AOSP 兼容模块：在类原生 ROM 上运行 OPPO 钱包并支持 NFC 交通卡，补齐 ColorOS 私有框架缺失的兼容行为。已在一加 Ace 3 + PixelOS 验证开卡和刷卡。 | NFC 兼容 · 钱包适配 · 类原生 ROM · 交通卡 · PixelOS 验证 |
 | **[AliLoginCompat](https://github.com/LIghtJUNction/AliLoginCompat)** · 👤[LIghtJUNction](https://github.com/LIghtJUNction) · 🕒更新 2026-11-19 | AliLoginCompat（实验版）：LSPosed / Vector 模块，把淘宝拒绝访问的全屏页收起成可关闭的小悬浮球，并提供匹配安全库的 WUA 状态改写实验，尝试解决自动退登。仅兼容性实验，不改账号/设备标识。 | LSPosed 模块 · 淘宝适配 · 悬浮球 · 登录兼容 · 实验性 |
+
+### 🔴 已归档 · 只读
+
+| 项目 | 介绍 | 特点 |
+|---|---|---|
+| 🔴已归档 **[LSPatch](https://github.com/LSPosed/LSPatch)** · 👤[LSPosed](https://github.com/LSPosed) · 🕒更新 2023-12-13 | LSPatch：从 LSPosed 延伸的免 root Xposed 框架，通过重打包 APK 注入实现模块功能，适合没有 root 的设备。 | 免 Root · Xposed 框架 · APK 注入 · LSPosed 衍生 |
+| 🔴已归档 **[ReSuSFS](https://github.com/KernelSU-Modules-Repo/ReSuSFS)** · 👤[KernelSU-Modules-Repo](https://github.com/KernelSU-Modules-Repo) · 🕒更新 2026-09-12 | ReSuSFS：把 SuSFS 变成开箱即用的 KernelSU 模块 + WebUI，内置防检测/隐藏脚本，一键强隐藏，还提供脚本管理器给高级用户，全在 WebUI 里操作。 | Root 隐藏 · KernelSU 模块 · SuSFS · WebUI · 一键隐藏 |
 
 ---
 
