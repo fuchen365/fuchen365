@@ -54,7 +54,7 @@
 
 | 项目 | 介绍 · 特点 | 发行 · 更新 |
 |---|---|---|
-| **[android_kernel_xiaomi_pissarro-hydrogen](https://github.com/pissarro-development/android_kernel_xiaomi_pissarro-hydrogen)**<br>👤 [pissarro-development](https://github.com/pissarro-development) | Hydrogen Kernel 在 pissarro（MT6877）上的内核源码，与下面的 Releases 发布页配套。<br><sub>内核源码 · Hydrogen · 天玑920 · 配套发布</sub> | [Releases](https://github.com/pissarro-development/android_kernel_xiaomi_pissarro-hydrogen/releases)<br>🕒 2026-11-08 |
+| **[android_kernel_xiaomi_pissarro-hydrogen](https://github.com/pissarro-development/android_kernel_xiaomi_pissarro-hydrogen)**<br>👤 [pissarro-development](https://github.com/pissarro-development) | Hydrogen Kernel 在 pissarro（MT6877）上的内核源码仓库，用于编译自定义内核。<br><sub>内核源码 · Hydrogen · 天玑920 · 自定义内核</sub> | [Releases](https://github.com/pissarro-development/android_kernel_xiaomi_pissarro-hydrogen/releases)<br>🕒 2026-11-08 |
 
 ### 优秀项目推荐
 
@@ -116,9 +116,9 @@
 
 | 项目 | 介绍 · 特点 | 发行 · 更新 |
 |---|---|---|
-| **[ChenAxic](https://github.com/TGRAsa7/ChenAxic)**<br>👤 [TGRAsa7](https://github.com/TGRAsa7) | ChenAxic：基于 Compose + MIUIX 风格的 Android 线刷/刷机工具 App，支持小米线刷、Fastboot/FastbootD、ADB Sideload、OPPO/Realme/OnePlus 线刷、高通 9008 EDL、刷入 KernelSU。需 root。（注意：作者声明为闭源软件，非开源项目）<br><sub>线刷工具 · 9008 EDL · Fastboot · 小米/OPPO · 刷 KernelSU · 闭源软件</sub> | [Releases](https://github.com/TGRAsa7/ChenAxic/releases)<br>🕒 2026-11-23 |
+| **[ChenAxic](https://github.com/TGRAsa7/ChenAxic)**<br>👤 [TGRAsa7](https://github.com/TGRAsa7) | ChenAxic：基于 Compose + MIUIX 风格的 Android 线刷/刷机工具 App，支持小米线刷、Fastboot/FastbootD、ADB Sideload、OPPO/Realme/OnePlus 线刷、高通 9008 EDL、刷入 KernelSU。需 root，作者声明为闭源软件。<br><sub>线刷工具 · 9008 EDL · Fastboot · 小米/OPPO · 刷 KernelSU · 闭源软件</sub> | [Releases](https://github.com/TGRAsa7/ChenAxic/releases)<br>🕒 2026-11-23 |
 | **[Droidlog](https://github.com/starf233-2/Droidlog)**<br>👤 [starf233-2](https://github.com/starf233-2) | Android 日志采集与分析桌面应用（Windows/macOS/Linux）：一根数据线把 logcat、内核日志、崩溃现场、Recovery 日志收进一个可过滤、可标记、可导出的窗口。内置 adb，Tauri+Rust 开发，不是手机 App。<br><sub>桌面工具 · 日志分析 · 崩溃取证 · 内置 adb · Tauri+Rust · 跨平台</sub> | [Releases](https://github.com/starf233-2/Droidlog/releases)<br>🕒 2026-10-07 |
-| **[DNA-Android-CN](https://github.com/nidiyy45/DNA-Android-CN)**<br>👤 [nidiyy45](https://github.com/nidiyy45) | DNA-Android 简体中文汉化版 —— 一款手机上就能用的"ROM 工具箱 App"：直接在 Android 设备上解包/重新打包/修补/修改系统镜像（bin/dat/img/zstd/super 等格式），调整 ext4 分区大小，无需电脑。ROM 开发者和玩机折腾分区的利器（注意：这正是我之前误归到 ROM 区、你指出的那个错位项）。<br><sub>ROM 工具箱 · 手机端解包打包 · 中文汉化 · 免电脑 · 分区镜像修改 · ext4 调整</sub> | [Releases](https://github.com/nidiyy45/DNA-Android-CN/releases)<br>🕒 2026-10-17 |
+| **[DNA-Android-CN](https://github.com/nidiyy45/DNA-Android-CN)**<br>👤 [nidiyy45](https://github.com/nidiyy45) | DNA-Android 简体中文汉化版 —— 一款手机上就能用的"ROM 工具箱 App"：直接在 Android 设备上解包/重新打包/修补/修改系统镜像（bin/dat/img/zstd/super 等格式），调整 ext4 分区大小，无需电脑，是玩机折腾分区的利器。<br><sub>ROM 工具箱 · 手机端解包打包 · 中文汉化 · 免电脑 · 分区镜像修改 · ext4 调整</sub> | [Releases](https://github.com/nidiyy45/DNA-Android-CN/releases)<br>🕒 2026-10-17 |
 
 ### 浏览器
 
@@ -138,7 +138,7 @@
 
 | 项目 | 介绍 · 特点 | 发行 · 更新 |
 |---|---|---|
-| **[miuix](https://github.com/compose-miuix-ui/miuix)**<br>👤 [compose-miuix-ui](https://github.com/compose-miuix-ui) | 小米 HyperOS（澎湃）风格的 Compose Multiplatform UI 组件库。开发者用它让 App 呈现出和澎湃系统一致的界面与「柔光/毛玻璃」质感：其中的 miuix-blur 模块能提供背景高斯模糊、40 多种颜色混合、渐进模糊和液态玻璃边缘高光。一套代码可跑 Android / iOS / 桌面 / Web，Apache-2.0 开源。注意这是给开发者用的 UI 库，不是 Xposed 模块。<br><sub>HyperOS 风格 · 毛玻璃/柔光玻璃 · Compose 多平台 · miuix-blur · 液态玻璃高光 · Apache-2.0</sub> | [Releases](https://github.com/compose-miuix-ui/miuix/releases)<br>🕒 2026-12-10 |
+| **[miuix](https://github.com/compose-miuix-ui/miuix)**<br>👤 [compose-miuix-ui](https://github.com/compose-miuix-ui) | 小米 HyperOS（澎湃）风格的 Compose Multiplatform UI 组件库。开发者用它让 App 呈现出和澎湃系统一致的界面与「柔光/毛玻璃」质感：其中的 miuix-blur 模块能提供背景高斯模糊、40 多种颜色混合、渐进模糊和液态玻璃边缘高光。一套代码可跑 Android / iOS / 桌面 / Web，Apache-2.0 开源。<br><sub>HyperOS 风格 · 毛玻璃/柔光玻璃 · Compose 多平台 · miuix-blur · 液态玻璃高光 · Apache-2.0</sub> | [Releases](https://github.com/compose-miuix-ui/miuix/releases)<br>🕒 2026-12-10 |
 
 ### 备份同步
 
@@ -309,7 +309,7 @@
 
 | 项目 | 介绍 · 特点 | 发行 · 更新 |
 |---|---|---|
-| **[nomount](https://github.com/maxsteeel/nomount)**<br>👤 [maxsteeel](https://github.com/maxsteeel) | NoMount：面向 Android 内核的 VFS 路径重定向框架（metamodule）。不同于 Magic Mount/OverlayFS 去改挂载表，它纯在内存中拦截路径解析和目录遍历，注入文件对系统和应用完全透明、不产生任何 mount 记录。（原误归 ROM 区，其实是内核模块框架）<br><sub>内核框架 · VFS 重定向 · metamodule · 无 mount · Root 隐藏基础</sub> | [Releases](https://github.com/maxsteeel/nomount/releases)<br>🕒 2026-12-10 |
+| **[nomount](https://github.com/maxsteeel/nomount)**<br>👤 [maxsteeel](https://github.com/maxsteeel) | NoMount：面向 Android 内核的 VFS 路径重定向框架（metamodule）。不同于 Magic Mount/OverlayFS 去改挂载表，它纯在内存中拦截路径解析和目录遍历，注入文件对系统和应用完全透明、不产生任何 mount 记录。<br><sub>内核框架 · VFS 重定向 · metamodule · 无 mount · Root 隐藏基础</sub> | [Releases](https://github.com/maxsteeel/nomount/releases)<br>🕒 2026-12-10 |
 
 ### 桌面与启动器增强
 
