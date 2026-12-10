@@ -4,7 +4,7 @@
 
 **值得收藏的精品开源项目**
 
-一份给玩机朋友的开源项目清单：红米 Note 11 Pro 能刷的 ROM 和内核、好用的开源 App、Root 与 Magisk / KernelSU 模块。按用途分好类，每个都写清楚能干什么、有什么特点，方便按需取用。
+一位红米 Note 11 Pro 用户、开源爱好者发现并收集整理的项目推荐：能刷的 ROM 与内核、好用的开源 App、Root 与 Magisk / KernelSU 模块。按用途分好类，每个都写清楚能干什么、有什么特点。
 
 [![可刷ROM](https://img.shields.io/badge/可刷ROM-5-ff7b72?style=for-the-badge)](https://github.com/fuchen365/fuchen365.github.io)
 [![APP](https://img.shields.io/badge/APP-61-3fb950?style=for-the-badge)](https://github.com/fuchen365/fuchen365.github.io)
