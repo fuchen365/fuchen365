@@ -20,7 +20,7 @@
 
 ---
 
-## 📦 红米 Note 11 Pro ROM（15）
+## 📦 红米 Note 11 Pro ROM（16）
 
 > 红米 Note 11 Pro 可用的类原生 ROM、自定义内核与相关移植资源。
 
@@ -48,6 +48,7 @@
 
 | 项目 | 介绍 · 特点 | 发行 · 更新 |
 |---|---|---|
+| **[skyward](https://github.com/kirklin/skyward)**<br>👤 [kirklin](https://github.com/kirklin) | 由 kirklin 用 Rust 从零编写的新一代 Android Recovery，可替代 TWRP。支持数据解密、刷入卡刷包与 OTA 在线更新、备份恢复、双系统、文件管理、终端、MTP/adb/fastbootd，并直接复用手机出厂固件自带的驱动与服务。<br><sub>Rust 编写 · TWRP 替代 · 数据解密 · OTA 更新 · 备份恢复 · 双系统 · MTP / adb</sub> | [Releases](https://github.com/kirklin/skyward/releases)<br>🕒 2026-12-06 |
 | **[recovery_device_xiaomi_pissarro](https://github.com/pjgowtham/recovery_device_xiaomi_pissarro)**<br>👤 [pjgowtham](https://github.com/pjgowtham) | pissarro / Redmi Note 11 Pro 系列的 TWRP Recovery 设备树，用来编译第三方 Recovery（刷机、备份、救砖用）。<br><sub>TWRP · Recovery · 刷机必备 · 设备树</sub> | [Releases](https://github.com/pjgowtham/recovery_device_xiaomi_pissarro/releases)<br>🕒 2022-02-02 |
 
 ### 发行为空 · 仅源码仓库（无可刷包）
