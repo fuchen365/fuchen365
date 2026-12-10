@@ -4,7 +4,7 @@
 
 **值得收藏的精品开源项目**
 
-一位红米 Note 11 Pro 用户、开源爱好者发现并收集整理的项目推荐：能刷的 ROM 与内核、好用的开源 App、Root 与 Magisk / KernelSU 模块。按用途分好类，每个都写清楚能干什么、有什么特点。
+一位红米 Note 11 Pro 用户、开源爱好者发现并收集整理的项目推荐：能刷的 ROM 与内核、好用的开源 App、Root 与 Magisk / KernelSU 模块。
 
 [![可刷ROM](https://img.shields.io/badge/可刷ROM-5-ff7b72?style=for-the-badge)](https://github.com/fuchen365/fuchen365.github.io)
 [![APP](https://img.shields.io/badge/APP-61-3fb950?style=for-the-badge)](https://github.com/fuchen365/fuchen365.github.io)
@@ -24,7 +24,7 @@
 
 ## 📦 红米 Note 11 Pro ROM（18）
 
-> 真正能下载刷入的 ROM 是 5 个，连同开发者随附的内核放在一组；内核源码仓库（发行里没有刷机包）、其他 ROM、设备树/vendor、Recovery 各归各类。
+> 真正能下载刷入的 ROM 是 5 个，连同开发者随附的内核放在一组；内核源码仓库、其他 ROM、设备树/vendor、Recovery 单独归类。
 
 ### ★ 主推 · pissarro-development（ROM + 内核）
 
@@ -78,7 +78,7 @@
 
 ## 📱 收集的 APPS（61）
 
-> 按用途分成二十多类：输入法、工具、通讯、图库、音乐、天气等，每个都写清楚能干什么、有什么特点。
+> 输入法、工具、通讯、图库、音乐、天气等日常实用的开源 App。
 
 ### 输入法
 
