@@ -14,7 +14,7 @@
 
 </div>
 
-> ### 🟢 纯开源软件声明 · Open Source Only
+> ### 🟢 开源软件声明 · Open Source Only
 > 本站收录的项目均为自由及开源软件（FOSS），其中 **20** 个可直接在 [F-Droid](https://f-droid.org/) 获取 —— 一个不依赖 Google Play、无需注册开发者账号即可分发的开源应用商店。
 > [访问 F-Droid](https://f-droid.org/) · [什么是 F-Droid？](https://f-droid.org/docs/)
 
@@ -386,8 +386,6 @@
 ---
 
 <div align="center">
-
-**共 108 个开源项目**
 
 <a href="https://fuchen365.github.io">🔗 访问收藏主页</a>
 
