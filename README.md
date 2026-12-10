@@ -22,7 +22,7 @@
 
 > 仍在更新、未归档的项目排在前面；已归档（只读）项目排在末尾并标注 🔴 与最后更新日期。
 
-## 📦 红米 Note 11 Pro ROM（18）
+## 📦 红米 Note 11 Pro ROM（13）
 
 > 真正能下载刷入的 ROM 是 5 个，连同开发者随附的内核放在一组；内核源码仓库、其他 ROM、设备树/vendor、Recovery 单独归类。
 
@@ -64,19 +64,9 @@
 |---|---|---|
 | **[ArkOS](https://github.com/ArkUI-Project/ArkOS)**<br>👤 [ArkUI-Project](https://github.com/ArkUI-Project) | ArkOS 是一个完全自研的实验操作系统：用 C 语言写了 x86-64 内核、Ring3 图形桌面、存储/输入/网络栈，不使用 Linux 内核，通过 QEMU 启动。它跟安卓手机 ROM 没有关系，是纯技术实验。<br><sub>自研内核 · 非 Linux · 实验 OS · x86-64 · QEMU 运行</sub> | [Releases](https://github.com/ArkUI-Project/ArkOS/releases)<br>🕒 2026-10-06 |
 
-### 🔴 已归档 · 只读
-
-| 项目 | 介绍 · 特点 | 发行 · 更新 |
-|---|---|---|
-| 🔴 **[OTA](https://github.com/pissarro-dev/OTA)**<br>👤 [pissarro-dev](https://github.com/pissarro-dev) | pissarro 各 ROM 的 OTA 在线升级配置文件仓库，负责让系统检测到更新并推送。<br><sub>OTA 配置 · 在线升级 · 更新推送</sub> | [Releases](https://github.com/pissarro-dev/OTA/releases)<br>🕒 2024-03-12 |
-| 🔴 **[device_xiaomi_pissarro](https://github.com/pissarro-dev/device_xiaomi_pissarro)**<br>👤 [pissarro-dev](https://github.com/pissarro-dev) | pissarro 的 LineageOS 设备树（device tree）—— 编译 ROM 必需的设备配置文件，定义了分区、驱动、硬件参数等。<br><sub>设备树 · LineageOS · ROM 编译必需 · pissarro</sub> | [Releases](https://github.com/pissarro-dev/device_xiaomi_pissarro/releases)<br>🕒 2024-07-20 |
-| 🔴 **[kernel_xiaomi_mt6877](https://github.com/pissarro-dev/kernel_xiaomi_mt6877)**<br>👤 [pissarro-dev](https://github.com/pissarro-dev) | pissarro（天玑 920 / mt6877）的内核源码仓库，是给这台机器编译各种自定义内核、打 KSU/SuSFS 补丁的基础。<br><sub>内核源码 · 天玑920 · mt6877 · KSU 基础</sub> | [Releases](https://github.com/pissarro-dev/kernel_xiaomi_mt6877/releases)<br>🕒 2025-07-02 |
-| 🔴 **[vendor_xiaomi_pissarro](https://github.com/pissarro-dev/vendor_xiaomi_pissarro)**<br>👤 [pissarro-dev](https://github.com/pissarro-dev) | pissarro 的厂商 vendor 专有文件配置，编译 ROM 时提供闭源驱动与 HAL。<br><sub>vendor 文件 · 专有驱动 · ROM 编译必需</sub> | [Releases](https://github.com/pissarro-dev/vendor_xiaomi_pissarro/releases)<br>🕒 2024-07-10 |
-| 🔴 **[vendor_xiaomi_miuicamera-pissarro](https://github.com/pissarro-dev/vendor_xiaomi_miuicamera-pissarro)**<br>👤 [pissarro-dev](https://github.com/pissarro-dev) | 把小米 MIUI 相机（MiuiCamera）移植到 pissarro 类原生 ROM 的 vendor 配置，让原生系统上也能用成像更好的小米相机。<br><sub>小米相机移植 · vendor 配置 · 成像增强 · 类原生可用</sub> | [Releases](https://github.com/pissarro-dev/vendor_xiaomi_miuicamera-pissarro/releases)<br>🕒 2024-03-19 |
-
 ---
 
-## 📱 收集的 APPS（61）
+## 📱 收集的 APPS（60）
 
 > 输入法、工具、通讯、图库、音乐、天气等日常实用的开源 App。
 
@@ -275,15 +265,9 @@
 | **[GKUIDialer](https://github.com/gx-bangsong/GKUIDialer)**<br>👤 [gx-bangsong](https://github.com/gx-bangsong) | 基于 LineageOS 拨号改造的 GKUI 拨号，加入号码标记、骚扰拦截等本土化功能。<br><sub>GKUI 移植 · 拨号 · 号码标记 · 骚扰拦截</sub> | [Releases](https://github.com/gx-bangsong/GKUIDialer/releases)<br>🕒 2026-12-10 |
 | **[android_packages_services_OmniJaws](https://github.com/gx-bangsong/android_packages_services_OmniJaws)**<br>👤 [gx-bangsong](https://github.com/gx-bangsong) | GKUI 天气的后台服务（OmniJaws）：从 OpenWeatherMap / Yahoo 拉取天气数据，供锁屏和天气 App 使用。<br><sub>GKUI 移植 · 天气服务 · OmniJaws · 锁屏天气</sub> | [Releases](https://github.com/gx-bangsong/android_packages_services_OmniJaws/releases)<br>🕒 2026-10-17 |
 
-### 🔴 已归档 · 只读
-
-| 项目 | 介绍 · 特点 | 发行 · 更新 |
-|---|---|---|
-| 🔴 **[degoogle](https://github.com/tycrek/degoogle)**<br>👤 [tycrek](https://github.com/tycrek) | 一份"去谷歌化"资源清单：列出 Google 产品的开源/隐私替代品、隐私技巧与链接。仓库已迁移到作者自建站，属于资料合集而非 App。<br><sub>去谷歌清单 · 资源合集 · 隐私指南 · 替代品索引</sub> | [Releases](https://github.com/tycrek/degoogle/releases)<br>🕒 2025-11-08 |
-
 ---
 
-## 🧩 模块（29）
+## 🧩 模块（27）
 
 > Magisk / KernelSU / LSPosed / Xposed 模块与 root 方案。
 
@@ -384,12 +368,22 @@
 | **[nfc-wallet-compat](https://github.com/jimmywang620/nfc-wallet-compat)**<br>👤 [jimmywang620](https://github.com/jimmywang620) | OPPO / 一加钱包 AOSP 兼容模块：在类原生 ROM 上运行 OPPO 钱包并支持 NFC 交通卡，补齐 ColorOS 私有框架缺失的兼容行为。已在一加 Ace 3 + PixelOS 验证开卡和刷卡。<br><sub>NFC 兼容 · 钱包适配 · 类原生 ROM · 交通卡 · PixelOS 验证</sub> | [Releases](https://github.com/jimmywang620/nfc-wallet-compat/releases)<br>🕒 2026-12-06 |
 | **[AliLoginCompat](https://github.com/LIghtJUNction/AliLoginCompat)**<br>👤 [LIghtJUNction](https://github.com/LIghtJUNction) | AliLoginCompat（实验版）：LSPosed / Vector 模块，把淘宝拒绝访问的全屏页收起成可关闭的小悬浮球，并提供匹配安全库的 WUA 状态改写实验，尝试解决自动退登。仅兼容性实验，不改账号/设备标识。<br><sub>LSPosed 模块 · 淘宝适配 · 悬浮球 · 登录兼容 · 实验性</sub> | [Releases](https://github.com/LIghtJUNction/AliLoginCompat/releases)<br>🕒 2026-11-19 |
 
-### 🔴 已归档 · 只读
+---
+
+## 🔴 已归档 · 只读（8）
+
+> 作者已归档或停止维护的项目，按关注度统一放在末尾。
 
 | 项目 | 介绍 · 特点 | 发行 · 更新 |
 |---|---|---|
 | 🔴 **[LSPatch](https://github.com/LSPosed/LSPatch)**<br>👤 [LSPosed](https://github.com/LSPosed) | LSPatch：从 LSPosed 延伸的免 root Xposed 框架，通过重打包 APK 注入实现模块功能，适合没有 root 的设备。<br><sub>免 Root · Xposed 框架 · APK 注入 · LSPosed 衍生</sub> | [Releases](https://github.com/LSPosed/LSPatch/releases)<br>🕒 2023-12-13 |
+| 🔴 **[degoogle](https://github.com/tycrek/degoogle)**<br>👤 [tycrek](https://github.com/tycrek) | 一份"去谷歌化"资源清单：列出 Google 产品的开源/隐私替代品、隐私技巧与链接。仓库已迁移到作者自建站，属于资料合集而非 App。<br><sub>去谷歌清单 · 资源合集 · 隐私指南 · 替代品索引</sub> | [Releases](https://github.com/tycrek/degoogle/releases)<br>🕒 2025-11-08 |
+| 🔴 **[OTA](https://github.com/pissarro-dev/OTA)**<br>👤 [pissarro-dev](https://github.com/pissarro-dev) | pissarro 各 ROM 的 OTA 在线升级配置文件仓库，负责让系统检测到更新并推送。<br><sub>OTA 配置 · 在线升级 · 更新推送</sub> | [Releases](https://github.com/pissarro-dev/OTA/releases)<br>🕒 2024-03-12 |
+| 🔴 **[device_xiaomi_pissarro](https://github.com/pissarro-dev/device_xiaomi_pissarro)**<br>👤 [pissarro-dev](https://github.com/pissarro-dev) | pissarro 的 LineageOS 设备树（device tree）—— 编译 ROM 必需的设备配置文件，定义了分区、驱动、硬件参数等。<br><sub>设备树 · LineageOS · ROM 编译必需 · pissarro</sub> | [Releases](https://github.com/pissarro-dev/device_xiaomi_pissarro/releases)<br>🕒 2024-07-20 |
 | 🔴 **[ReSuSFS](https://github.com/KernelSU-Modules-Repo/ReSuSFS)**<br>👤 [KernelSU-Modules-Repo](https://github.com/KernelSU-Modules-Repo) | ReSuSFS：把 SuSFS 变成开箱即用的 KernelSU 模块 + WebUI，内置防检测/隐藏脚本，一键强隐藏，还提供脚本管理器给高级用户，全在 WebUI 里操作。<br><sub>Root 隐藏 · KernelSU 模块 · SuSFS · WebUI · 一键隐藏</sub> | [Releases](https://github.com/KernelSU-Modules-Repo/ReSuSFS/releases)<br>🕒 2026-09-12 |
+| 🔴 **[kernel_xiaomi_mt6877](https://github.com/pissarro-dev/kernel_xiaomi_mt6877)**<br>👤 [pissarro-dev](https://github.com/pissarro-dev) | pissarro（天玑 920 / mt6877）的内核源码仓库，是给这台机器编译各种自定义内核、打 KSU/SuSFS 补丁的基础。<br><sub>内核源码 · 天玑920 · mt6877 · KSU 基础</sub> | [Releases](https://github.com/pissarro-dev/kernel_xiaomi_mt6877/releases)<br>🕒 2025-07-02 |
+| 🔴 **[vendor_xiaomi_pissarro](https://github.com/pissarro-dev/vendor_xiaomi_pissarro)**<br>👤 [pissarro-dev](https://github.com/pissarro-dev) | pissarro 的厂商 vendor 专有文件配置，编译 ROM 时提供闭源驱动与 HAL。<br><sub>vendor 文件 · 专有驱动 · ROM 编译必需</sub> | [Releases](https://github.com/pissarro-dev/vendor_xiaomi_pissarro/releases)<br>🕒 2024-07-10 |
+| 🔴 **[vendor_xiaomi_miuicamera-pissarro](https://github.com/pissarro-dev/vendor_xiaomi_miuicamera-pissarro)**<br>👤 [pissarro-dev](https://github.com/pissarro-dev) | 把小米 MIUI 相机（MiuiCamera）移植到 pissarro 类原生 ROM 的 vendor 配置，让原生系统上也能用成像更好的小米相机。<br><sub>小米相机移植 · vendor 配置 · 成像增强 · 类原生可用</sub> | [Releases](https://github.com/pissarro-dev/vendor_xiaomi_miuicamera-pissarro/releases)<br>🕒 2024-03-19 |
 
 ---
 
