@@ -60,9 +60,9 @@
 
 | 项目 | 介绍 · 特点 | 发行 · 更新 |
 |---|---|---|
-| **[AviumUI](https://github.com/AviumUI/android_manifests)**<br>👤 [AviumUI](https://github.com/AviumUI) | AviumUI 的主仓库（manifests）。AviumUI 是一个国内发起、基于 LineageOS 的定制 ROM，理念是美观界面、原汁原味、强化功能：状态栏歌词、黑胶唱片锁屏、万象时钟、景深壁纸、NFC 无感支付、气泡小窗等特性，吸取各家 ROM 之长又自成风格。<br><sub>类原生 ROM · 基于 LineageOS · 国行定制 · 状态栏歌词 · 气泡小窗</sub> | [Releases](https://github.com/AviumUI/android_manifests/releases)<br>🕒 2026-12-10 |
-| **[uwuAOSP](https://github.com/uwuAOSP/platform_manifests)**<br>👤 [uwuAOSP](https://github.com/uwuAOSP) | uwuAOSP 的主仓库（manifests）。uwuAOSP 是一个基于 AOSP 的类原生 ROM，主打面向国内使用习惯的本地化适配——在本地化输入法、语音唤醒、国行传感器校准和国内应用兼容性上做了修正，在保持原生体验的同时补上纯净 AOSP 在本地化上的断层。<br><sub>类原生 ROM · 国行本地化 · AOSP · 持续更新 · manifests</sub> | [Releases](https://github.com/uwuAOSP/platform_manifests/releases)<br>🕒 2026-12-09 |
-| **[ArkOS](https://github.com/ArkUI-Project/ArkOS)**<br>👤 [ArkUI-Project](https://github.com/ArkUI-Project) | ArkOS 是一个用 C 语言从零编写的操作系统：包含 x86-64 内核、Ring3 图形桌面、存储/输入/网络栈，不依赖 Linux 内核，通过 QEMU 启动运行。<br><sub>自研内核 · 非 Linux · x86-64 · QEMU 运行</sub> | [Releases](https://github.com/ArkUI-Project/ArkOS/releases)<br>🕒 2026-10-06 |
+| **[AviumUI](https://github.com/AviumUI/android_manifests)**<br>👤 [mikeNG](https://github.com/mikeNG) | AviumUI 的主仓库（manifests）。AviumUI 是一个国内发起、基于 LineageOS 的定制 ROM，理念是美观界面、原汁原味、强化功能：状态栏歌词、黑胶唱片锁屏、万象时钟、景深壁纸、NFC 无感支付、气泡小窗等特性，吸取各家 ROM 之长又自成风格。<br><sub>类原生 ROM · 基于 LineageOS · 国行定制 · 状态栏歌词 · 气泡小窗</sub> | [Releases](https://github.com/AviumUI/android_manifests/releases)<br>🕒 2026-12-10 |
+| **[uwuAOSP](https://github.com/uwuAOSP/platform_manifests)**<br>👤 [uwu-gl](https://github.com/uwu-gl) | uwuAOSP 的主仓库（manifests）。uwuAOSP 是一个基于 AOSP 的类原生 ROM，主打面向国内使用习惯的本地化适配——在本地化输入法、语音唤醒、国行传感器校准和国内应用兼容性上做了修正，在保持原生体验的同时补上纯净 AOSP 在本地化上的断层。<br><sub>类原生 ROM · 国行本地化 · AOSP · 持续更新 · manifests</sub> | [Releases](https://github.com/uwuAOSP/platform_manifests/releases)<br>🕒 2026-12-09 |
+| **[ArkOS](https://github.com/ArkUI-Project/ArkOS)**<br>👤 [heDuke](https://github.com/heDuke) | ArkOS 是一个用 C 语言从零编写的操作系统：包含 x86-64 内核、Ring3 图形桌面、存储/输入/网络栈，不依赖 Linux 内核，通过 QEMU 启动运行。<br><sub>自研内核 · 非 Linux · x86-64 · QEMU 运行</sub> | [Releases](https://github.com/ArkUI-Project/ArkOS/releases)<br>🕒 2026-10-06 |
 
 ---
 
@@ -74,9 +74,9 @@
 
 | 项目 | 介绍 · 特点 | 发行 · 更新 |
 |---|---|---|
-| **[SimeApp](https://github.com/Ismantic/SimeApp)**<br>👤 [Ismantic](https://github.com/Ismantic) | 【主推】是语输入法的 Android / macOS / Fcitx5 前端应用。全拼、简拼、混拼、九宫格、手写输入全支持，本地 GRU 整句排序器和手写识别模型完全离线运行，不联网也能用，准确率自评媲美微信/豆包输入法。<br><sub>主推 · 端上输入法 · 全拼/九宫格 · 手写键盘 · 完全离线 · 准确率媲美商业</sub> | [Releases](https://github.com/Ismantic/SimeApp/releases)<br>🕒 2026-08-17 |
-| **[Sime](https://github.com/Ismantic/Sime)**<br>👤 [Ismantic](https://github.com/Ismantic) | 【主推】是语输入法引擎（SimeApp 的核心）：C++20 编写的本地中文输入引擎，含解码器、词典、语言模型与训练流水线。支持中英混合整句解码、上下文联想、用户学习、繁简转换，mmap 加载模型，完全端上运行。<br><sub>主推 · C++20 引擎 · 端上推理 · 中英混输 · 用户学习 · 开源模型</sub> | [Releases](https://github.com/Ismantic/Sime/releases)<br>🕒 2026-08-17 |
-| **[Keyboard](https://github.com/FossifyOrg/Keyboard)**<br>👤 [FossifyOrg](https://github.com/FossifyOrg) · [F-Droid](https://f-droid.org/packages/org.fossify.keyboard/) | Fossify 系列的输入法，可轻松插入各种文本、特殊字符和数字。完全离线、无网络权限，隐私友好，是 Gboard 的轻量开源替代。<br><sub>F-Droid · 完全离线 · 无网络权限 · 隐私友好 · Gboard 替代</sub> | [Releases](https://github.com/FossifyOrg/Keyboard/releases)<br>🕒 2026-12-09 |
+| **[SimeApp](https://github.com/Ismantic/SimeApp)**<br>👤 [tf-bao](https://github.com/tf-bao) | 【主推】是语输入法的 Android / macOS / Fcitx5 前端应用。全拼、简拼、混拼、九宫格、手写输入全支持，本地 GRU 整句排序器和手写识别模型完全离线运行，不联网也能用，准确率自评媲美微信/豆包输入法。<br><sub>主推 · 端上输入法 · 全拼/九宫格 · 手写键盘 · 完全离线 · 准确率媲美商业</sub> | [Releases](https://github.com/Ismantic/SimeApp/releases)<br>🕒 2026-08-17 |
+| **[Sime](https://github.com/Ismantic/Sime)**<br>👤 [ismantic-dev](https://github.com/ismantic-dev) | 【主推】是语输入法引擎（SimeApp 的核心）：C++20 编写的本地中文输入引擎，含解码器、词典、语言模型与训练流水线。支持中英混合整句解码、上下文联想、用户学习、繁简转换，mmap 加载模型，完全端上运行。<br><sub>主推 · C++20 引擎 · 端上推理 · 中英混输 · 用户学习 · 开源模型</sub> | [Releases](https://github.com/Ismantic/Sime/releases)<br>🕒 2026-08-17 |
+| **[Keyboard](https://github.com/FossifyOrg/Keyboard)**<br>👤 [tibbi](https://github.com/tibbi) · [F-Droid](https://f-droid.org/packages/org.fossify.keyboard/) | Fossify 系列的输入法，可轻松插入各种文本、特殊字符和数字。完全离线、无网络权限，隐私友好，是 Gboard 的轻量开源替代。<br><sub>F-Droid · 完全离线 · 无网络权限 · 隐私友好 · Gboard 替代</sub> | [Releases](https://github.com/FossifyOrg/Keyboard/releases)<br>🕒 2026-12-09 |
 
 ### APK 安装器
 
@@ -88,7 +88,7 @@
 
 | 项目 | 介绍 · 特点 | 发行 · 更新 |
 |---|---|---|
-| **[LibChecker](https://github.com/LibChecker/LibChecker)**<br>👤 [LibChecker](https://github.com/LibChecker) · [F-Droid](https://f-droid.org/packages/com.absinthe.libchecker/) | 查看设备里每个 App 用了哪些原生库（.so）的工具：分析已装应用、APK、分包，展示库匹配规则、签名信息、权限、组件和版本变化。查隐私 SDK、看库依赖必备。<br><sub>F-Droid · 库分析 · APK  inspection · 签名信息 · 隐私审计</sub> | [Releases](https://github.com/LibChecker/LibChecker/releases)<br>🕒 2026-12-10 |
+| **[LibChecker](https://github.com/LibChecker/LibChecker)**<br>👤 [zhaobozhen](https://github.com/zhaobozhen) · [F-Droid](https://f-droid.org/packages/com.absinthe.libchecker/) | 查看设备里每个 App 用了哪些原生库（.so）的工具：分析已装应用、APK、分包，展示库匹配规则、签名信息、权限、组件和版本变化。查隐私 SDK、看库依赖必备。<br><sub>F-Droid · 库分析 · APK  inspection · 签名信息 · 隐私审计</sub> | [Releases](https://github.com/LibChecker/LibChecker/releases)<br>🕒 2026-12-10 |
 | **[ObtainX](https://github.com/bikram-agarwal/ObtainX)**<br>👤 [bikram-agarwal](https://github.com/bikram-agarwal) · [F-Droid](https://f-droid.org/packages/dev.bikram.obtainx/) | ObtainX 是 Obtainium 的现代强化分支：Material 3 Expressive 界面，直接从 GitHub/F-Droid 等源更新应用，免商店装 App 的利器，带大量高级工具。<br><sub>F-Droid · 应用更新器 · Obtainium 分支 · Material 3 · 免商店</sub> | [Releases](https://github.com/bikram-agarwal/ObtainX/releases)<br>🕒 2026-12-09 |
 | **[ActivityManager](https://github.com/sdex/ActivityManager)**<br>👤 [sdex](https://github.com/sdex) · [F-Droid](https://f-droid.org/packages/com.activitymanager/) | 隐藏 Activity 启动器：发现已安装应用的所有 Activity 并启动它们，可为任意 Activity 创建自定义快捷方式和图标，还能用 Intent Builder 启动任意 Intent。配合 root 或 Shizuku 可启动未导出的 Activity。<br><sub>F-Droid · Activity 启动器 · 快捷方式 · Intent 构建 · root/Shizuku</sub> | [Releases](https://github.com/sdex/ActivityManager/releases)<br>🕒 2026-12-10 |
 
@@ -132,19 +132,19 @@
 
 | 项目 | 介绍 · 特点 | 发行 · 更新 |
 |---|---|---|
-| **[leon](https://github.com/leon-cleaning-services/leon)**<br>👤 [leon-cleaning-services](https://github.com/leon-cleaning-services) | Léon URL Cleaner：分享链接前自动移除追踪和过期参数，集成安卓系统分享菜单。完全离线、无广告、无追踪框架、不收集任何数据，支持安卓 7.0+，也有桌面版。<br><sub>F-Droid · URL 清理 · 去追踪参数 · 完全离线 · 无广告 · 隐私</sub> | [Releases](https://github.com/leon-cleaning-services/leon/releases)<br>🕒 2026-12-09 |
+| **[leon](https://github.com/leon-cleaning-services/leon)**<br>👤 [svenjacobs](https://github.com/svenjacobs) | Léon URL Cleaner：分享链接前自动移除追踪和过期参数，集成安卓系统分享菜单。完全离线、无广告、无追踪框架、不收集任何数据，支持安卓 7.0+，也有桌面版。<br><sub>F-Droid · URL 清理 · 去追踪参数 · 完全离线 · 无广告 · 隐私</sub> | [Releases](https://github.com/leon-cleaning-services/leon/releases)<br>🕒 2026-12-09 |
 
 ### UI 组件库
 
 | 项目 | 介绍 · 特点 | 发行 · 更新 |
 |---|---|---|
-| **[miuix](https://github.com/compose-miuix-ui/miuix)**<br>👤 [compose-miuix-ui](https://github.com/compose-miuix-ui) | 小米 HyperOS（澎湃）风格的 Compose Multiplatform UI 组件库。开发者用它让 App 呈现出和澎湃系统一致的界面与「柔光/毛玻璃」质感：其中的 miuix-blur 模块能提供背景高斯模糊、40 多种颜色混合、渐进模糊和液态玻璃边缘高光。一套代码可跑 Android / iOS / 桌面 / Web，Apache-2.0 开源。<br><sub>HyperOS 风格 · 毛玻璃/柔光玻璃 · Compose 多平台 · miuix-blur · 液态玻璃高光 · Apache-2.0</sub> | [Releases](https://github.com/compose-miuix-ui/miuix/releases)<br>🕒 2026-12-10 |
+| **[miuix](https://github.com/compose-miuix-ui/miuix)**<br>👤 [YuKongA](https://github.com/YuKongA) | 小米 HyperOS（澎湃）风格的 Compose Multiplatform UI 组件库。开发者用它让 App 呈现出和澎湃系统一致的界面与「柔光/毛玻璃」质感：其中的 miuix-blur 模块能提供背景高斯模糊、40 多种颜色混合、渐进模糊和液态玻璃边缘高光。一套代码可跑 Android / iOS / 桌面 / Web，Apache-2.0 开源。<br><sub>HyperOS 风格 · 毛玻璃/柔光玻璃 · Compose 多平台 · miuix-blur · 液态玻璃高光 · Apache-2.0</sub> | [Releases](https://github.com/compose-miuix-ui/miuix/releases)<br>🕒 2026-12-10 |
 
 ### 备份同步
 
 | 项目 | 介绍 · 特点 | 发行 · 更新 |
 |---|---|---|
-| **[Neo-Backup](https://github.com/NeoApplications/Neo-Backup)**<br>👤 [NeoApplications](https://github.com/NeoApplications) · [F-Droid](https://f-droid.org/packages/com.machiav3lli.backup/) | Neo Backup（原 OAndBackupX）：Android 上著名的备份管理器的现代重写版，需 root，可备份单个 App 的 APK、数据和权限，功能全面的备份神器。<br><sub>F-Droid · 应用备份 · 需 Root · 批量备份 · Neo 系列</sub> | [Releases](https://github.com/NeoApplications/Neo-Backup/releases)<br>🕒 2026-12-08 |
+| **[Neo-Backup](https://github.com/NeoApplications/Neo-Backup)**<br>👤 [machiav3lli](https://github.com/machiav3lli) · [F-Droid](https://f-droid.org/packages/com.machiav3lli.backup/) | Neo Backup（原 OAndBackupX）：Android 上著名的备份管理器的现代重写版，需 root，可备份单个 App 的 APK、数据和权限，功能全面的备份神器。<br><sub>F-Droid · 应用备份 · 需 Root · 批量备份 · Neo 系列</sub> | [Releases](https://github.com/NeoApplications/Neo-Backup/releases)<br>🕒 2026-12-08 |
 | **[android-mirror](https://github.com/He11PC/android-mirror)**<br>👤 [He11PC](https://github.com/He11PC) · [F-Droid](https://f-droid.org/packages/fr.hellpc.mirror/) | Mirror：多协议镜像式备份 App（NFS / SMB / FTP / SFTP / WebDAV），比同步软件更简单轻量，用自己的服务器而非第三方云，配置源目录、目标目录和定时即可。<br><sub>F-Droid · 多协议备份 · NFS/SMB/WebDAV · 镜像同步 · 自建存储</sub> | [Releases](https://github.com/He11PC/android-mirror/releases)<br>🕒 2026-12-08 |
 | **[ResticDroid](https://github.com/JayXT/ResticDroid)**<br>👤 [JayXT](https://github.com/JayXT) · [F-Droid](https://f-droid.org/packages/io.github.jayxt.resticdroid/) | 基于 restic 的 Android 定时加密备份 App：把 restic 交叉编译进 App 里驱动，生成的快照是标准 restic 格式，桌面端可直接打开，不依赖这个 App 存续。<br><sub>F-Droid · 加密备份 · restic · 定时备份 · 隐私</sub> | [Releases](https://github.com/JayXT/ResticDroid/releases)<br>🕒 2026-12-01 |
 
@@ -165,7 +165,7 @@
 
 | 项目 | 介绍 · 特点 | 发行 · 更新 |
 |---|---|---|
-| **[Etar-Calendar](https://github.com/Etar-Group/Etar-Calendar)**<br>👤 [Etar-Group](https://github.com/Etar-Group) · [F-Droid](https://f-droid.org/packages/ws.xsoh.etar/) | Etar 日历：开源、Material 设计的日历，AOSP 日历的增强版，月/周/日视图、日程、提醒，干净好用。GKUI 日历也是基于它改造的。<br><sub>F-Droid · 日历 · Material 设计 · AOSP 增强 · 开源</sub> | [Releases](https://github.com/Etar-Group/Etar-Calendar/releases)<br>🕒 2026-12-06 |
+| **[Etar-Calendar](https://github.com/Etar-Group/Etar-Calendar)**<br>👤 [RoboErikG](https://github.com/RoboErikG) · [F-Droid](https://f-droid.org/packages/ws.xsoh.etar/) | Etar 日历：开源、Material 设计的日历，AOSP 日历的增强版，月/周/日视图、日程、提醒，干净好用。GKUI 日历也是基于它改造的。<br><sub>F-Droid · 日历 · Material 设计 · AOSP 增强 · 开源</sub> | [Releases](https://github.com/Etar-Group/Etar-Calendar/releases)<br>🕒 2026-12-06 |
 
 ### 时钟
 
@@ -183,7 +183,7 @@
 
 | 项目 | 介绍 · 特点 | 发行 · 更新 |
 |---|---|---|
-| **[OpenVitals](https://github.com/Hale-MTU/OpenVitals)**<br>👤 [Hale-MTU](https://github.com/Hale-MTU) | 隐私优先的健康数据面板：本地读取/记录 Health Connect 数据，查看活动、恢复与就绪度指标，默认只读，无需账号，全本地处理。<br><sub>健康数据 · Health Connect · 隐私优先 · 本地运行 · 无账号</sub> | [Releases](https://github.com/Hale-MTU/OpenVitals/releases)<br>🕒 2026-12-07 |
+| **[OpenVitals](https://github.com/Hale-MTU/OpenVitals)**<br>👤 [mmarca-tech](https://github.com/mmarca-tech) | 隐私优先的健康数据面板：本地读取/记录 Health Connect 数据，查看活动、恢复与就绪度指标，默认只读，无需账号，全本地处理。<br><sub>健康数据 · Health Connect · 隐私优先 · 本地运行 · 无账号</sub> | [Releases](https://github.com/Hale-MTU/OpenVitals/releases)<br>🕒 2026-12-07 |
 | **[SleepGuard](https://github.com/OlafDrechsler/SleepGuard)**<br>👤 [OlafDrechsler](https://github.com/OlafDrechsler) | 睡前防沉迷工具：看视频/听音频睡着后，屏幕出现红点让你定时确认清醒，不点就自动锁屏，避免整夜耗电和丢失播放进度；也支持纯睡眠定时器。<br><sub>睡眠定时 · 防沉迷 · 自动锁屏 · 省电 · 开源</sub> | [Releases](https://github.com/OlafDrechsler/SleepGuard/releases)<br>🕒 2026-11-25 |
 
 ### 图库主推
@@ -192,7 +192,7 @@
 |---|---|---|
 | **[PickPic](https://github.com/1Beyond1/PickPic)**<br>👤 [1Beyond1](https://github.com/1Beyond1) | PickPic：离线优先的本地照片/视频整理工具，逐张决定保留、跳过或加入待删除队列，设备端完成模糊检测、相似照片对比和图像分类，整理进度在本地安全记录，支持浅色/深色界面。照片多又懒得手动清理时很实用。<br><sub>图库推荐 · 离线优先 · 照片整理 · 端上 AI 分析 · 相似去重 · 本地加密记录</sub> | [Releases](https://github.com/1Beyond1/PickPic/releases)<br>🕒 2026-11-26 |
 | **[Modern-Apps](https://github.com/vayun-mathur/Modern-Apps)**<br>👤 [vayun-mathur](https://github.com/vayun-mathur) · [F-Droid](https://f-droid.org/packages/com.vayunmathur.appstore/) | MA Photos：Modern Apps 开源套件里的相册应用，Material You 风格的图库。可调网格浏览，自带非破坏性编辑器（曲线 / HSL / 色阶 / 修图 / 液化 / 图层），以图搜图、按人物归类、文字搜图全部端侧完成，还有地图浏览、指纹加密私密相册和桌面小组件，F-Droid 可直接安装。同套件还有 MA 系列的邮件、音乐、地图等应用。<br><sub>F-Droid · 图库推荐 · Material You · 端侧 AI 搜图 · 完整编辑器 · 私密相册</sub> | [Releases](https://github.com/vayun-mathur/Modern-Apps/releases)<br>🕒 2026-12-09 |
-| **[Gallery](https://github.com/FossifyOrg/Gallery)**<br>👤 [FossifyOrg](https://github.com/FossifyOrg) | Fossify 图库：无广告、无多余权限的照片和视频浏览器，内置裁剪、旋转、绘制、滤镜等编辑功能，隐私优先，可完全离线使用。<br><sub>F-Droid · 图库相册 · 隐私优先 · 无广告 · 图片编辑 · 离线可用</sub> | [Releases](https://github.com/FossifyOrg/Gallery/releases)<br>🕒 2026-12-08 |
+| **[Gallery](https://github.com/FossifyOrg/Gallery)**<br>👤 [tibbi](https://github.com/tibbi) | Fossify 图库：无广告、无多余权限的照片和视频浏览器，内置裁剪、旋转、绘制、滤镜等编辑功能，隐私优先，可完全离线使用。<br><sub>F-Droid · 图库相册 · 隐私优先 · 无广告 · 图片编辑 · 离线可用</sub> | [Releases](https://github.com/FossifyOrg/Gallery/releases)<br>🕒 2026-12-08 |
 | **[ReFra](https://github.com/IacobIonut01/ReFra)**<br>👤 [IacobIonut01](https://github.com/IacobIonut01) · [F-Droid](https://f-droid.org/packages/com.dot.gallery/) | 用 Jetpack Compose 编写的现代 Android 图库，目标是做"大家想要的图库"，纯 FOSS 开源，无追踪。<br><sub>F-Droid · 图库相册 · Jetpack Compose · FOSS 开源 · 无追踪</sub> | [Releases](https://github.com/IacobIonut01/ReFra/releases)<br>🕒 2026-12-09 |
 | **[polang](https://github.com/littleseven/polang)**<br>👤 [littleseven](https://github.com/littleseven) | PoLang（破浪相册）：AI Agent 驱动的智能相册，用自然语言对话调度搜索/编辑/抠图/证件照/打标。MobileCLIP 语义搜索、以图搜图、人脸图谱全端侧，自研 OpenGL ES 美颜引擎。<br><sub>AI Agent 相册 · 端侧语义搜索 · 以图搜图 · 人脸识别 · 自研美颜引擎</sub> | [Releases](https://github.com/littleseven/polang/releases)<br>🕒 2026-12-05 |
 
@@ -241,7 +241,7 @@
 
 | 项目 | 介绍 · 特点 | 发行 · 更新 |
 |---|---|---|
-| **[android](https://github.com/SmartisanTech/android)**<br>👤 [SmartisanTech](https://github.com/SmartisanTech) | 锤子科技开源的一步（One Step）与大爆炸（Big Bang）功能源码：拖拽跨应用分享、按压文字智能拆词。供其他厂商/ROM 集成，是系统级功能源码，不是可安装的 ROM。<br><sub>锤子开源 · 一步 OneStep · 大爆炸 BigBang · 系统功能源码</sub> | [Releases](https://github.com/SmartisanTech/android/releases)<br>🕒 2023-01-13 |
+| **[android](https://github.com/SmartisanTech/android)**<br>👤 [zhangjizxc](https://github.com/zhangjizxc) | 锤子科技开源的一步（One Step）与大爆炸（Big Bang）功能源码：拖拽跨应用分享、按压文字智能拆词。供其他厂商/ROM 集成，是系统级功能源码，不是可安装的 ROM。<br><sub>锤子开源 · 一步 OneStep · 大爆炸 BigBang · 系统功能源码</sub> | [Releases](https://github.com/SmartisanTech/android/releases)<br>🕒 2023-01-13 |
 | **[SmartisanOS_APP_Port](https://github.com/People-11/SmartisanOS_APP_Port)**<br>👤 [People-11](https://github.com/People-11) | Smartisan OS 应用移植计划：把锤子系统的经典应用移植到现代类原生系统上的项目集合与 Wiki，并推荐更现代的复刻版本。<br><sub>锤子移植 · 应用合集 · Wiki · 类原生适配</sub> | [Releases](https://github.com/People-11/SmartisanOS_APP_Port/releases)<br>🕒 2026-12-01 |
 
 ### GKUI 图库 / 图像工具
@@ -282,15 +282,15 @@
 | 项目 | 介绍 · 特点 | 发行 · 更新 |
 |---|---|---|
 | **[KernelSU](https://github.com/tiann/KernelSU)**<br>👤 [tiann](https://github.com/tiann) | KernelSU —— 内核级 root 方案：在内核层实现 su 和权限管理，基于 metamodule 的模块系统，不改动 ramdisk，对 GKI 内核友好。是 Magisk 之外的主流 root 选择。<br><sub>Root 方案 · 内核级 · metamodule · GKI 友好 · 开源</sub> | [Releases](https://github.com/tiann/KernelSU/releases)<br>🕒 2026-12-09 |
-| **[SukiSU-Nova](https://github.com/SukiSU-Nova/SukiSU-Nova)**<br>👤 [SukiSU-Nova](https://github.com/SukiSU-Nova) | SukiSU Nova：从 KernelSU 演化而来的内核级 root 方案，加入 KPM 支持、内置 Zygisk（NyaZygisk，无需单独装）、App Profile 权限沙盒和主题商店。<br><sub>Root 方案 · KernelSU 衍生 · 内置 Zygisk · KPM · App Profile</sub> | [Releases](https://github.com/SukiSU-Nova/SukiSU-Nova/releases)<br>🕒 2026-11-17 |
-| **[BakaSU](https://github.com/Baka-SU/BakaSU)**<br>👤 [Baka-SU](https://github.com/Baka-SU) | BakaSU（原 ReSukiSU）：KernelSU 的下游分支，加入个人改动，支持非 GKI 和 GKI 1.0 内核，metamodule 模块系统与 App Profile。<br><sub>Root 方案 · KernelSU 衍生 · 非 GKI · GKI 1.0 · metamodule</sub> | [Releases](https://github.com/Baka-SU/BakaSU/releases)<br>🕒 2026-12-10 |
+| **[SukiSU-Nova](https://github.com/SukiSU-Nova/SukiSU-Nova)**<br>👤 [5ec1cff](https://github.com/5ec1cff) | SukiSU Nova：从 KernelSU 演化而来的内核级 root 方案，加入 KPM 支持、内置 Zygisk（NyaZygisk，无需单独装）、App Profile 权限沙盒和主题商店。<br><sub>Root 方案 · KernelSU 衍生 · 内置 Zygisk · KPM · App Profile</sub> | [Releases](https://github.com/SukiSU-Nova/SukiSU-Nova/releases)<br>🕒 2026-11-17 |
+| **[BakaSU](https://github.com/Baka-SU/BakaSU)**<br>👤 [AlexLiuDev233](https://github.com/AlexLiuDev233) | BakaSU（原 ReSukiSU）：KernelSU 的下游分支，加入个人改动，支持非 GKI 和 GKI 1.0 内核，metamodule 模块系统与 App Profile。<br><sub>Root 方案 · KernelSU 衍生 · 非 GKI · GKI 1.0 · metamodule</sub> | [Releases](https://github.com/Baka-SU/BakaSU/releases)<br>🕒 2026-12-10 |
 | **[KernelSU](https://github.com/KOWX712/KernelSU)**<br>👤 [KOWX712](https://github.com/KOWX712) | KOWX712 维护的 KernelSU 个人分支（personal fork），跟随上游并加入自己的调整。<br><sub>Root 方案 · KernelSU 分支 · 个人 fork · 内核级</sub> | [Releases](https://github.com/KOWX712/KernelSU/releases)<br>🕒 2026-12-08 |
 
 ### Xposed 框架
 
 | 项目 | 介绍 · 特点 | 发行 · 更新 |
 |---|---|---|
-| **[LSPosed](https://github.com/LSPosed/LSPosed)**<br>👤 [LSPosed](https://github.com/LSPosed) | LSPosed Framework：基于 LSPlant 的 ART Hook 框架，以 Riru/Zygisk 模块形式运行，提供与经典 Xposed 一致的 API。不改动 APK 就能让模块改变系统和应用行为，是安卓增强模块生态的基石。<br><sub>Hook 框架 · Xposed 继承 · LSPosed · Zygisk · ART Hook</sub> | [Releases](https://github.com/LSPosed/LSPosed/releases)<br>🕒 2026-10-14 |
+| **[LSPosed](https://github.com/LSPosed/LSPosed)**<br>👤 [yujincheng08](https://github.com/yujincheng08) | LSPosed Framework：基于 LSPlant 的 ART Hook 框架，以 Riru/Zygisk 模块形式运行，提供与经典 Xposed 一致的 API。不改动 APK 就能让模块改变系统和应用行为，是安卓增强模块生态的基石。<br><sub>Hook 框架 · Xposed 继承 · LSPosed · Zygisk · ART Hook</sub> | [Releases](https://github.com/LSPosed/LSPosed/releases)<br>🕒 2026-10-14 |
 
 ### Zygisk 实现
 
@@ -325,7 +325,7 @@
 |---|---|---|
 | **[OneStep4](https://github.com/SangLuoCN/OneStep4)**<br>👤 [SangLuoCN](https://github.com/SangLuoCN) | OneStep4.0：面向 root / 系统特权环境的多应用桌面容器，延续锤子 One Step 的多窗口交互，自身作为系统 Home，主窗口+多个侧边小窗口+应用栏，快速切换真实应用。需 Magisk 模块/systemless 权限。<br><sub>多窗口容器 · 系统 Home · One Step 延续 · Magisk 模块 · 需 Root</sub> | [Releases](https://github.com/SangLuoCN/OneStep4/releases)<br>🕒 2026-08-11 |
 | **[NativeComplements](https://github.com/AIXINJUELUOAI/NativeComplements)**<br>👤 [AIXINJUELUOAI](https://github.com/AIXINJUELUOAI) | 类原生补全计划：给类原生 Android 补上日常功能——小窗、后台管理、游戏模式、弹幕通知、骚扰拦截、防摇一摇、防误触、控制中心调整等。原生设置风格，不依赖无障碍，需 LSPosed（libxposed API 101）。<br><sub>功能补全 · LSPosed 模块 · 类原生适配 · 小窗 · 骚扰拦截</sub> | [Releases](https://github.com/AIXINJUELUOAI/NativeComplements/releases)<br>🕒 2026-12-04 |
-| **[com.hyper.sidebar](https://github.com/Xposed-Modules-Repo/com.hyper.sidebar)**<br>👤 [Xposed-Modules-Repo](https://github.com/Xposed-Modules-Repo) | Van Step：把 SmartisanOS 的 One Step 侧边栏和 Big Bang 拆词以 LSPosed 模块形式带入 HyperOS。边缘滑出查看最近图片/文件/剪贴板并拖拽分享，点按文字炸裂成可点词语。<br><sub>LSPosed 模块 · One Step · Big Bang · HyperOS · 侧边栏</sub> | [Releases](https://github.com/Xposed-Modules-Repo/com.hyper.sidebar/releases)<br>🕒 2026-07-27 |
+| **[com.hyper.sidebar](https://github.com/Xposed-Modules-Repo/com.hyper.sidebar)**<br>👤 [LAOBILAXI233](https://github.com/LAOBILAXI233) | Van Step：把 SmartisanOS 的 One Step 侧边栏和 Big Bang 拆词以 LSPosed 模块形式带入 HyperOS。边缘滑出查看最近图片/文件/剪贴板并拖拽分享，点按文字炸裂成可点词语。<br><sub>LSPosed 模块 · One Step · Big Bang · HyperOS · 侧边栏</sub> | [Releases](https://github.com/Xposed-Modules-Repo/com.hyper.sidebar/releases)<br>🕒 2026-07-27 |
 | **[freeform_update](https://github.com/gx-bangsong/freeform_update)**<br>👤 [gx-bangsong](https://github.com/gx-bangsong) | 米窗（Mi-FreeForm）更新版：基于官方 Mi-FreeForm 二改的小窗/自由窗口模块，需配合 Xposed 框架稳定运行，在类原生系统上实现小米式自由窗口。<br><sub>自由窗口 · 米窗二改 · Xposed · 类原生适配</sub> | [Releases](https://github.com/gx-bangsong/freeform_update/releases)<br>🕒 2026-10-18 |
 
 ### 系统动画美化
@@ -376,14 +376,14 @@
 
 | 项目 | 介绍 · 特点 | 发行 · 更新 |
 |---|---|---|
-| 🔴 **[LSPatch](https://github.com/LSPosed/LSPatch)**<br>👤 [LSPosed](https://github.com/LSPosed) | LSPatch：从 LSPosed 延伸的免 root Xposed 框架，通过重打包 APK 注入实现模块功能，适合没有 root 的设备。<br><sub>免 Root · Xposed 框架 · APK 注入 · LSPosed 衍生</sub> | [Releases](https://github.com/LSPosed/LSPatch/releases)<br>🕒 2023-12-13 |
+| 🔴 **[LSPatch](https://github.com/LSPosed/LSPatch)**<br>👤 [Dr-TSNG](https://github.com/Dr-TSNG) | LSPatch：从 LSPosed 延伸的免 root Xposed 框架，通过重打包 APK 注入实现模块功能，适合没有 root 的设备。<br><sub>免 Root · Xposed 框架 · APK 注入 · LSPosed 衍生</sub> | [Releases](https://github.com/LSPosed/LSPatch/releases)<br>🕒 2023-12-13 |
 | 🔴 **[degoogle](https://github.com/tycrek/degoogle)**<br>👤 [tycrek](https://github.com/tycrek) | 一份"去谷歌化"资源清单：列出 Google 产品的开源/隐私替代品、隐私技巧与链接。仓库已迁移到作者自建站，属于资料合集而非 App。<br><sub>去谷歌清单 · 资源合集 · 隐私指南 · 替代品索引</sub> | [Releases](https://github.com/tycrek/degoogle/releases)<br>🕒 2025-11-08 |
-| 🔴 **[OTA](https://github.com/pissarro-dev/OTA)**<br>👤 [pissarro-dev](https://github.com/pissarro-dev) | pissarro 各 ROM 的 OTA 在线升级配置文件仓库，负责让系统检测到更新并推送。<br><sub>OTA 配置 · 在线升级 · 更新推送</sub> | [Releases](https://github.com/pissarro-dev/OTA/releases)<br>🕒 2024-03-12 |
-| 🔴 **[device_xiaomi_pissarro](https://github.com/pissarro-dev/device_xiaomi_pissarro)**<br>👤 [pissarro-dev](https://github.com/pissarro-dev) | pissarro 的 LineageOS 设备树（device tree）—— 编译 ROM 必需的设备配置文件，定义了分区、驱动、硬件参数等。<br><sub>设备树 · LineageOS · ROM 编译必需 · pissarro</sub> | [Releases](https://github.com/pissarro-dev/device_xiaomi_pissarro/releases)<br>🕒 2024-07-20 |
-| 🔴 **[ReSuSFS](https://github.com/KernelSU-Modules-Repo/ReSuSFS)**<br>👤 [KernelSU-Modules-Repo](https://github.com/KernelSU-Modules-Repo) | ReSuSFS：把 SuSFS 变成开箱即用的 KernelSU 模块 + WebUI，内置防检测/隐藏脚本，一键强隐藏，还提供脚本管理器给高级用户，全在 WebUI 里操作。<br><sub>Root 隐藏 · KernelSU 模块 · SuSFS · WebUI · 一键隐藏</sub> | [Releases](https://github.com/KernelSU-Modules-Repo/ReSuSFS/releases)<br>🕒 2026-09-12 |
+| 🔴 **[OTA](https://github.com/pissarro-dev/OTA)**<br>👤 [rio004](https://github.com/rio004) | pissarro 各 ROM 的 OTA 在线升级配置文件仓库，负责让系统检测到更新并推送。<br><sub>OTA 配置 · 在线升级 · 更新推送</sub> | [Releases](https://github.com/pissarro-dev/OTA/releases)<br>🕒 2024-03-12 |
+| 🔴 **[device_xiaomi_pissarro](https://github.com/pissarro-dev/device_xiaomi_pissarro)**<br>👤 [rio004](https://github.com/rio004) | pissarro 的 LineageOS 设备树（device tree）—— 编译 ROM 必需的设备配置文件，定义了分区、驱动、硬件参数等。<br><sub>设备树 · LineageOS · ROM 编译必需 · pissarro</sub> | [Releases](https://github.com/pissarro-dev/device_xiaomi_pissarro/releases)<br>🕒 2024-07-20 |
+| 🔴 **[ReSuSFS](https://github.com/KernelSU-Modules-Repo/ReSuSFS)**<br>👤 [ahmed-alnassif](https://github.com/ahmed-alnassif) | ReSuSFS：把 SuSFS 变成开箱即用的 KernelSU 模块 + WebUI，内置防检测/隐藏脚本，一键强隐藏，还提供脚本管理器给高级用户，全在 WebUI 里操作。<br><sub>Root 隐藏 · KernelSU 模块 · SuSFS · WebUI · 一键隐藏</sub> | [Releases](https://github.com/KernelSU-Modules-Repo/ReSuSFS/releases)<br>🕒 2026-09-12 |
 | 🔴 **[kernel_xiaomi_mt6877](https://github.com/pissarro-dev/kernel_xiaomi_mt6877)**<br>👤 [pissarro-dev](https://github.com/pissarro-dev) | pissarro（天玑 920 / mt6877）的内核源码仓库，是给这台机器编译各种自定义内核、打 KSU/SuSFS 补丁的基础。<br><sub>内核源码 · 天玑920 · mt6877 · KSU 基础</sub> | [Releases](https://github.com/pissarro-dev/kernel_xiaomi_mt6877/releases)<br>🕒 2025-07-02 |
-| 🔴 **[vendor_xiaomi_pissarro](https://github.com/pissarro-dev/vendor_xiaomi_pissarro)**<br>👤 [pissarro-dev](https://github.com/pissarro-dev) | pissarro 的厂商 vendor 专有文件配置，编译 ROM 时提供闭源驱动与 HAL。<br><sub>vendor 文件 · 专有驱动 · ROM 编译必需</sub> | [Releases](https://github.com/pissarro-dev/vendor_xiaomi_pissarro/releases)<br>🕒 2024-07-10 |
-| 🔴 **[vendor_xiaomi_miuicamera-pissarro](https://github.com/pissarro-dev/vendor_xiaomi_miuicamera-pissarro)**<br>👤 [pissarro-dev](https://github.com/pissarro-dev) | 把小米 MIUI 相机（MiuiCamera）移植到 pissarro 类原生 ROM 的 vendor 配置，让原生系统上也能用成像更好的小米相机。<br><sub>小米相机移植 · vendor 配置 · 成像增强 · 类原生可用</sub> | [Releases](https://github.com/pissarro-dev/vendor_xiaomi_miuicamera-pissarro/releases)<br>🕒 2024-03-19 |
+| 🔴 **[vendor_xiaomi_pissarro](https://github.com/pissarro-dev/vendor_xiaomi_pissarro)**<br>👤 [rio004](https://github.com/rio004) | pissarro 的厂商 vendor 专有文件配置，编译 ROM 时提供闭源驱动与 HAL。<br><sub>vendor 文件 · 专有驱动 · ROM 编译必需</sub> | [Releases](https://github.com/pissarro-dev/vendor_xiaomi_pissarro/releases)<br>🕒 2024-07-10 |
+| 🔴 **[vendor_xiaomi_miuicamera-pissarro](https://github.com/pissarro-dev/vendor_xiaomi_miuicamera-pissarro)**<br>👤 [rio004](https://github.com/rio004) | 把小米 MIUI 相机（MiuiCamera）移植到 pissarro 类原生 ROM 的 vendor 配置，让原生系统上也能用成像更好的小米相机。<br><sub>小米相机移植 · vendor 配置 · 成像增强 · 类原生可用</sub> | [Releases](https://github.com/pissarro-dev/vendor_xiaomi_miuicamera-pissarro/releases)<br>🕒 2024-03-19 |
 
 ---
 
