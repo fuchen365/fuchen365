@@ -165,42 +165,23 @@
 | **[CryptoSafe](https://github.com/nemoXdev/CryptoSafe)**<br>👤 [nemoXdev](https://github.com/nemoXdev) · [F-Droid](https://f-droid.org/packages/com.cryptosafe.app/) | CryptoSafe：军规级文本加密的轻量离线 App，AES-256-GCM + Argon2id，加密文本完全离线、无网络，主打安全与隐私。<br><sub>F-Droid · 文本加密 · AES-256-GCM · Argon2id · 完全离线 · 隐私优先</sub> | [Releases](https://github.com/nemoXdev/CryptoSafe/releases)<br>🕒 2026-08-11 |
 | **[StegPonyAndroid](https://github.com/norsehorse-dev/StegPonyAndroid)**<br>👤 [norsehorse-dev](https://github.com/norsehorse-dev) | StegPony：把加密的消息或文件藏进普通照片（JPEG/PNG）或文本里，没有密钥就无从发现——无文件头、无签名、无固定布局。支持可否认的诱饵、age 加密、硬件安全密钥。<br><sub>隐写术 · 加密隐藏 · 可否认加密 · age 加密 · 隐私</sub> | [Releases](https://github.com/norsehorse-dev/StegPonyAndroid/releases)<br>🕒 2026-11-28 |
 
-### 通讯（拨号/短信/通讯录）
+### 通讯
 
 | 项目 | 介绍 · 特点 | 发行 · 更新 |
 |---|---|---|
 | **[Messages](https://github.com/an1ndra/Messages)**<br>👤 [an1ndra](https://github.com/an1ndra) | 简洁、私密的离线短信 App：Kotlin + Compose + Material 3 打造，无网络权限、无广告、无追踪，真正的短信/MMS 本地收发，克隆 Google Messages 的界面但完全离线。<br><sub>离线短信 · 无网络权限 · 无广告 · Material 3 · 隐私优先 · Google 信息替代</sub> | [Releases](https://github.com/an1ndra/Messages/releases)<br>🕒 2026-12-10 |
-| **[GKUIMessage](https://github.com/gx-bangsong/GKUIMessage)**<br>👤 [gx-bangsong](https://github.com/gx-bangsong) | 基于 LineageOS 短信改造的 GKUI 信息，加入验证码复制、短信分类等本土化功能。<br><sub>GKUI 移植 · 短信 · 验证码复制 · 短信分类</sub> | [Releases](https://github.com/gx-bangsong/GKUIMessage/releases)<br>🕒 2026-10-11 |
-| **[GKUIContacts](https://github.com/gx-bangsong/GKUIContacts)**<br>👤 [gx-bangsong](https://github.com/gx-bangsong) | 基于 LineageOS 联系人改造的 GKUI 通讯录，加入联系人分组、中文姓氏侧滑索引等实用功能。<br><sub>GKUI 移植 · 通讯录 · 联系人分组 · 中文姓氏索引</sub> | [Releases](https://github.com/gx-bangsong/GKUIContacts/releases)<br>🕒 2026-12-10 |
-| **[GKUIDialer](https://github.com/gx-bangsong/GKUIDialer)**<br>👤 [gx-bangsong](https://github.com/gx-bangsong) | 基于 LineageOS 拨号改造的 GKUI 拨号，加入号码标记、骚扰拦截等本土化功能。<br><sub>GKUI 移植 · 拨号 · 号码标记 · 骚扰拦截</sub> | [Releases](https://github.com/gx-bangsong/GKUIDialer/releases)<br>🕒 2026-12-10 |
 
 ### 日历
 
 | 项目 | 介绍 · 特点 | 发行 · 更新 |
 |---|---|---|
 | **[Etar-Calendar](https://github.com/Etar-Group/Etar-Calendar)**<br>👤 [Etar-Group](https://github.com/Etar-Group) · [F-Droid](https://f-droid.org/packages/ws.xsoh.etar/) | Etar 日历：开源、Material 设计的日历，AOSP 日历的增强版，月/周/日视图、日程、提醒，干净好用。GKUI 日历也是基于它改造的。<br><sub>F-Droid · 日历 · Material 设计 · AOSP 增强 · 开源</sub> | [Releases](https://github.com/Etar-Group/Etar-Calendar/releases)<br>🕒 2026-12-06 |
-| **[GKUICalendar](https://github.com/gx-bangsong/GKUICalendar)**<br>👤 [gx-bangsong](https://github.com/gx-bangsong) · [F-Droid](https://f-droid.org/packages/ws.xsoh.etar/) | 基于 Etar 日历改造的 GKUI 日历，加入轮班排班、农历显示、生理期、限行订阅、日期跳转和推算等本土化功能。<br><sub>F-Droid · GKUI 移植 · 日历 · 农历 · 轮班排班 · 本土化</sub> | [Releases](https://github.com/gx-bangsong/GKUICalendar/releases)<br>🕒 2026-12-10 |
 
 ### 时钟
 
 | 项目 | 介绍 · 特点 | 发行 · 更新 |
 |---|---|---|
 | **[Clock](https://github.com/BlackyHawky/Clock)**<br>👤 [BlackyHawky](https://github.com/BlackyHawky) · [F-Droid](https://f-droid.org/packages/com.best.deskclock/) | 隐私优先、高度可定制的开源时钟 App，灵感来自 AOSP Clock。现代设计 + 强大功能（闹钟、世界时钟、秒表、计时器、桌面小组件），透明无追踪。<br><sub>F-Droid · 时钟 · 隐私优先 · 高度可定制 · 桌面小组件</sub> | [Releases](https://github.com/BlackyHawky/Clock/releases)<br>🕒 2026-12-07 |
-| **[SmartisanClock-Revived](https://github.com/Mangi-11/SmartisanClock-Revived)**<br>👤 [Mangi-11](https://github.com/Mangi-11) | 用现代 Android 技术栈逆向复刻锤子时钟：保留经典拉环和新版滑尺两套计时器、秒针微回弹等机械手感细节，同时重写时间基准与系统调度，适配高刷高分屏。<br><sub>锤子复刻 · 时钟 · 拟物机械感 · 拉环计时 · 现代重写</sub> | [Releases](https://github.com/Mangi-11/SmartisanClock-Revived/releases)<br>🕒 2026-07-13 |
-| **[android_packages_apps_DeskClock](https://github.com/gx-bangsong/android_packages_apps_DeskClock)**<br>👤 [gx-bangsong](https://github.com/gx-bangsong) | 基于 LineageOS 时钟改造的 GKUI 时钟，加入跳过节假日、大小周、轮班和快捷计时器等本土化功能。<br><sub>GKUI 移植 · 时钟 · 轮班大小周 · 本土化</sub> | [Releases](https://github.com/gx-bangsong/android_packages_apps_DeskClock/releases)<br>🕒 2026-12-09 |
-
-### 计算器
-
-| 项目 | 介绍 · 特点 | 发行 · 更新 |
-|---|---|---|
-| **[GKUICalculator](https://github.com/gx-bangsong/GKUICalculator)**<br>👤 [gx-bangsong](https://github.com/gx-bangsong) | 基于 LineageOS ExactCalculator 改造的 GKUI 计算器，加入单位换算、房贷、个税等本土化计算工具，同时提供 AOSP 构建和独立 Gradle 构建。<br><sub>GKUI 移植 · 计算器 · 单位换算 · 房贷个税 · 本土化</sub> | [Releases](https://github.com/gx-bangsong/GKUICalculator/releases)<br>🕒 2026-12-10 |
-
-### 天气
-
-| 项目 | 介绍 · 特点 | 发行 · 更新 |
-|---|---|---|
-| **[SmartisanWeather-Revived](https://github.com/Mangi-11/SmartisanWeather-Revived)**<br>👤 [Mangi-11](https://github.com/Mangi-11) | 用现代技术栈逆向复刻锤子天气：保留白灰黑拟物质感、随天气变化的背景和细腻动画，并把天气源换成更准的小米天气（国内）/ AccuWeather（全球）。<br><sub>锤子复刻 · 天气 · 小米天气数据源 · 拟物设计 · Jetpack Compose</sub> | [Releases](https://github.com/Mangi-11/SmartisanWeather-Revived/releases)<br>🕒 2026-12-04 |
-| **[android_packages_services_OmniJaws](https://github.com/gx-bangsong/android_packages_services_OmniJaws)**<br>👤 [gx-bangsong](https://github.com/gx-bangsong) | GKUI 天气的后台服务（OmniJaws）：从 OpenWeatherMap / Yahoo 拉取天气数据，供锁屏和天气 App 使用。<br><sub>GKUI 移植 · 天气服务 · OmniJaws · 锁屏天气</sub> | [Releases](https://github.com/gx-bangsong/android_packages_services_OmniJaws/releases)<br>🕒 2026-10-17 |
 
 ### 记账
 
@@ -230,9 +211,7 @@
 | 项目 | 介绍 · 特点 | 发行 · 更新 |
 |---|---|---|
 | **[MonsterMusic](https://github.com/ZTFtrue/MonsterMusic)**<br>👤 [ZTFtrue](https://github.com/ZTFtrue) · [F-Droid](https://f-droid.org/packages/com.ztftrue.music/) | 现代、隐私优先的离线音乐播放器，基于原生 C DSP 音频引擎，主打高音质本地播放。支持多架构（arm64/arm32/x86），无广告、无追踪。<br><sub>F-Droid · 离线播放 · C DSP 引擎 · 高音质 · 隐私优先 · 多架构</sub> | [Releases](https://github.com/ZTFtrue/MonsterMusic/releases)<br>🕒 2026-12-07 |
-| **[SmartisanMusic-Revived](https://github.com/Mangi-11/SmartisanMusic-Revived)**<br>👤 [Mangi-11](https://github.com/Mangi-11) | 用现代 Android 技术栈（Jetpack Compose）逆向复刻锤子音乐 8.1.0：黑胶唱盘、唱针、搓碟、爆豆音等拟物交互全部保留，媒体扫描/播放/队列/收藏基于公开 API 重写，只读播放本地音乐。<br><sub>锤子复刻 · 拟物设计 · Jetpack Compose · 本地播放 · 开源重写</sub> | [Releases](https://github.com/Mangi-11/SmartisanMusic-Revived/releases)<br>🕒 2026-09-10 |
 | **[latentjam](https://github.com/Nikita-sud/latentjam)**<br>👤 [Nikita-sud](https://github.com/Nikita-sud) · [F-Droid](https://f-droid.org/packages/io.github.nikitasud.latentjam.kmp/) | "懂你音乐库"的本地播放器：选一首歌，它的 SMART 智能随机会播放曲库里"听起来契合"的下一首。完全离线、无需账号、无网络权限、无广告、无分析。<br><sub>F-Droid · 离线播放 · 智能随机 · 端上 neural · 无账号 · 无网络权限</sub> | [Releases](https://github.com/Nikita-sud/latentjam/releases)<br>🕒 2026-12-01 |
-| **[SmartisanMusic-Revived](https://github.com/ODDSTEP/SmartisanMusic-Revived)**<br>👤 [ODDSTEP](https://github.com/ODDSTEP) | 锤子音乐复刻版（另一个实现）：Compose + Media3 本地播放器，三引擎解码、USB DAC 独占、18 套主题；本地播放全离线，另可选接入 B站/网易云在线音乐与 Lazer 插件市场。<br><sub>锤子复刻 · 本地播放全离线 · USB DAC · 三引擎解码 · 18 套主题 · 可选在线</sub> | [Releases](https://github.com/ODDSTEP/SmartisanMusic-Revived/releases)<br>🕒 2026-12-10 |
 
 ### 录音与语音
 
@@ -240,20 +219,40 @@
 |---|---|---|
 | **[Microphone](https://github.com/bitplane/Microphone)**<br>👤 [bitplane](https://github.com/bitplane) | 一个极简的 Android 麦克风 App，老牌开源项目，就是打开麦克风（可录音），无多余功能。<br><sub>开源 · 麦克风 · 极简 · 录音</sub> | [Releases](https://github.com/bitplane/Microphone/releases)<br>🕒 2026-12-04 |
 | **[simple-voice-tools-for-trans](https://github.com/theforeveriris/simple-voice-tools-for-trans)**<br>👤 [theforeveriris](https://github.com/theforeveriris) | 基于 Web Audio API 的嗓音检测/分析/训练工具：对着麦克风说话，实时显示基频 F0、共振峰 F1/F2、能量曲线，判断嗓音落在男女声区间的哪里。支持网页、PWA 和安卓应用（跨性别嗓音训练常用）。<br><sub>嗓音训练 · 实时基频分析 · 共振峰 · PWA+安卓 · 隐私本地</sub> | [Releases](https://github.com/theforeveriris/simple-voice-tools-for-trans/releases)<br>🕒 2026-12-01 |
-| **[GKUIRecorder](https://github.com/gx-bangsong/GKUIRecorder)**<br>👤 [gx-bangsong](https://github.com/gx-bangsong) | 基于 LineageOS 录音机改造，加入打点标记和语音转文字功能的 GKUI 录音机。<br><sub>GKUI 移植 · 录音机 · 打点标记 · 语音转文字</sub> | [Releases](https://github.com/gx-bangsong/GKUIRecorder/releases)<br>🕒 2026-12-06 |
 
 ### 游戏
 
 | 项目 | 介绍 · 特点 | 发行 · 更新 |
 |---|---|---|
 | **[SudokuYou](https://github.com/Galaxy-rio/SudokuYou)**<br>👤 [Galaxy-rio](https://github.com/Galaxy-rio) · [F-Droid](https://f-droid.org/packages/com.galaxyrio.sudokusolver/) | 免费开源的数独游戏：本地生成 9×9 唯一解题目，四级难度，带人类风格的逻辑提示与讲解、棋盘工具、导入导出，完全离线、无追踪。<br><sub>F-Droid · 数独游戏 · 完全离线 · 逻辑提示 · 无追踪</sub> | [Releases](https://github.com/Galaxy-rio/SudokuYou/releases)<br>🕒 2026-12-09 |
-| **[GKUIGameSpace](https://github.com/gx-bangsong/GKUIGameSpace)**<br>👤 [gx-bangsong](https://github.com/gx-bangsong) | 基于 crDroid 游戏空间改造，加入计时器等功能，并像澎湃 OS 那样整合了视频工具箱的游戏空间 App。<br><sub>游戏空间 · GKUI 移植 · 计时器 · 视频工具箱</sub> | [Releases](https://github.com/gx-bangsong/GKUIGameSpace/releases)<br>🕒 2026-10-15 |
 
 ### AI 助手
 
 | 项目 | 介绍 · 特点 | 发行 · 更新 |
 |---|---|---|
 | **[Eta](https://github.com/Mangi-11/Eta)**<br>👤 [Mangi-11](https://github.com/Mangi-11) | Eta：大模型时代的 Android 系统级 AI 助手 / 手机 Agent，对标厂商预装的一方助手。直连系统与 ROM 底层数据和"小布记忆"，按需检索通知、验证码、相册、录音、便签、健康等个人上下文，跨应用执行任务。（需要 LSPosed 等环境）<br><sub>系统级 AI · 手机 Agent · 个人上下文 · 跨应用操作 · 需 LSPosed</sub> | [Releases](https://github.com/Mangi-11/Eta/releases)<br>🕒 2026-12-10 |
+
+### 开源资源清单
+
+| 项目 | 介绍 · 特点 | 发行 · 更新 |
+|---|---|---|
+| **[HelloGitHub](https://github.com/521xueweihan/HelloGitHub)**<br>👤 [521xueweihan](https://github.com/521xueweihan) | HelloGitHub：分享 GitHub 上有趣、入门级开源项目的月刊/清单，中文社区发现好项目的经典资源（star 极高）。属于资源合集，不是 App。<br><sub>资源合集 · 开源月刊 · 入门项目 · 中文社区</sub> | [Releases](https://github.com/521xueweihan/HelloGitHub/releases)<br>🕒 2026-11-27 |
+
+### 锤子（Smartisan）复刻应用
+
+| 项目 | 介绍 · 特点 | 发行 · 更新 |
+|---|---|---|
+| **[SmartisanMusic-Revived](https://github.com/Mangi-11/SmartisanMusic-Revived)**<br>👤 [Mangi-11](https://github.com/Mangi-11) | 用现代 Android 技术栈（Jetpack Compose）逆向复刻锤子音乐 8.1.0：黑胶唱盘、唱针、搓碟、爆豆音等拟物交互全部保留，媒体扫描/播放/队列/收藏基于公开 API 重写，只读播放本地音乐。<br><sub>锤子复刻 · 拟物设计 · Jetpack Compose · 本地播放 · 开源重写</sub> | [Releases](https://github.com/Mangi-11/SmartisanMusic-Revived/releases)<br>🕒 2026-09-10 |
+| **[SmartisanWeather-Revived](https://github.com/Mangi-11/SmartisanWeather-Revived)**<br>👤 [Mangi-11](https://github.com/Mangi-11) | 用现代技术栈逆向复刻锤子天气：保留白灰黑拟物质感、随天气变化的背景和细腻动画，并把天气源换成更准的小米天气（国内）/ AccuWeather（全球）。<br><sub>锤子复刻 · 天气 · 小米天气数据源 · 拟物设计 · Jetpack Compose</sub> | [Releases](https://github.com/Mangi-11/SmartisanWeather-Revived/releases)<br>🕒 2026-12-04 |
+| **[SmartisanClock-Revived](https://github.com/Mangi-11/SmartisanClock-Revived)**<br>👤 [Mangi-11](https://github.com/Mangi-11) | 用现代 Android 技术栈逆向复刻锤子时钟：保留经典拉环和新版滑尺两套计时器、秒针微回弹等机械手感细节，同时重写时间基准与系统调度，适配高刷高分屏。<br><sub>锤子复刻 · 时钟 · 拟物机械感 · 拉环计时 · 现代重写</sub> | [Releases](https://github.com/Mangi-11/SmartisanClock-Revived/releases)<br>🕒 2026-07-13 |
+| **[SmartisanMusic-Revived](https://github.com/ODDSTEP/SmartisanMusic-Revived)**<br>👤 [ODDSTEP](https://github.com/ODDSTEP) | 锤子音乐复刻版（另一个实现）：Compose + Media3 本地播放器，三引擎解码、USB DAC 独占、18 套主题；本地播放全离线，另可选接入 B站/网易云在线音乐与 Lazer 插件市场。<br><sub>锤子复刻 · 本地播放全离线 · USB DAC · 三引擎解码 · 18 套主题 · 可选在线</sub> | [Releases](https://github.com/ODDSTEP/SmartisanMusic-Revived/releases)<br>🕒 2026-12-10 |
+
+### 锤子（Smartisan）开源移植
+
+| 项目 | 介绍 · 特点 | 发行 · 更新 |
+|---|---|---|
+| **[android](https://github.com/SmartisanTech/android)**<br>👤 [SmartisanTech](https://github.com/SmartisanTech) | 锤子科技开源的一步（One Step）与大爆炸（Big Bang）功能源码：拖拽跨应用分享、按压文字智能拆词。供其他厂商/ROM 集成，是系统级功能源码，不是可安装的 ROM。<br><sub>锤子开源 · 一步 OneStep · 大爆炸 BigBang · 系统功能源码</sub> | [Releases](https://github.com/SmartisanTech/android/releases)<br>🕒 2023-01-13 |
+| **[SmartisanOS_APP_Port](https://github.com/People-11/SmartisanOS_APP_Port)**<br>👤 [People-11](https://github.com/People-11) | Smartisan OS 应用移植计划：把锤子系统的经典应用移植到现代类原生系统上的项目集合与 Wiki，并推荐更现代的复刻版本。<br><sub>锤子移植 · 应用合集 · Wiki · 类原生适配</sub> | [Releases](https://github.com/People-11/SmartisanOS_APP_Port/releases)<br>🕒 2026-12-01 |
 
 ### GKUI 图库 / 图像工具
 
@@ -262,18 +261,19 @@
 | **[GKUIPhotos](https://github.com/gx-bangsong/GKUIPhotos)**<br>👤 [gx-bangsong](https://github.com/gx-bangsong) | 基于 LineageOS Glimpse 改造的 GKUI 图库：在浏览播放之外加了照片编辑、证件照制作、图像工具箱、视频转 GIF、拼图、私密相册和证件夹。<br><sub>GKUI 移植 · 图库相册 · 证件照 · 私密相册 · GIF 编辑</sub> | [Releases](https://github.com/gx-bangsong/GKUIPhotos/releases)<br>🕒 2026-12-10 |
 | **[GKUICanvas](https://github.com/gx-bangsong/GKUICanvas)**<br>👤 [gx-bangsong](https://github.com/gx-bangsong) | 基于 LineageOS 图像编辑工具改造，作为 GKUI 相册配套的最新图像编辑器。<br><sub>GKUI 移植 · 图像编辑 · 相册配套</sub> | [Releases](https://github.com/gx-bangsong/GKUICanvas/releases)<br>🕒 2026-10-23 |
 
-### 锤子/GKUI 移植计划
+### GKUI 系统应用移植
 
 | 项目 | 介绍 · 特点 | 发行 · 更新 |
 |---|---|---|
-| **[android](https://github.com/SmartisanTech/android)**<br>👤 [SmartisanTech](https://github.com/SmartisanTech) | 锤子科技开源的一步（One Step）与大爆炸（Big Bang）功能源码：拖拽跨应用分享、按压文字智能拆词。供其他厂商/ROM 集成，是系统级功能源码，不是可安装的 ROM。<br><sub>锤子开源 · 一步 OneStep · 大爆炸 BigBang · 系统功能源码</sub> | [Releases](https://github.com/SmartisanTech/android/releases)<br>🕒 2023-01-13 |
-| **[SmartisanOS_APP_Port](https://github.com/People-11/SmartisanOS_APP_Port)**<br>👤 [People-11](https://github.com/People-11) | Smartisan OS 应用移植计划：把锤子系统的经典应用移植到现代类原生系统上的项目集合与 Wiki，并推荐更现代的复刻版本。<br><sub>锤子移植 · 应用合集 · Wiki · 类原生适配</sub> | [Releases](https://github.com/People-11/SmartisanOS_APP_Port/releases)<br>🕒 2026-12-01 |
-
-### 开源资源清单
-
-| 项目 | 介绍 · 特点 | 发行 · 更新 |
-|---|---|---|
-| **[HelloGitHub](https://github.com/521xueweihan/HelloGitHub)**<br>👤 [521xueweihan](https://github.com/521xueweihan) | HelloGitHub：分享 GitHub 上有趣、入门级开源项目的月刊/清单，中文社区发现好项目的经典资源（star 极高）。属于资源合集，不是 App。<br><sub>资源合集 · 开源月刊 · 入门项目 · 中文社区</sub> | [Releases](https://github.com/521xueweihan/HelloGitHub/releases)<br>🕒 2026-11-27 |
+| **[GKUICalendar](https://github.com/gx-bangsong/GKUICalendar)**<br>👤 [gx-bangsong](https://github.com/gx-bangsong) · [F-Droid](https://f-droid.org/packages/ws.xsoh.etar/) | 基于 Etar 日历改造的 GKUI 日历，加入轮班排班、农历显示、生理期、限行订阅、日期跳转和推算等本土化功能。<br><sub>F-Droid · GKUI 移植 · 日历 · 农历 · 轮班排班 · 本土化</sub> | [Releases](https://github.com/gx-bangsong/GKUICalendar/releases)<br>🕒 2026-12-10 |
+| **[GKUICalculator](https://github.com/gx-bangsong/GKUICalculator)**<br>👤 [gx-bangsong](https://github.com/gx-bangsong) | 基于 LineageOS ExactCalculator 改造的 GKUI 计算器，加入单位换算、房贷、个税等本土化计算工具，同时提供 AOSP 构建和独立 Gradle 构建。<br><sub>GKUI 移植 · 计算器 · 单位换算 · 房贷个税 · 本土化</sub> | [Releases](https://github.com/gx-bangsong/GKUICalculator/releases)<br>🕒 2026-12-10 |
+| **[android_packages_apps_DeskClock](https://github.com/gx-bangsong/android_packages_apps_DeskClock)**<br>👤 [gx-bangsong](https://github.com/gx-bangsong) | 基于 LineageOS 时钟改造的 GKUI 时钟，加入跳过节假日、大小周、轮班和快捷计时器等本土化功能。<br><sub>GKUI 移植 · 时钟 · 轮班大小周 · 本土化</sub> | [Releases](https://github.com/gx-bangsong/android_packages_apps_DeskClock/releases)<br>🕒 2026-12-09 |
+| **[GKUIMessage](https://github.com/gx-bangsong/GKUIMessage)**<br>👤 [gx-bangsong](https://github.com/gx-bangsong) | 基于 LineageOS 短信改造的 GKUI 信息，加入验证码复制、短信分类等本土化功能。<br><sub>GKUI 移植 · 短信 · 验证码复制 · 短信分类</sub> | [Releases](https://github.com/gx-bangsong/GKUIMessage/releases)<br>🕒 2026-10-11 |
+| **[GKUIContacts](https://github.com/gx-bangsong/GKUIContacts)**<br>👤 [gx-bangsong](https://github.com/gx-bangsong) | 基于 LineageOS 联系人改造的 GKUI 通讯录，加入联系人分组、中文姓氏侧滑索引等实用功能。<br><sub>GKUI 移植 · 通讯录 · 联系人分组 · 中文姓氏索引</sub> | [Releases](https://github.com/gx-bangsong/GKUIContacts/releases)<br>🕒 2026-12-10 |
+| **[GKUIRecorder](https://github.com/gx-bangsong/GKUIRecorder)**<br>👤 [gx-bangsong](https://github.com/gx-bangsong) | 基于 LineageOS 录音机改造，加入打点标记和语音转文字功能的 GKUI 录音机。<br><sub>GKUI 移植 · 录音机 · 打点标记 · 语音转文字</sub> | [Releases](https://github.com/gx-bangsong/GKUIRecorder/releases)<br>🕒 2026-12-06 |
+| **[GKUIGameSpace](https://github.com/gx-bangsong/GKUIGameSpace)**<br>👤 [gx-bangsong](https://github.com/gx-bangsong) | 基于 crDroid 游戏空间改造，加入计时器等功能，并像澎湃 OS 那样整合了视频工具箱的游戏空间 App。<br><sub>游戏空间 · GKUI 移植 · 计时器 · 视频工具箱</sub> | [Releases](https://github.com/gx-bangsong/GKUIGameSpace/releases)<br>🕒 2026-10-15 |
+| **[GKUIDialer](https://github.com/gx-bangsong/GKUIDialer)**<br>👤 [gx-bangsong](https://github.com/gx-bangsong) | 基于 LineageOS 拨号改造的 GKUI 拨号，加入号码标记、骚扰拦截等本土化功能。<br><sub>GKUI 移植 · 拨号 · 号码标记 · 骚扰拦截</sub> | [Releases](https://github.com/gx-bangsong/GKUIDialer/releases)<br>🕒 2026-12-10 |
+| **[android_packages_services_OmniJaws](https://github.com/gx-bangsong/android_packages_services_OmniJaws)**<br>👤 [gx-bangsong](https://github.com/gx-bangsong) | GKUI 天气的后台服务（OmniJaws）：从 OpenWeatherMap / Yahoo 拉取天气数据，供锁屏和天气 App 使用。<br><sub>GKUI 移植 · 天气服务 · OmniJaws · 锁屏天气</sub> | [Releases](https://github.com/gx-bangsong/android_packages_services_OmniJaws/releases)<br>🕒 2026-10-17 |
 
 ### 🔴 已归档 · 只读
 
