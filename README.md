@@ -7,7 +7,7 @@
 一位红米 Note 11 Pro 用户、开源爱好者发现并收集整理的项目推荐：能刷的 ROM 与内核、好用的开源 App、Root 与 Magisk / KernelSU 模块。
 
 [![可刷ROM](https://img.shields.io/badge/可刷ROM-5-ff7b72?style=for-the-badge)](https://github.com/fuchen365/fuchen365.github.io)
-[![APP](https://img.shields.io/badge/APP-61-3fb950?style=for-the-badge)](https://github.com/fuchen365/fuchen365.github.io)
+[![APP](https://img.shields.io/badge/APP-62-3fb950?style=for-the-badge)](https://github.com/fuchen365/fuchen365.github.io)
 [![Module](https://img.shields.io/badge/Module-29-bc8cff?style=for-the-badge)](https://github.com/fuchen365/fuchen365.github.io)
 
 <a href="https://fuchen365.github.io" target="_blank"><b>🌐 打开收藏主页（大卡片 + 搜索 + F-Droid 徽章）</b></a>
@@ -67,7 +67,7 @@
 
 ---
 
-## 📱 收集的 APPS（60）
+## 📱 收集的 APPS（61）
 
 > 输入法、工具、通讯、图库、音乐、天气等日常实用的开源 App。
 
@@ -117,6 +117,7 @@
 
 | 项目 | 介绍 · 特点 | 发行 · 更新 |
 |---|---|---|
+| **[DNA-desktop](https://github.com/lanweikayu/DNA-desktop)**<br>👤 [lanweikayu](https://github.com/lanweikayu) | DNA-Android 的 Linux 桌面工作台，面向 ROM 开发者，基于 Avalonia UI（.NET 10）+ x86_64 原生工具链，装后终端输入 DNA 启动。图形化完成镜像解包/打包/编辑：支持 payload.bin、dat/br、img（sparse/ext4/erofs/f2fs/super/kernel）、super 智能分槽，导出权限配置，ext4/erofs/f2fs 合成与格式互转、boot/kernel 重打包，内置带安全沙箱的文件管理器与编辑预览工具。<br><sub>ROM 桌面工作台 · Linux x86_64 · Avalonia/.NET · 镜像解包打包 · super 分槽 · 文件管理器</sub> | [Releases](https://github.com/lanweikayu/DNA-desktop/releases)<br>🕒 2026-12-05 |
 | **[ChenAxic](https://github.com/TGRAsa7/ChenAxic)**<br>👤 [TGRAsa7](https://github.com/TGRAsa7) | ChenAxic：基于 Compose + MIUIX 风格的 Android 线刷/刷机工具 App，支持小米线刷、Fastboot/FastbootD、ADB Sideload、OPPO/Realme/OnePlus 线刷、高通 9008 EDL、刷入 KernelSU。需 root，作者声明为闭源软件。<br><sub>线刷工具 · 9008 EDL · Fastboot · 小米/OPPO · 刷 KernelSU · 闭源软件</sub> | [Releases](https://github.com/TGRAsa7/ChenAxic/releases)<br>🕒 2026-11-23 |
 | **[Droidlog](https://github.com/starf233-2/Droidlog)**<br>👤 [starf233-2](https://github.com/starf233-2) | Android 日志采集与分析桌面应用（Windows/macOS/Linux）：一根数据线把 logcat、内核日志、崩溃现场、Recovery 日志收进一个可过滤、可标记、可导出的窗口。内置 adb，Tauri+Rust 开发，不是手机 App。<br><sub>桌面工具 · 日志分析 · 崩溃取证 · 内置 adb · Tauri+Rust · 跨平台</sub> | [Releases](https://github.com/starf233-2/Droidlog/releases)<br>🕒 2026-10-07 |
 | **[DNA-Android-CN](https://github.com/nidiyy45/DNA-Android-CN)**<br>👤 [nidiyy45](https://github.com/nidiyy45) | DNA-Android 简体中文汉化版 —— 一款手机上就能用的"ROM 工具箱 App"：直接在 Android 设备上解包/重新打包/修补/修改系统镜像（bin/dat/img/zstd/super 等格式），调整 ext4 分区大小，无需电脑，是玩机折腾分区的利器。<br><sub>ROM 工具箱 · 手机端解包打包 · 中文汉化 · 免电脑 · 分区镜像修改 · ext4 调整</sub> | [Releases](https://github.com/nidiyy45/DNA-Android-CN/releases)<br>🕒 2026-10-17 |
