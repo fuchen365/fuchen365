@@ -7,8 +7,8 @@
 一位红米 Note 11 Pro 用户、开源爱好者发现并收集整理的项目推荐：能刷的 ROM 与内核、好用的开源 App、Root 与 Magisk / KernelSU 模块。
 
 [![可刷ROM](https://img.shields.io/badge/可刷ROM-5-ff7b72?style=for-the-badge)](https://github.com/fuchen365/fuchen365.github.io)
-[![APP](https://img.shields.io/badge/APP-62-3fb950?style=for-the-badge)](https://github.com/fuchen365/fuchen365.github.io)
-[![Module](https://img.shields.io/badge/Module-29-bc8cff?style=for-the-badge)](https://github.com/fuchen365/fuchen365.github.io)
+[![APP](https://img.shields.io/badge/APP-60-3fb950?style=for-the-badge)](https://github.com/fuchen365/fuchen365.github.io)
+[![Module](https://img.shields.io/badge/Module-27-bc8cff?style=for-the-badge)](https://github.com/fuchen365/fuchen365.github.io)
 
 <a href="https://fuchen365.github.io" target="_blank"><b>🌐 打开收藏主页（大卡片 + 搜索 + F-Droid 徽章）</b></a>
 
@@ -67,7 +67,7 @@
 
 ---
 
-## 📱 收集的 APPS（61）
+## 📱 收集的 APPS（59）
 
 > 输入法、工具、通讯、图库、音乐、天气等日常实用的开源 App。
 
@@ -251,7 +251,6 @@
 | 项目 | 介绍 · 特点 | 发行 · 更新 |
 |---|---|---|
 | **[GKUIPhotos](https://github.com/gx-bangsong/GKUIPhotos)**<br>👤 [gx-bangsong](https://github.com/gx-bangsong) | 基于 LineageOS Glimpse 改造的 GKUI 图库：在浏览播放之外加了照片编辑、证件照制作、图像工具箱、视频转 GIF、拼图、私密相册和证件夹。<br><sub>GKUI 移植 · 图库相册 · 证件照 · 私密相册 · GIF 编辑</sub> | [Releases](https://github.com/gx-bangsong/GKUIPhotos/releases)<br>🕒 2026-12-10 |
-| **[GKUICanvas](https://github.com/gx-bangsong/GKUICanvas)**<br>👤 [gx-bangsong](https://github.com/gx-bangsong) | 基于 LineageOS 图像编辑工具改造，作为 GKUI 相册配套的最新图像编辑器。<br><sub>GKUI 移植 · 图像编辑 · 相册配套</sub> | [Releases](https://github.com/gx-bangsong/GKUICanvas/releases)<br>🕒 2026-10-23 |
 
 ### GKUI 系统应用移植
 
@@ -265,11 +264,10 @@
 | **[GKUIRecorder](https://github.com/gx-bangsong/GKUIRecorder)**<br>👤 [gx-bangsong](https://github.com/gx-bangsong) | 基于 LineageOS 录音机改造，加入打点标记和语音转文字功能的 GKUI 录音机。<br><sub>GKUI 移植 · 录音机 · 打点标记 · 语音转文字</sub> | [Releases](https://github.com/gx-bangsong/GKUIRecorder/releases)<br>🕒 2026-12-06 |
 | **[GKUIGameSpace](https://github.com/gx-bangsong/GKUIGameSpace)**<br>👤 [gx-bangsong](https://github.com/gx-bangsong) | 基于 crDroid 游戏空间改造，加入计时器等功能，并像澎湃 OS 那样整合了视频工具箱的游戏空间 App。<br><sub>游戏空间 · GKUI 移植 · 计时器 · 视频工具箱</sub> | [Releases](https://github.com/gx-bangsong/GKUIGameSpace/releases)<br>🕒 2026-10-15 |
 | **[GKUIDialer](https://github.com/gx-bangsong/GKUIDialer)**<br>👤 [gx-bangsong](https://github.com/gx-bangsong) | 基于 LineageOS 拨号改造的 GKUI 拨号，加入号码标记、骚扰拦截等本土化功能。<br><sub>GKUI 移植 · 拨号 · 号码标记 · 骚扰拦截</sub> | [Releases](https://github.com/gx-bangsong/GKUIDialer/releases)<br>🕒 2026-12-10 |
-| **[android_packages_services_OmniJaws](https://github.com/gx-bangsong/android_packages_services_OmniJaws)**<br>👤 [gx-bangsong](https://github.com/gx-bangsong) | GKUI 天气的后台服务（OmniJaws）：从 OpenWeatherMap / Yahoo 拉取天气数据，供锁屏和天气 App 使用。<br><sub>GKUI 移植 · 天气服务 · OmniJaws · 锁屏天气</sub> | [Releases](https://github.com/gx-bangsong/android_packages_services_OmniJaws/releases)<br>🕒 2026-10-17 |
 
 ---
 
-## 🧩 模块（27）
+## 🧩 模块（25）
 
 > Magisk / KernelSU / LSPosed / Xposed 模块与 root 方案。
 
@@ -286,7 +284,6 @@
 | **[KernelSU](https://github.com/tiann/KernelSU)**<br>👤 [tiann](https://github.com/tiann) | KernelSU —— 内核级 root 方案：在内核层实现 su 和权限管理，基于 metamodule 的模块系统，不改动 ramdisk，对 GKI 内核友好。是 Magisk 之外的主流 root 选择。<br><sub>Root 方案 · 内核级 · metamodule · GKI 友好 · 开源</sub> | [Releases](https://github.com/tiann/KernelSU/releases)<br>🕒 2026-12-09 |
 | **[SukiSU-Nova](https://github.com/SukiSU-Nova/SukiSU-Nova)**<br>👤 [5ec1cff](https://github.com/5ec1cff) | SukiSU Nova：从 KernelSU 演化而来的内核级 root 方案，加入 KPM 支持、内置 Zygisk（NyaZygisk，无需单独装）、App Profile 权限沙盒和主题商店。<br><sub>Root 方案 · KernelSU 衍生 · 内置 Zygisk · KPM · App Profile</sub> | [Releases](https://github.com/SukiSU-Nova/SukiSU-Nova/releases)<br>🕒 2026-11-17 |
 | **[BakaSU](https://github.com/Baka-SU/BakaSU)**<br>👤 [AlexLiuDev233](https://github.com/AlexLiuDev233) | BakaSU（原 ReSukiSU）：KernelSU 的下游分支，加入个人改动，支持非 GKI 和 GKI 1.0 内核，metamodule 模块系统与 App Profile。<br><sub>Root 方案 · KernelSU 衍生 · 非 GKI · GKI 1.0 · metamodule</sub> | [Releases](https://github.com/Baka-SU/BakaSU/releases)<br>🕒 2026-12-10 |
-| **[KernelSU](https://github.com/KOWX712/KernelSU)**<br>👤 [KOWX712](https://github.com/KOWX712) | KOWX712 维护的 KernelSU 个人分支（personal fork），跟随上游并加入自己的调整。<br><sub>Root 方案 · KernelSU 分支 · 个人 fork · 内核级</sub> | [Releases](https://github.com/KOWX712/KernelSU/releases)<br>🕒 2026-12-08 |
 
 ### Xposed 框架
 
@@ -328,7 +325,6 @@
 | **[OneStep4](https://github.com/SangLuoCN/OneStep4)**<br>👤 [SangLuoCN](https://github.com/SangLuoCN) | OneStep4.0：面向 root / 系统特权环境的多应用桌面容器，延续锤子 One Step 的多窗口交互，自身作为系统 Home，主窗口+多个侧边小窗口+应用栏，快速切换真实应用。需 Magisk 模块/systemless 权限。<br><sub>多窗口容器 · 系统 Home · One Step 延续 · Magisk 模块 · 需 Root</sub> | [Releases](https://github.com/SangLuoCN/OneStep4/releases)<br>🕒 2026-08-11 |
 | **[NativeComplements](https://github.com/AIXINJUELUOAI/NativeComplements)**<br>👤 [AIXINJUELUOAI](https://github.com/AIXINJUELUOAI) | 类原生补全计划：给类原生 Android 补上日常功能——小窗、后台管理、游戏模式、弹幕通知、骚扰拦截、防摇一摇、防误触、控制中心调整等。原生设置风格，不依赖无障碍，需 LSPosed（libxposed API 101）。<br><sub>功能补全 · LSPosed 模块 · 类原生适配 · 小窗 · 骚扰拦截</sub> | [Releases](https://github.com/AIXINJUELUOAI/NativeComplements/releases)<br>🕒 2026-12-04 |
 | **[com.hyper.sidebar](https://github.com/Xposed-Modules-Repo/com.hyper.sidebar)**<br>👤 [LAOBILAXI233](https://github.com/LAOBILAXI233) | Van Step：把 SmartisanOS 的 One Step 侧边栏和 Big Bang 拆词以 LSPosed 模块形式带入 HyperOS。边缘滑出查看最近图片/文件/剪贴板并拖拽分享，点按文字炸裂成可点词语。<br><sub>LSPosed 模块 · One Step · Big Bang · HyperOS · 侧边栏</sub> | [Releases](https://github.com/Xposed-Modules-Repo/com.hyper.sidebar/releases)<br>🕒 2026-07-27 |
-| **[freeform_update](https://github.com/gx-bangsong/freeform_update)**<br>👤 [gx-bangsong](https://github.com/gx-bangsong) | 米窗（Mi-FreeForm）更新版：基于官方 Mi-FreeForm 二改的小窗/自由窗口模块，需配合 Xposed 框架稳定运行，在类原生系统上实现小米式自由窗口。<br><sub>自由窗口 · 米窗二改 · Xposed · 类原生适配</sub> | [Releases](https://github.com/gx-bangsong/freeform_update/releases)<br>🕒 2026-10-18 |
 
 ### 系统动画美化
 
