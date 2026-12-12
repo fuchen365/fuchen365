@@ -76,8 +76,8 @@
 | 项目 | 介绍 · 特点 | 发行 · 更新 |
 |---|---|---|
 | **[SimeApp](https://github.com/Ismantic/SimeApp)**<br>👤 [tf-bao](https://github.com/tf-bao) | 【推荐】是语输入法的 Android / macOS / Fcitx5 前端应用。全拼、简拼、混拼、九宫格、手写输入全支持，本地 GRU 整句排序器和手写识别模型完全离线运行，不联网也能用，准确率自评媲美微信/豆包输入法。<br><sub>推荐 · 端上输入法 · 全拼/九宫格 · 手写键盘 · 完全离线 · 准确率媲美商业</sub> | [Releases](https://github.com/Ismantic/SimeApp/releases)<br>🕒 2026-08-17 |
-| **[Sime](https://github.com/Ismantic/Sime)**<br>👤 [ismantic-dev](https://github.com/ismantic-dev) | 【推荐】是语输入法引擎（SimeApp 的核心）：C++20 编写的本地中文输入引擎，含解码器、词典、语言模型与训练流水线。支持中英混合整句解码、上下文联想、用户学习、繁简转换，mmap 加载模型，完全端上运行。<br><sub>推荐 · C++20 引擎 · 端上推理 · 中英混输 · 用户学习 · 开源模型</sub> | [Releases](https://github.com/Ismantic/Sime/releases)<br>🕒 2026-08-17 |
 | **[Keyboard](https://github.com/FossifyOrg/Keyboard)**<br>👤 [tibbi](https://github.com/tibbi) · [F-Droid](https://f-droid.org/packages/org.fossify.keyboard/) | Fossify 系列的输入法，可轻松插入各种文本、特殊字符和数字。完全离线、无网络权限，隐私友好，是 Gboard 的轻量开源替代。<br><sub>F-Droid · 完全离线 · 无网络权限 · 隐私友好 · Gboard 替代</sub> | [Releases](https://github.com/FossifyOrg/Keyboard/releases)<br>🕒 2026-12-09 |
+| **[Sime](https://github.com/Ismantic/Sime)**<br>👤 [ismantic-dev](https://github.com/ismantic-dev) | 【推荐】是语输入法引擎（SimeApp 的核心）：C++20 编写的本地中文输入引擎，含解码器、词典、语言模型与训练流水线。支持中英混合整句解码、上下文联想、用户学习、繁简转换，mmap 加载模型，完全端上运行。<br><sub>推荐 · C++20 引擎 · 端上推理 · 中英混输 · 用户学习 · 开源模型</sub> | [Releases](https://github.com/Ismantic/Sime/releases)<br>🕒 2026-08-17 |
 
 ### APK 安装器
 
