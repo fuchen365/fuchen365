@@ -1,14 +1,14 @@
 <div align="center">
 
-# fuchen365 GitHub Recommendation
+<h1><a href="https://fuchen365.github.io" style="color:inherit;text-decoration:none">fuchen365 GitHub Recommendation</a></h1>
 
 **值得收藏的精品开源项目**
 
 一位红米 Note 11 Pro 用户、开源爱好者发现并收集整理的项目推荐：能刷的 ROM 与内核、好用的开源 App、Root 与 Magisk / KernelSU 模块。
 
-[![ROM](https://img.shields.io/badge/ROM-16-ff7b72?style=for-the-badge)](https://github.com/fuchen365/fuchen365.github.io)
-[![APP](https://img.shields.io/badge/APP-59-3fb950?style=for-the-badge)](https://github.com/fuchen365/fuchen365.github.io)
-[![Module](https://img.shields.io/badge/Module-25-bc8cff?style=for-the-badge)](https://github.com/fuchen365/fuchen365.github.io)
+[![ROM](https://img.shields.io/badge/ROM-16-ff7b72?style=for-the-badge)](https://fuchen365.github.io/#roms)
+[![APP](https://img.shields.io/badge/APP-59-3fb950?style=for-the-badge)](https://fuchen365.github.io/#apps)
+[![Module](https://img.shields.io/badge/Module-25-bc8cff?style=for-the-badge)](https://fuchen365.github.io/#modules)
 
 <a href="https://fuchen365.github.io" target="_blank"><b>🌐 打开收藏主页（大卡片 + 搜索 + F-Droid 徽章）</b></a>
 
