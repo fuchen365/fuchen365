@@ -6,9 +6,9 @@
 
 一位红米 Note 11 Pro 用户、开源爱好者发现并收集整理的项目推荐：能刷的 ROM 与内核、好用的开源 App、Root 与 Magisk / KernelSU 模块。
 
-[![可刷ROM](https://img.shields.io/badge/可刷ROM-5-ff7b72?style=for-the-badge)](https://github.com/fuchen365/fuchen365.github.io)
-[![APP](https://img.shields.io/badge/APP-60-3fb950?style=for-the-badge)](https://github.com/fuchen365/fuchen365.github.io)
-[![Module](https://img.shields.io/badge/Module-27-bc8cff?style=for-the-badge)](https://github.com/fuchen365/fuchen365.github.io)
+[![ROM](https://img.shields.io/badge/ROM-16-ff7b72?style=for-the-badge)](https://github.com/fuchen365/fuchen365.github.io)
+[![APP](https://img.shields.io/badge/APP-59-3fb950?style=for-the-badge)](https://github.com/fuchen365/fuchen365.github.io)
+[![Module](https://img.shields.io/badge/Module-25-bc8cff?style=for-the-badge)](https://github.com/fuchen365/fuchen365.github.io)
 
 <a href="https://fuchen365.github.io" target="_blank"><b>🌐 打开收藏主页（大卡片 + 搜索 + F-Droid 徽章）</b></a>
 
@@ -39,31 +39,31 @@
 
 | 项目 | 介绍 · 特点 | 发行 · 更新 |
 |---|---|---|
-| **[kernel_xiaomi_mt6893](https://github.com/xiaomi-mt6893-dev/kernel_xiaomi_mt6893)**<br>👤 [xiaomi-mt6893-dev](https://github.com/xiaomi-mt6893-dev) | mt6893（天玑 1200）系列设备的内核源码仓库，覆盖 pissarro、agate、ares、choppin 等多款机型。<br><sub>内核源码 · 天玑1200 · mt6893 · 多机型</sub> | [Releases](https://github.com/xiaomi-mt6893-dev/kernel_xiaomi_mt6893/releases)<br>🕒 2026-07-05 |
-| **[kernel_xiaomi_pissarro](https://github.com/AbzRaider/kernel_xiaomi_pissarro)**<br>👤 [AbzRaider](https://github.com/AbzRaider) | Azrael Kernel —— 针对 pissarro / pissarro-IN 的第三方自定义内核，主打性能优化与可调参数。<br><sub>自定义内核 · 性能优化 · 可调参 · pissarro</sub> | [Releases](https://github.com/AbzRaider/kernel_xiaomi_pissarro/releases)<br>🕒 2024-08-30 |
-| **[projectmaxos](https://github.com/sujithmax/projectmaxos)**<br>👤 [sujithmax](https://github.com/sujithmax) | 基于小米 HyperOS 二次开发的 Project MaxOS 项目展示页（HTML），属于 ROM 实验/展示性质，不是可直接刷入的完整构建。<br><sub>HyperOS 衍生 · 实验项目 · 展示页</sub> | [Releases](https://github.com/sujithmax/projectmaxos/releases)<br>🕒 2026-11-01 |
-| **[pissarro_kernel](https://github.com/sujithmax/pissarro_kernel)**<br>👤 [sujithmax](https://github.com/sujithmax) | 另一位开发者维护的 pissarro 内核开发仓库，用于实验和编译自定义内核。<br><sub>内核源码 · pissarro · 开发实验</sub> | [Releases](https://github.com/sujithmax/pissarro_kernel/releases)<br>🕒 2026-08-03 |
+| **[kernel_xiaomi_mt6893](https://github.com/xiaomi-mt6893-dev/kernel_xiaomi_mt6893)**<br>👤 [xiaomi-mt6893-dev](https://github.com/xiaomi-mt6893-dev) | mt6893（天玑 1200）系列设备的内核源码仓库，覆盖 pissarro、agate、ares、choppin 等多款机型。<br><sub> 🔨 源码/设备树 · 需自行编译 · 内核源码 · 天玑1200 · mt6893 · 多机型</sub> | [Releases](https://github.com/xiaomi-mt6893-dev/kernel_xiaomi_mt6893/releases)<br>🕒 2026-07-05 |
+| **[kernel_xiaomi_pissarro](https://github.com/AbzRaider/kernel_xiaomi_pissarro)**<br>👤 [AbzRaider](https://github.com/AbzRaider) | Azrael Kernel —— 针对 pissarro / pissarro-IN 的第三方自定义内核，主打性能优化与可调参数。<br><sub> 🔨 源码/设备树 · 需自行编译 · 自定义内核 · 性能优化 · 可调参 · pissarro</sub> | [Releases](https://github.com/AbzRaider/kernel_xiaomi_pissarro/releases)<br>🕒 2024-08-30 |
+| **[projectmaxos](https://github.com/sujithmax/projectmaxos)**<br>👤 [sujithmax](https://github.com/sujithmax) | 基于小米 HyperOS 二次开发的 Project MaxOS 项目展示页（HTML），属于 ROM 实验/展示性质，不是可直接刷入的完整构建。<br><sub> 🔨 源码/设备树 · 需自行编译 · HyperOS 衍生 · 实验项目 · 展示页</sub> | [Releases](https://github.com/sujithmax/projectmaxos/releases)<br>🕒 2026-11-01 |
+| **[pissarro_kernel](https://github.com/sujithmax/pissarro_kernel)**<br>👤 [sujithmax](https://github.com/sujithmax) | 另一位开发者维护的 pissarro 内核开发仓库，用于实验和编译自定义内核。<br><sub> 🔨 源码/设备树 · 需自行编译 · 内核源码 · pissarro · 开发实验</sub> | [Releases](https://github.com/sujithmax/pissarro_kernel/releases)<br>🕒 2026-08-03 |
 
 ### Recovery 刷机环境
 
 | 项目 | 介绍 · 特点 | 发行 · 更新 |
 |---|---|---|
 | **[skyward](https://github.com/kirklin/skyward)**<br>👤 [kirklin](https://github.com/kirklin) | 由 kirklin 用 Rust 从零编写的新一代 Android Recovery，可替代 TWRP。支持数据解密、刷入卡刷包与 OTA 在线更新、备份恢复、双系统、文件管理、终端、MTP/adb/fastbootd，并直接复用手机出厂固件自带的驱动与服务。<br><sub>Rust 编写 · TWRP 替代 · 数据解密 · OTA 更新 · 备份恢复 · 双系统 · MTP / adb</sub> | [Releases](https://github.com/kirklin/skyward/releases)<br>🕒 2026-12-06 |
-| **[recovery_device_xiaomi_pissarro](https://github.com/pjgowtham/recovery_device_xiaomi_pissarro)**<br>👤 [pjgowtham](https://github.com/pjgowtham) | pissarro / Redmi Note 11 Pro 系列的 TWRP Recovery 设备树，用来编译第三方 Recovery（刷机、备份、救砖用）。<br><sub>TWRP · Recovery · 刷机必备 · 设备树</sub> | [Releases](https://github.com/pjgowtham/recovery_device_xiaomi_pissarro/releases)<br>🕒 2022-02-02 |
+| **[recovery_device_xiaomi_pissarro](https://github.com/pjgowtham/recovery_device_xiaomi_pissarro)**<br>👤 [pjgowtham](https://github.com/pjgowtham) | pissarro / Redmi Note 11 Pro 系列的 TWRP Recovery 设备树，用来编译第三方 Recovery（刷机、备份、救砖用）。<br><sub> 🔨 源码/设备树 · 需自行编译 · TWRP · Recovery · 刷机必备 · 设备树</sub> | [Releases](https://github.com/pjgowtham/recovery_device_xiaomi_pissarro/releases)<br>🕒 2022-02-02 |
 
 ### 发行为空 · 仅源码仓库（无可刷包）
 
 | 项目 | 介绍 · 特点 | 发行 · 更新 |
 |---|---|---|
-| **[android_kernel_xiaomi_pissarro-hydrogen](https://github.com/pissarro-development/android_kernel_xiaomi_pissarro-hydrogen)**<br>👤 [pissarro-development](https://github.com/pissarro-development) | Hydrogen Kernel 在 pissarro（MT6877）上的内核源码仓库，用于编译自定义内核。<br><sub>内核源码 · Hydrogen · 天玑920 · 自定义内核</sub> | [Releases](https://github.com/pissarro-development/android_kernel_xiaomi_pissarro-hydrogen/releases)<br>🕒 2026-11-08 |
+| **[android_kernel_xiaomi_pissarro-hydrogen](https://github.com/pissarro-development/android_kernel_xiaomi_pissarro-hydrogen)**<br>👤 [pissarro-development](https://github.com/pissarro-development) | Hydrogen Kernel 在 pissarro（MT6877）上的内核源码仓库，用于编译自定义内核。<br><sub> 🔨 源码/设备树 · 需自行编译 · 内核源码 · Hydrogen · 天玑920 · 自定义内核</sub> | [Releases](https://github.com/pissarro-development/android_kernel_xiaomi_pissarro-hydrogen/releases)<br>🕒 2026-11-08 |
 
 ### 优秀项目推荐
 
 | 项目 | 介绍 · 特点 | 发行 · 更新 |
 |---|---|---|
-| **[AviumUI](https://github.com/AviumUI/android_manifests)**<br>👤 [mikeNG](https://github.com/mikeNG) | AviumUI 的主仓库（manifests）。AviumUI 是一个国内发起、基于 LineageOS 的定制 ROM，理念是美观界面、原汁原味、强化功能：状态栏歌词、黑胶唱片锁屏、万象时钟、景深壁纸、NFC 无感支付、气泡小窗等特性，吸取各家 ROM 之长又自成风格。<br><sub>类原生 ROM · 基于 LineageOS · 国行定制 · 状态栏歌词 · 气泡小窗</sub> | [Releases](https://github.com/AviumUI/android_manifests/releases)<br>🕒 2026-12-10 |
-| **[uwuAOSP](https://github.com/uwuAOSP/platform_manifests)**<br>👤 [uwu-gl](https://github.com/uwu-gl) | uwuAOSP 的主仓库（manifests）。uwuAOSP 是一个基于 AOSP 的类原生 ROM，主打面向国内使用习惯的本地化适配——在本地化输入法、语音唤醒、国行传感器校准和国内应用兼容性上做了修正，在保持原生体验的同时补上纯净 AOSP 在本地化上的断层。<br><sub>类原生 ROM · 国行本地化 · AOSP · 持续更新 · manifests</sub> | [Releases](https://github.com/uwuAOSP/platform_manifests/releases)<br>🕒 2026-12-09 |
-| **[ArkOS](https://github.com/ArkUI-Project/ArkOS)**<br>👤 [heDuke](https://github.com/heDuke) | ArkOS 是一个用 C 语言从零编写的操作系统：包含 x86-64 内核、Ring3 图形桌面、存储/输入/网络栈，不依赖 Linux 内核，通过 QEMU 启动运行。<br><sub>自研内核 · 非 Linux · x86-64 · QEMU 运行</sub> | [Releases](https://github.com/ArkUI-Project/ArkOS/releases)<br>🕒 2026-10-06 |
+| **[AviumUI](https://github.com/AviumUI/android_manifests)**<br>👤 [mikeNG](https://github.com/mikeNG) | AviumUI 的主仓库（manifests）。AviumUI 是一个国内发起、基于 LineageOS 的定制 ROM，理念是美观界面、原汁原味、强化功能：状态栏歌词、黑胶唱片锁屏、万象时钟、景深壁纸、NFC 无感支付、气泡小窗等特性，吸取各家 ROM 之长又自成风格。<br><sub> 🔨 源码/设备树 · 需自行编译 · 类原生 ROM · 基于 LineageOS · 国行定制 · 状态栏歌词 · 气泡小窗</sub> | [Releases](https://github.com/AviumUI/android_manifests/releases)<br>🕒 2026-12-10 |
+| **[uwuAOSP](https://github.com/uwuAOSP/platform_manifests)**<br>👤 [uwu-gl](https://github.com/uwu-gl) | uwuAOSP 的主仓库（manifests）。uwuAOSP 是一个基于 AOSP 的类原生 ROM，主打面向国内使用习惯的本地化适配——在本地化输入法、语音唤醒、国行传感器校准和国内应用兼容性上做了修正，在保持原生体验的同时补上纯净 AOSP 在本地化上的断层。<br><sub> 🔨 源码/设备树 · 需自行编译 · 类原生 ROM · 国行本地化 · AOSP · 持续更新 · manifests</sub> | [Releases](https://github.com/uwuAOSP/platform_manifests/releases)<br>🕒 2026-12-09 |
+| **[ArkOS](https://github.com/ArkUI-Project/ArkOS)**<br>👤 [heDuke](https://github.com/heDuke) | ArkOS 是一个用 C 语言从零编写的操作系统：包含 x86-64 内核、Ring3 图形桌面、存储/输入/网络栈，不依赖 Linux 内核，通过 QEMU 启动运行。<br><sub> 🔨 源码/设备树 · 需自行编译 · 自研内核 · 非 Linux · x86-64 · QEMU 运行</sub> | [Releases](https://github.com/ArkUI-Project/ArkOS/releases)<br>🕒 2026-10-06 |
 
 ---
 
