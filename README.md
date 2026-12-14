@@ -7,7 +7,7 @@
 一位红米 Note 11 Pro 用户、开源爱好者发现并收集整理的项目推荐：能刷的 ROM 与内核、好用的开源 App、Root 与 Magisk / KernelSU 模块。
 
 [![ROM](https://img.shields.io/badge/ROM-16-ff7b72?style=for-the-badge)](https://fuchen365.github.io/#roms)
-[![APP](https://img.shields.io/badge/APP-59-3fb950?style=for-the-badge)](https://fuchen365.github.io/#apps)
+[![APP](https://img.shields.io/badge/APP-60-3fb950?style=for-the-badge)](https://fuchen365.github.io/#apps)
 [![Module](https://img.shields.io/badge/Module-25-bc8cff?style=for-the-badge)](https://fuchen365.github.io/#modules)
 
 <a href="https://fuchen365.github.io" target="_blank"><b>🌐 打开收藏主页（大卡片 + 搜索 + F-Droid 徽章）</b></a>
@@ -67,7 +67,7 @@
 
 ---
 
-## 📱 收集的 APPS（59）
+## 📱 收集的 APPS（60）
 
 > 输入法、工具、通讯、图库、音乐、天气等日常实用的开源 App。
 
@@ -89,6 +89,7 @@
 
 | 项目 | 介绍 · 特点 | 发行 · 更新 |
 |---|---|---|
+| **[AppManager](https://github.com/MuntashirAkon/AppManager)**<br>👤 [MuntashirAkon](https://github.com/MuntashirAkon) · [F-Droid](https://f-droid.org/packages/io.github.muntashirakon.AppManager) | 功能最全的 Android 包管理器与应用分析器：可冻结/停用应用与组件、管理权限、查看签名与证书、分析追踪器和库依赖、批量备份 APK、导出应用数据，支持 root 与 Shizuku 免 root 高级功能。<br><sub>F-Droid · 应用管理 · 冻结/停用 · 权限与组件 · 追踪器分析 · root/Shizuku</sub> | [Releases](https://github.com/MuntashirAkon/AppManager/releases)<br>🕒 2026-09-04 |
 | **[LibChecker](https://github.com/LibChecker/LibChecker)**<br>👤 [zhaobozhen](https://github.com/zhaobozhen) · [F-Droid](https://f-droid.org/packages/com.absinthe.libchecker/) | 查看设备里每个 App 用了哪些原生库（.so）的工具：分析已装应用、APK、分包，展示库匹配规则、签名信息、权限、组件和版本变化。查隐私 SDK、看库依赖必备。<br><sub>F-Droid · 库分析 · APK  inspection · 签名信息 · 隐私审计</sub> | [Releases](https://github.com/LibChecker/LibChecker/releases)<br>🕒 2026-12-10 |
 | **[ObtainX](https://github.com/bikram-agarwal/ObtainX)**<br>👤 [bikram-agarwal](https://github.com/bikram-agarwal) · [F-Droid](https://f-droid.org/packages/dev.bikram.obtainx/) | ObtainX 是 Obtainium 的现代强化分支：Material 3 Expressive 界面，直接从 GitHub/F-Droid 等源更新应用，免商店装 App 的利器，带大量高级工具。<br><sub>F-Droid · 应用更新器 · Obtainium 分支 · Material 3 · 免商店</sub> | [Releases](https://github.com/bikram-agarwal/ObtainX/releases)<br>🕒 2026-12-09 |
 | **[ActivityManager](https://github.com/sdex/ActivityManager)**<br>👤 [sdex](https://github.com/sdex) · [F-Droid](https://f-droid.org/packages/com.activitymanager/) | 隐藏 Activity 启动器：发现已安装应用的所有 Activity 并启动它们，可为任意 Activity 创建自定义快捷方式和图标，还能用 Intent Builder 启动任意 Intent。配合 root 或 Shizuku 可启动未导出的 Activity。<br><sub>F-Droid · Activity 启动器 · 快捷方式 · Intent 构建 · root/Shizuku</sub> | [Releases](https://github.com/sdex/ActivityManager/releases)<br>🕒 2026-12-10 |
