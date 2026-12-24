@@ -12,6 +12,10 @@
 
 <a href="https://fuchen365.github.io" target="_blank"><b>🌐 打开收藏主页（大卡片 + 搜索 + F-Droid 徽章）</b></a>
 
+<a href="mqqwpa://im/chat?chat_type=group&uin=1138777066&version=1"><img src="https://img.shields.io/badge/QQ%E7%BE%A4-1138777066-12B7F5?style=for-the-badge" alt="QQ 群 1138777066"></a>
+
+<p><sub>💬 交流 QQ 群：<code>1138777066</code> · 点击徽章唤起手机 QQ 加群，或在 QQ 内搜索群号</sub></p>
+
 </div>
 
 > ### 🟢 开源软件声明 · Open Source Notice
