@@ -4,12 +4,12 @@
 
 **值得收藏的精品开源项目**
 
-一位红米 Note 11 Pro 用户、开源爱好者发现并收集整理的项目推荐：能刷的 ROM 与内核、好用的开源 App、Root 与 Magisk / KernelSU 模块，以及 MT6877 内核与 HyperOS 移植工具。
+一位红米 Note 11 Pro 用户、开源爱好者发现并收集整理的项目推荐：能刷的 ROM 与内核、好用的开源 App、Root 与 Magisk / KernelSU 模块，以及 MT6877 内核、设备树与 HyperOS 移植工具。
 
 [![ROM](https://img.shields.io/badge/ROM-22-ff7b72?style=for-the-badge)](https://fuchen365.github.io/#roms)
 [![APP](https://img.shields.io/badge/APP-60-3fb950?style=for-the-badge)](https://fuchen365.github.io/#apps)
-[![Module](https://img.shields.io/badge/Module-26-bc8cff?style=for-the-badge)](https://fuchen365.github.io/#modules)
-[![Kernel](https://img.shields.io/badge/Kernel-26-ffa657?style=for-the-badge)](https://fuchen365.github.io/#kernel)
+[![Module](https://img.shields.io/badge/Module-27-bc8cff?style=for-the-badge)](https://fuchen365.github.io/#modules)
+[![Kernel](https://img.shields.io/badge/Kernel-50-ffa657?style=for-the-badge)](https://fuchen365.github.io/#kernel)
 
 <a href="https://fuchen365.github.io" target="_blank"><b>🌐 打开收藏主页（大卡片 + 搜索 + F-Droid 徽章）</b></a>
 
@@ -83,9 +83,9 @@
 
 ---
 
-## 🧪 MT6877 内核 & 移植工具（26）
+## 🧪 MT6877 内核 & 移植工具（50）
 
-> MT6877（天玑 920 / 1080 / 7050）平台的内核源码、GKI 尝试与 HyperOS 移植工具。
+> MT6877（天玑 920 / 1080 / 7050）平台的内核源码、6.x GKI、设备树与固件、主线 Linux 及 HyperOS 移植工具。
 
 ### pissarro（天玑920）内核
 
@@ -102,6 +102,7 @@
 |---|---|---|
 | **[realme_9pro-plus_narzo50pro-5g-AndroidT-kernel-source](https://github.com/realme-kernel-opensource/realme_9pro-plus_narzo50pro-5g-AndroidT-kernel-source)**<br>👤 [realme-kernel-opensource](https://github.com/realme-kernel-opensource) | realme 9 Pro+ / Narzo 50 Pro 5G（天玑920 / MT6877）的官方 Android T 内核源码。<br><sub> 🔨 源码/设备树 · 需自行编译 · 4.19 · 官方源码 · MT6877 · 天玑920</sub> | [Releases](https://github.com/realme-kernel-opensource/realme_9pro-plus_narzo50pro-5g-AndroidT-kernel-source/releases)<br>🕒 2023-01-31 |
 | **[kernel_realme_mt6877](https://github.com/AbzRaider/kernel_realme_mt6877)**<br>👤 [AbzRaider](https://github.com/AbzRaider) | 面向 realme MT6877 机型的 Azrael 自定义内核，基于 Android 13 RUI4。<br><sub> 🔨 源码/设备树 · 需自行编译 · 4.19 · 自定义内核 · MT6877 · Azrael</sub> | [Releases](https://github.com/AbzRaider/kernel_realme_mt6877/releases)<br>🕒 2024-04-24 |
+| **[realme-mt6877-4.14-to-4.19-changes](https://github.com/Kartik-91/realme-mt6877-4.14-to-4.19-changes)**<br>👤 [Kartik-91](https://github.com/Kartik-91) | realme 9 Pro+ 5G（天玑920）从 Android 12 的 4.14 内核到 Android 13 的 4.19 内核的改动对照树；提交明确标注「Kernel Changes between android 12 Kernel 4.14 and android 13 Kernel 4.19」，适合逐文件查看 4.14→4.19 的平台差异。<br><sub> 🔨 源码/设备树 · 需自行编译 · 4.14→4.19 · 改动对照 · realme 9 Pro+ · MT6877</sub> | [Releases](https://github.com/Kartik-91/realme-mt6877-4.14-to-4.19-changes/releases)<br>🕒 2023-12-16 |
 
 ### ruby（天玑1080 / 7050）
 
@@ -120,12 +121,31 @@
 |---|---|---|
 | **[android_kernel_OPPO_PEQM00](https://github.com/dabao1955/android_kernel_OPPO_PEQM00)**<br>👤 [dabao1955](https://github.com/dabao1955) | OPPO Reno6（PEQM00，天玑900）的 6.x GKI 内核源码，基于 Linux 6.6.143；快充与 GPU 适配尚不完整。<br><sub> 🧪 6.x GKI / 设备树 · 6.6 GKI · MT6877 · 天玑900 · PEQM00</sub> | [Releases](https://github.com/dabao1955/android_kernel_OPPO_PEQM00/releases)<br>🕒 2025-06-23 |
 | **[android_device_realme_RMX3771](https://github.com/Likhithsai2580/android_device_realme_RMX3771)**<br>👤 [Likhithsai2580](https://github.com/Likhithsai2580) | realme 11 Pro 5G / Narzo 60 Pro（RMX3771，天玑7050）设备树，DTB/DTBO 取自原厂固件，README 提到 6.6 DTS。<br><sub> 🧪 6.x GKI / 设备树 · 设备树 · MT6877 · RMX3771 · 6.6 DTS</sub> | [Releases](https://github.com/Likhithsai2580/android_device_realme_RMX3771/releases)<br>🕒 2026-10-06 |
+| **[peqm00-gki66-kernel](https://github.com/wdsj2066/peqm00-gki66-kernel)**<br>👤 [wdsj2066](https://github.com/wdsj2066) | PEQM00（OPPO Reno6，MT6877）的 GKI 6.6.143 boot 镜像发布：提供纯净版和 KernelSU v3.3.2 LKM 版，DTB 与 ramdisk 沿用原厂，仅刷 boot；README 列出可用功能、刷写命令与回退方法。<br><sub> 🧪 6.x GKI / 设备树 · 6.6.143 GKI · PEQM00 · KernelSU LKM · boot 镜像 · MT6877</sub> | [Releases](https://github.com/wdsj2066/peqm00-gki66-kernel/releases)<br>🕒 2026-12-22 |
+| **[android_kernel_xiaomi_mt6877](https://github.com/RubyxLabs/android_kernel_xiaomi_mt6877)**<br>👤 [RubyxLabs](https://github.com/RubyxLabs) | ruby / ruby+ / 探索版（Redmi Note 12 Pro 系列）的 6.6.143 内核源码，分支 lineage-24.0，面向 Android 17 / LineageOS 24.0，是 MT6877 家族少见的 6.6 GKI 源码树。<br><sub> 🧪 6.x GKI / 设备树 · 6.6.143 · ruby · LineageOS 24 · Android 17</sub> | [Releases](https://github.com/RubyxLabs/android_kernel_xiaomi_mt6877/releases)<br>🕒 2026-12-22 |
+| **[android_kernel_samsung_a34x](https://github.com/Fede2782/android_kernel_samsung_a34x)**<br>👤 [Fede2782](https://github.com/Fede2782) | 三星 Galaxy A34 5G（a34x，天玑1080 / MT6877V）的官方内核源码镜像，含 kernel-6.6（6.6.127）与 vendor 模块，持续跟进三星 OSRC 更新，可作为 MT6877 的 6.6 GKI 基线。<br><sub> 🧪 6.x GKI / 设备树 · 6.6.127 · Galaxy A34 5G · 官方源码 · MT6877V · GKI</sub> | [Releases](https://github.com/Fede2782/android_kernel_samsung_a34x/releases)<br>🕒 2026-12-22 |
+| **[Tsukuyomi-Kernel](https://github.com/Shade1994/Tsukuyomi-Kernel)**<br>👤 [Shade1994](https://github.com/Shade1994) | ruby（Redmi Note 12 Pro 5G）的 6.6.144 自定义内核，分支 tsukuyomi，目标 AOSP Android 16；侧重降低掉帧、内存效率与续航，保留 MTK 硬件抽象接口并带 FPSGO / GED 调校。<br><sub> 🧪 6.x GKI / 设备树 · 6.6.144 · ruby · AOSP 16 · FPSGO / GED · 省电</sub> | [Releases](https://github.com/Shade1994/Tsukuyomi-Kernel/releases)<br>🕒 2026-12-08 |
+| **[ruby-gki](https://github.com/criollojoel10/ruby-gki)**<br>👤 [criollojoel10](https://github.com/criollojoel10) | ruby 的 6.6 GKI 逆向与编译笔记：整理 rubyx-20261015 发布版对应的 defconfig、已移植到 6.6 的 DTS、78 个 vendor 模块的 ABI 基线以及 Droidspaces 配置，用于核对 6.6 GKI 的启动条件。<br><sub> 🧪 6.x GKI / 设备树 · 6.6 GKI · ruby · defconfig / DTS · 模块 ABI · Droidspaces</sub> | [Releases](https://github.com/criollojoel10/ruby-gki/releases)<br>🕒 2026-10-22 |
+| **[kernel_daria_zahedan](https://github.com/blue-boy-questions/kernel_daria_zahedan)**<br>👤 [blue-boy-questions](https://github.com/blue-boy-questions) | Daria Bond 1（zahedan，MT6877）的 Android 15 GKI 6.6.50 构建配方：基于 AOSP common-android15-6.6 与 gki_defconfig 在 GitHub Actions 编译纯净 GKI，并附 AnyKernel3 打包与 boot 镜像。<br><sub> 🧪 6.x GKI / 设备树 · 6.6.50 GKI · zahedan · Daria Bond 1 · Kleaf / Bazel · AnyKernel3</sub> | [Releases](https://github.com/blue-boy-questions/kernel_daria_zahedan/releases)<br>🕒 2026-08-24 |
+| **[susfs-rmx3771-mt6877](https://github.com/Likhithsai2580/susfs-rmx3771-mt6877)**<br>👤 [Likhithsai2580](https://github.com/Likhithsai2580) | realme 11 Pro 5G（RMX3771 / 天玑7050，MT6877）在厂商 6.6.30 内核上的 SUSFS LKM：给出针对该内核源码编译 .ko 的完整步骤、vermagic / CRC 处理与实测加载记录，解决通用 6.6.127 模块被拒的问题。<br><sub> 🧪 6.x GKI / 设备树 · SUSFS LKM · 6.6.30 · RMX3771 · KernelSU · CRC 处理</sub> | [Releases](https://github.com/Likhithsai2580/susfs-rmx3771-mt6877/releases)<br>🕒 2026-10-19 |
 
-### 主线 Linux 移植
+### MT6877 官方内核源
 
 | 项目 | 介绍 · 特点 | 发行 · 更新 |
 |---|---|---|
-| **[pissarro-kernel](https://github.com/Ac1d1x/pissarro-kernel)**<br>👤 [Ac1d1x](https://github.com/Ac1d1x) | 面向 MT6877 / pissarro 的主线 Linux 7.2.15 移植补丁集（WIP）：包含 clk、pinctrl、PMIC、DRM/DSI、Panfrost、IOMMU、触控等 bring-up 补丁与记录，尚不可日常使用。<br><sub> 🧪 主线 Linux · 主线 Linux 7.2.15 · WIP · bring-up 补丁 · MT6877 · DTS</sub> | [Releases](https://github.com/Ac1d1x/pissarro-kernel/releases)<br>🕒 2026-11-29 |
+| **[android_kernel_oneplus_mt6877](https://github.com/OnePlusOSS/android_kernel_oneplus_mt6877)**<br>👤 [OnePlusOSS](https://github.com/OnePlusOSS) | 一加官方开源的一加 MT6877 机型内核源码，分支 oneplus/mt6877_r_11.0，Linux 4.14.186；可用于查一加 / OPPO 体系下 MT6877 的原始驱动与配置。<br><sub> 🔨 官方内核源码 · 4.14.186 · OnePlus · 官方源码 · MT6877</sub> | [Releases](https://github.com/OnePlusOSS/android_kernel_oneplus_mt6877/releases)<br>🕒 2025-03-18 |
+| **[android_kernel_oppo_mt6877](https://github.com/oppo-source/android_kernel_oppo_mt6877)**<br>👤 [oppo-source](https://github.com/oppo-source) | OPPO 官方开源的 MT6877 内核源码，分支 oppo/mt6877_r_12.0_oppo_reno7_se_5g，Linux 4.14.186，面向 OPPO Reno7 SE 5G。<br><sub> 🔨 官方内核源码 · 4.14.186 · OPPO · 官方源码 · Reno7 SE 5G</sub> | [Releases](https://github.com/oppo-source/android_kernel_oppo_mt6877/releases)<br>🕒 2026-07-22 |
+| **[android_kernel_xinran_oppo_mt6877](https://github.com/Winkmoon/android_kernel_xinran_oppo_mt6877)**<br>👤 [Winkmoon](https://github.com/Winkmoon) | OPPO Reno7 SE 5G（MT6877）内核源码整理版，基于 Android 13 ColorOS 分支，Linux 4.19.191；把 vendor 模块源码并入树内，并修好普通 make 与模块签名 / 版本检查，便于直接构建。<br><sub> 🔨 官方内核源码 · 4.19.191 · OPPO · 模块源码内联 · 可独立构建</sub> | [Releases](https://github.com/Winkmoon/android_kernel_xinran_oppo_mt6877/releases)<br>🕒 2026-10-13 |
+| **[android_kernel_volla_mt6877](https://github.com/HelloVolla/android_kernel_volla_mt6877)**<br>👤 [HelloVolla](https://github.com/HelloVolla) | Volla Phone Quintus（algiz，天玑7050 / MT6877TT）的官方 Linux 内核源码，volla-15.0 分支，Linux 4.19.325；含 k6877 项目配置以及摄像头、镜组等设备驱动。<br><sub> 🔨 官方内核源码 · 4.19.325 · Volla Quintus · algiz · 官方源码 · MT6877TT</sub> | [Releases](https://github.com/HelloVolla/android_kernel_volla_mt6877/releases)<br>🕒 2026-08-04 |
+| **[bl8000-linux-kernel](https://github.com/TheThomasAmdreson/bl8000-linux-kernel)**<br>👤 [TheThomasAmdreson](https://github.com/TheThomasAmdreson) | Blackview BL8000（MT6877）Linux 4.19.191 内核重建工程（WIP）：从原厂内核、ARM64 反汇编与其他 MTK 源码重建 MT6877 平台支持，仓库附重建状态与笔记。<br><sub> 🔨 官方内核源码 · 4.19.191 · Blackview BL8000 · 内核重建 · WIP</sub> | [Releases](https://github.com/TheThomasAmdreson/bl8000-linux-kernel/releases)<br>🕒 2026-12-17 |
+
+### 主线 Linux 与底层固件
+
+| 项目 | 介绍 · 特点 | 发行 · 更新 |
+|---|---|---|
+| **[pissarro-kernel](https://github.com/Ac1d1x/pissarro-kernel)**<br>👤 [Ac1d1x](https://github.com/Ac1d1x) | 面向 MT6877 / pissarro 的主线 Linux 7.2.15 移植补丁集（WIP）：包含 clk、pinctrl、PMIC、DRM/DSI、Panfrost、IOMMU、触控等 bring-up 补丁与记录，尚不可日常使用。<br><sub> 🧪 主线 Linux / TF-A · 主线 Linux 7.2.15 · WIP · bring-up 补丁 · MT6877 · DTS</sub> | [Releases](https://github.com/Ac1d1x/pissarro-kernel/releases)<br>🕒 2026-11-29 |
+| **[ruby-linux-mainline](https://github.com/lky005/ruby-linux-mainline)**<br>👤 [lky005](https://github.com/lky005) | ruby（Redmi Note 12 Pro 5G，MT6877V/TTZA）的主线 Linux 7.3.7 bring-up：收集内核补丁、设备树、config 片段、构建 / rootfs 脚本，目标是独立 DTS 与上游风格子系统驱动，附中英文硬件记录。<br><sub> 🧪 主线 Linux / TF-A · 主线 Linux 7.3.7 · ruby · MT6877V · 设备树 · bring-up</sub> | [Releases](https://github.com/lky005/ruby-linux-mainline/releases)<br>🕒 2026-12-17 |
+| **[arm-trusted-firmware-mt6877](https://github.com/LosSantosPro/arm-trusted-firmware-mt6877)**<br>👤 [LosSantosPro](https://github.com/LosSantosPro) | 面向 theloop（MT6877）的 Trusted Firmware-A 移植，分支 mt6877-theloop；提交记录显示从 mt8188 平台 fork 出初始 mt6877 支持，可参考 BL31 / 安全世界启动链路。<br><sub> 🧪 主线 Linux / TF-A · TF-A · BL31 · MT6877 · theloop · 初始移植</sub> | [Releases](https://github.com/LosSantosPro/arm-trusted-firmware-mt6877/releases)<br>🕒 2026-04-25 |
 
 ### XNU 裸机移植
 
@@ -133,6 +153,25 @@
 |---|---|---|
 | **[hackios-ruby](https://github.com/SergShast2010/hackios-ruby)**<br>👤 [SergShast2010](https://github.com/SergShast2010) | 在 ruby（Redmi Note 12 Pro 5G）上运行 XNU（Darwin 22.5）与 Mu-Silicium UEFI 的项目，带 MT6877 的触控、Mali-G68 GPU、UFS 等裸机驱动。<br><sub> 🧪 XNU 移植 · XNU · MT6877 · ruby · 裸机驱动</sub> | [Releases](https://github.com/SergShast2010/hackios-ruby/releases)<br>🕒 2026-12-01 |
 | **[hakios-xnu-kernel](https://github.com/oosexgang/hakios-xnu-kernel)**<br>👤 [oosexgang](https://github.com/oosexgang) | 把 Apple 开源的 XNU 内核移植到 Android 手机的项目，自带 loader 与驱动。<br><sub> 🧪 XNU 移植 · XNU · 内核源码 · 跨平台</sub> | [Releases](https://github.com/oosexgang/hakios-xnu-kernel/releases)<br>🕒 2026-12-23 |
+| **[ruby-ios-bringup](https://github.com/lky005/ruby-ios-bringup)**<br>👤 [lky005](https://github.com/lky005) | 把 Apple 开源 XNU 8796 与 iPhone X（iOS 16.7.16）用户态移植到 ruby / MT6877 的工程：保留原厂 bootloader 链，boot_b 放 TWRP 作恢复路径；仓库发布内核差异、构建配方、主机端工具与文档，不含苹果固件或设备转储。<br><sub> 🧪 XNU 移植 · XNU 8796 · iOS 16.7.16 用户态 · ruby · MT6877 · 构建配方</sub> | [Releases](https://github.com/lky005/ruby-ios-bringup/releases)<br>🕒 2026-11-29 |
+
+### MT6877 设备树与恢复
+
+| 项目 | 介绍 · 特点 | 发行 · 更新 |
+|---|---|---|
+| **[android_device_mediatek_mt6877-common](https://github.com/Likhithsai2580/android_device_mediatek_mt6877-common)**<br>👤 [Likhithsai2580](https://github.com/Likhithsai2580) | MT6877（天玑7050）的 LineageOS 通用平台设备树：集中 SoC 标识、BoardConfig、fstab 与 framework 包配置，供各 MT6877 机型作为共用底座。<br><sub> 🔨 源码/设备树 · 需自行编译 · LineageOS · 平台通用树 · MT6877 · BoardConfig / fstab</sub> | [Releases](https://github.com/Likhithsai2580/android_device_mediatek_mt6877-common/releases)<br>🕒 2026-10-06 |
+| **[android_device_xiaomi_pissarro](https://github.com/xyzuniverse/android_device_xiaomi_pissarro)**<br>👤 [xyzuniverse](https://github.com/xyzuniverse) | 小米 11i / Redmi Note 11 Pro+ 5G（pissarro）的 ArrowOS 12.1 设备树，含 BoardConfig、产品 makefile 与配置，可作为 pissarro 原生 ROM 移植参考。<br><sub> 🔨 源码/设备树 · 需自行编译 · 设备树 · pissarro · ArrowOS 12.1 · MT6877</sub> | [Releases](https://github.com/xyzuniverse/android_device_xiaomi_pissarro/releases)<br>🕒 2023-10-06 |
+| **[android_device_rainx_theloop](https://github.com/LosSantosPro/android_device_rainx_theloop)**<br>👤 [LosSantosPro](https://github.com/LosSantosPro) | RainX theloop（MT6877）的 LineageOS 23.2（Android 16）设备树，含充电限制与依赖检查脚本，可作为 Android 16 下 MT6877 新设备 bring-up 的对照。<br><sub> 🔨 源码/设备树 · 需自行编译 · 设备树 · theloop · LineageOS 23.2 · Android 16 · MT6877</sub> | [Releases](https://github.com/LosSantosPro/android_device_rainx_theloop/releases)<br>🕒 2026-04-18 |
+| **[TWRP_RMX3392_device_tree](https://github.com/Goku048/TWRP_RMX3392_device_tree)**<br>👤 [Goku048](https://github.com/Goku048) | realme 9 Pro+ 5G（RMX3392，天玑920）的 TWRP 设备树，TWRP-A13 分支；README 记录 MTP、刷入 img / zip、外置存储、解密状态与已知加密存储问题。<br><sub> 🔨 源码/设备树 · 需自行编译 · TWRP · RMX3392 · 天玑920 · 设备树 · Android 13</sub> | [Releases](https://github.com/Goku048/TWRP_RMX3392_device_tree/releases)<br>🕒 2025-07-01 |
+| **[orangefox_device_lava_LXX505](https://github.com/Ray-Senpai07/orangefox_device_lava_LXX505)**<br>👤 [Ray-Senpai07](https://github.com/Ray-Senpai07) | Lava Blaze Curve 5G（LXX505，天玑7050 / MT6877）的 OrangeFox 设备树，Android 14、Virtual A/B；无独立 recovery 分区，Recovery 打包进 boot，README 说明只刷 boot_a / boot_b 与 FBE 解密支持。<br><sub> 🔨 源码/设备树 · 需自行编译 · OrangeFox · LXX505 · 天玑7050 · Virtual A/B · recovery-in-boot</sub> | [Releases](https://github.com/Ray-Senpai07/orangefox_device_lava_LXX505/releases)<br>🕒 2026-11-02 |
+| **[orangefox_device_volla_algiz](https://github.com/blue-boy-questions/orangefox_device_volla_algiz)**<br>👤 [blue-boy-questions](https://github.com/blue-boy-questions) | Volla Phone Quintus（algiz，天玑7050 / MT6877TT，Android 16）的 OrangeFox Recovery 设备树：GKI 2.0，boot 仅内核、init_boot 通用 ramdisk、vendor_boot 放平台与 recovery ramdisk；记录 A/B、FBE v2 与 120Hz 屏幕配置。<br><sub> 🔨 源码/设备树 · 需自行编译 · OrangeFox · Volla Quintus · Android 16 · GKI 2.0 · vendor_boot recovery</sub> | [Releases](https://github.com/blue-boy-questions/orangefox_device_volla_algiz/releases)<br>🕒 2026-10-10 |
+
+### MT6877 固件与转储
+
+| 项目 | 介绍 · 特点 | 发行 · 更新 |
+|---|---|---|
+| **[redmi_pissarro_dump](https://github.com/ShazuxD/redmi_pissarro_dump)**<br>👤 [ShazuxD](https://github.com/ShazuxD) | pissarro 的 2026-12-23 固件转储，版本 V816.0.18.0.TKTMIXM（Android 13，内核 4.14.186）；含分区镜像分卷、文件清单与 board-info，可用于补齐 blobs、核对原厂配置。<br><sub> 📦 固件转储 · pissarro · 固件转储 · V816.0.18.0 · Android 13 · 4.14.186</sub> | [Releases](https://github.com/ShazuxD/redmi_pissarro_dump/releases)<br>🕒 2026-12-23 |
+| **[redmi_ruby_dump](https://github.com/DeltaDumps/redmi_ruby_dump)**<br>👤 [DeltaDumps](https://github.com/DeltaDumps) | ruby（Redmi Note 12 Pro 5G，MT6877）的 V14.0.9.0.SMOCNXM 固件转储，含 boot、bootdts、aosp-device-tree 与文件清单，可用于提取 4.19 时代的 DTB / DTBO 与 vendor 文件。<br><sub> 📦 固件转储 · ruby · 固件转储 · bootdts · V14.0.9.0 · MT6877</sub> | [Releases](https://github.com/DeltaDumps/redmi_ruby_dump/releases)<br>🕒 2023-11-27 |
 
 ### ROM 解包与打包
 
@@ -356,7 +395,7 @@
 
 ---
 
-## 🧩 模块（26）
+## 🧩 模块（27）
 
 > Magisk / KernelSU / LSPosed / Xposed 模块与 root 方案。
 
@@ -465,6 +504,7 @@
 | 项目 | 介绍 · 特点 | 发行 · 更新 |
 |---|---|---|
 | **[mt6877_freq_cap](https://github.com/fenghao520/mt6877_freq_cap)**<br>👤 [fenghao520](https://github.com/fenghao520) | 天玑 920 / MT6877 的 KernelSU 限频模块：走 MTK PPM 原生通道限制 CPU 最高频，日用/游戏双场景自动切档，可自定义 16 个频点，支持熄屏解锁、刷新率管理与深度睡眠。<br><sub>KernelSU 模块 · CPU 限频 · MTK PPM · 日用 / 游戏 · 可自定义频点</sub> | [Releases](https://github.com/fenghao520/mt6877_freq_cap/releases)<br>🕒 2026-10-16 |
+| **[ruby-ultra-tune](https://github.com/official-Arvind/ruby-ultra-tune)**<br>👤 [official-Arvind](https://github.com/official-Arvind) | ruby（Redmi Note 12 Pro 5G，天玑1080 / MT6877）的省电与流畅度模块，兼容 Magisk / KernelSU / APatch 并带 WebUI；不抬高 CPU / GPU 最低频，按负载调 120Hz 与热控，侧重空闲省电和触控响应。<br><sub>KernelSU 模块 · MT6877 · 120Hz 调校 · 热控 · WebUI</sub> | [Releases](https://github.com/official-Arvind/ruby-ultra-tune/releases)<br>🕒 2026-12-24 |
 
 ---
 
