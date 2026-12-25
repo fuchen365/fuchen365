@@ -6,10 +6,10 @@
 
 从这台手机能刷的 ROM、内核、Recovery，到 HyperOS 移植、MT6877 内核源码，以及日常在用的开源 App 与 Root 模块。按用途分好类，持续更新。
 
-[![Kernel](https://img.shields.io/badge/Kernel-88-ffa657?style=for-the-badge)](https://fuchen365.github.io/#kernel)
+[![Kernel](https://img.shields.io/badge/Kernel-91-ffa657?style=for-the-badge)](https://fuchen365.github.io/#kernel)
 [![ROM](https://img.shields.io/badge/ROM-28-ff7b72?style=for-the-badge)](https://fuchen365.github.io/#roms)
 [![APP](https://img.shields.io/badge/APP-61-3fb950?style=for-the-badge)](https://fuchen365.github.io/#apps)
-[![Module](https://img.shields.io/badge/Module-52-bc8cff?style=for-the-badge)](https://fuchen365.github.io/#modules)
+[![Module](https://img.shields.io/badge/Module-53-bc8cff?style=for-the-badge)](https://fuchen365.github.io/#modules)
 
 <a href="https://fuchen365.github.io" target="_blank"><b>🌐 打开收藏主页（大卡片 + 搜索 + F-Droid 徽章）</b></a>
 
@@ -25,7 +25,7 @@
 
 ---
 
-## 🧪 MT6877 内核 & 移植工具（88）
+## 🧪 MT6877 内核 & 移植工具（91）
 
 > MT6877（天玑 920 / 1080 / 7050）内核源码、6.x GKI、设备树与固件、XNU 移植，以及刷写、镜像解包与 HyperOS 移植工具。
 
@@ -125,14 +125,17 @@
 
 | 项目 | 介绍 · 特点 | 发行 · 更新 |
 |---|---|---|
+| **[Baseband-guard](https://github.com/vc-teahouse/Baseband-guard)**<br>👤 [vc-teahouse](https://github.com/vc-teahouse) | Baseband-guard（BBG）是面向 Android 内核的轻量 LSM：通过内核写入路径钩子拦截对基带、引导链和关键分区的非法写入，降低误刷或恶意篡改导致格机的风险；提供 setup.sh 与 Kconfig 集成，Rely 内核已内置 CONFIG_BBG 并排在 selinux 前。<br><sub> 🛠️ 内核构建 / root · LSM 安全模块 · 防格机 · 保护基带/分区 · setup.sh 集成 · GPL-2.0</sub> | [Releases](https://github.com/vc-teahouse/Baseband-guard/releases)<br>🕒 2026-11-23 |
 | **[GKI_KernelSU_SUSFS](https://github.com/WildKernels/GKI_KernelSU_SUSFS)**<br>👤 [WildKernels](https://github.com/WildKernels) | 面向 GKI 2.0（5.10+）的通用内核构建：内置 KernelSU / KernelSU-Next / BakaSU / SukiSU 等 root 方案与 SUSFS、NoMount 等隐藏组件，按内核版本出包，可作为 6.x GKI 整合 root 与隐藏的对照。<br><sub> 🛠️ 内核构建 / root · GKI 2.0 · 5.10+ · KernelSU + SUSFS · NoMount · 预构建内核</sub> | [Releases](https://github.com/WildKernels/GKI_KernelSU_SUSFS/releases)<br>🕒 2026-12-25 |
 | **[AnyKernel3](https://github.com/osm0sis/AnyKernel3)**<br>👤 [osm0sis](https://github.com/osm0sis) | 自定义内核的卡刷包模板：把编译好的内核做成 zip，不必严格匹配某个 ROM 就能刷入，并能在刷机时修改 ramdisk、注入属性与执行脚本，是内核与 root 模块分发最常用的打包方式。<br><sub> 🛠️ 内核构建 / root · 卡刷包模板 · 任意内核 · 改 ramdisk · 免匹配 ROM · root 兼容</sub> | [Releases](https://github.com/osm0sis/AnyKernel3/releases)<br>🕒 2026-10-27 |
+| **[anykernel3](https://github.com/pissarro-development/anykernel3)**<br>👤 [pissarro-development](https://github.com/pissarro-development) | pissarro-development 维护的 AnyKernel3 分支，Rely-Xcy 的 4.14 内核 CI 会现场拉取它，把 Image.gz 与模块脚本打成可刷 zip；用法同 osm0sis 原版 AnyKernel3，但跟着本机内核产线走。<br><sub> 🛠️ 内核构建 / root · AnyKernel3 分支 · pissarro · CI 打包 · 卡刷 zip · Shell</sub> | [Releases](https://github.com/pissarro-development/anykernel3/releases)<br>🕒 2026-10-24 |
 | **[scripts](https://github.com/akhilnarang/scripts)**<br>👤 [akhilnarang](https://github.com/akhilnarang) | 内核 / ROM 编译环境的一键配置脚本：setup 脚本按 Ubuntu、Arch 等发行版安装依赖，另有 gerrit、GitHub Actions、GitLab 相关辅助脚本，省去手搭编译环境的时间。<br><sub> 🛠️ 内核构建 / root · 编译环境脚本 · 多发行版 · GitHub Actions · ROM / 内核构建</sub> | [Releases](https://github.com/akhilnarang/scripts/releases)<br>🕒 2026-12-20 |
 | **[susfs4ksu-for-lkm](https://github.com/inforcqb/susfs4ksu-for-lkm)**<br>👤 [inforcqb](https://github.com/inforcqb) | SUSFS 的可加载内核模块（LKM）移植：不用重编内核，按设备内核版本选对应的 .ko，用 KernelSU 的 ksud insmod 或附带的 susfs_insmod 加载，release 里也有打包好的模块 zip；主要面向 GKI / CFI 设备（如 5.15）。<br><sub> 🛠️ 内核构建 / root · SUSFS LKM · 免重编内核 · ksud 加载 · 模块 zip · GKI / CFI</sub> | [Releases](https://github.com/inforcqb/susfs4ksu-for-lkm/releases)<br>🕒 2026-12-24 |
 | **[KPatch-Next-Module](https://github.com/KernelSU-Next/KPatch-Next-Module)**<br>👤 [KernelSU-Next](https://github.com/KernelSU-Next) | KPatch-Next 的独立模块版：把 KPM 能力打成 Magisk / KernelSU 模块，用自带脚本 patch 内核镜像并加载 KPM 二进制；不想整套换 APatch 时可用它单独获得 KPM。<br><sub> 🛠️ 内核构建 / root · KPM 模块 · Magisk / KernelSU · 内核 patch · 独立模块</sub> | [Releases](https://github.com/KernelSU-Next/KPatch-Next-Module/releases)<br>🕒 2026-03-05 |
 | **[proton-clang](https://github.com/kdrag0n/proton-clang)**<br>👤 [kdrag0n](https://github.com/kdrag0n) | 为内核开发准备的 Proton Clang 工具链：跟随 LLVM 上游构建，支持 AArch32 / AArch64 / x86，带 LTO 与 PGO，4.14 时代的内核工程常用。仓库已多年未更新，仅作旧内核编译环境参考。<br><sub> 🛠️ 内核构建 / root · Clang / LLVM · AArch64 · LTO + PGO · 旧内核编译</sub> | [Releases](https://github.com/kdrag0n/proton-clang/releases)<br>🕒 2021-05-22 |
 | **[KPatch-Next](https://github.com/KernelSU-Next/KPatch-Next)**<br>👤 [KernelSU-Next](https://github.com/KernelSU-Next) | 把 KPM（Kernel Patch Module）能力独立出来的实现：只要有被 strip 过的内核镜像就能打补丁，提供 inline-hook 与 syscall-table-hook，不依赖完整内核源码，可配合 Magisk / KernelSU 加载模块。<br><sub> 🛠️ 内核构建 / root · KPM · inline-hook · syscall hook · 免内核源码 · 内核打补丁</sub> | [Releases](https://github.com/KernelSU-Next/KPatch-Next/releases)<br>🕒 2026-11-18 |
 | **[WeebX-Clang](https://github.com/XSans0/WeebX-Clang)**<br>👤 [XSans0](https://github.com/XSans0) | 自动跟随最新 LLVM 构建的 WeebX Clang 工具链，README 提供一行下载命令；适合替代老版 Clang 去编译较新的内核或内核模块。<br><sub> 🛠️ 内核构建 / root · Clang 19 · 自动构建 · 一行下载 · 内核工具链</sub> | [Releases](https://github.com/XSans0/WeebX-Clang/releases)<br>🕒 2024-12-06 |
+| **[zstd](https://github.com/meta/zstd)**<br>👤 [meta](https://github.com/meta) | Zstandard（zstd）是 Meta 开源的快速无损压缩实现，压缩比和速度都优于 zlib；Android 的 zram、ROM 与内核镜像压缩常用它。Rely 内核内置 zstd 1.6.0 作为默认 zram 压缩，并保留 lz4 / lz4hc 可选。<br><sub> 🛠️ 内核构建 / root · Zstandard · 无损压缩 · zram · Linux 内核 · C</sub> | [Releases](https://github.com/meta/zstd/releases)<br>🕒 2026-12-23 |
 
 ### 镜像解包、打包与签名
 
@@ -446,11 +449,11 @@
 | 项目 | 介绍 · 特点 | 发行 · 更新 |
 |---|---|---|
 | **[HelloGitHub](https://github.com/521xueweihan/HelloGitHub)**<br>👤 [521xueweihan](https://github.com/521xueweihan) | HelloGitHub：分享 GitHub 上有趣、入门级开源项目的月刊/清单，中文社区发现好项目的经典资源（star 极高）。属于资源合集，不是 App。<br><sub>资源合集 · 开源月刊 · 入门项目 · 中文社区</sub> | [Releases](https://github.com/521xueweihan/HelloGitHub/releases)<br>🕒 2026-11-27 |
-| **[degoogle](https://github.com/tycrek/degoogle)** <sup>🗄️ 已归档</sup><br>👤 [tycrek](https://github.com/tycrek) | 一份"去谷歌化"资源清单：列出 Google 产品的开源/隐私替代品、隐私技巧与链接。仓库已迁移到作者自建站，属于资料合集而非 App。<br><sub>去谷歌清单 · 资源合集 · 隐私指南 · 替代品索引</sub> | [Releases](https://github.com/tycrek/degoogle/releases)<br>🕒 2025-11-08 |
+| **[degoogle](https://github.com/tycrek/degoogle)** <sup>🗂️ 空仓库</sup> <sup>🗄️ 已归档</sup><br>👤 [tycrek](https://github.com/tycrek) | 一份“去谷歌化”资源清单：列出 Google 产品的开源 / 隐私替代品、隐私技巧与链接。原仓库内容已迁移到作者自建归档站，GitHub 上只剩迁移说明，仓库已空，属于资料合集而非 App。<br><sub>去谷歌清单 · 资源合集 · 隐私指南 · 替代品索引</sub> | [Releases](https://github.com/tycrek/degoogle/releases)<br>🕒 2025-11-08 |
 
 ---
 
-## 🧩 模块（52）
+## 🧩 模块（53）
 
 > Magisk / KernelSU / LSPosed / Xposed 模块与 root 方案。
 
@@ -492,6 +495,7 @@
 
 | 项目 | 介绍 · 特点 | 发行 · 更新 |
 |---|---|---|
+| **[susfs4ksu](https://gitlab.com/simonpunk/susfs4ksu)** <sup>GitLab</sup><br>👤 [simonpunk](https://gitlab.com/simonpunk) | SUSFS（susfs4ksu）官方仓库：面向 KernelSU 的内核级 root 隐藏与路径伪装方案，按内核版本维护 kernel-4.14 等分支的补丁和 userspace 工具，支持隐藏挂载、inode 与进程信息等；Rely 内核里的 SUSFS v2.4.0 就是从这里适配来的。<br><sub>SUSFS 官方源 · 内核级隐藏 · KernelSU · 4.14 等分支 · C / Shell</sub> | [下载页](https://gitlab.com/simonpunk/susfs4ksu/-/releases)<br>🕒 2026-12-24 |
 | **[susfs4ksu-module](https://github.com/sidex15/susfs4ksu-module)**<br>👤 [sidex15](https://github.com/sidex15) | susfs4ksu：给打了 SUSFS 补丁的内核用的 KernelSU 模块，安装 ksu_susfs / sus_su 用户态工具和与内核通信的脚本，在内核层实现 root 隐藏（需 SUSFS 1.5.2+ 内核）。<br><sub>Root 隐藏 · SUSFS · KernelSU 模块 · 内核层隐藏 · 防检测</sub> | [Releases](https://github.com/sidex15/susfs4ksu-module/releases)<br>🕒 2026-12-22 |
 | **[BRENE](https://github.com/lvdao222/BRENE)**<br>👤 [lvdao222](https://github.com/lvdao222) | BRENE 中文版：SuSFS WebUI 的汉化 fork，加了 English / 简体中文 语言切换（跟随上游更新），AGPL-3.0 协议。<br><sub>Root 隐藏 · SuSFS WebUI · 中文汉化 · 语言切换 · AGPL</sub> | [Releases](https://github.com/lvdao222/BRENE/releases)<br>🕒 2026-12-16 |
 | **[ReSuSFS](https://github.com/KernelSU-Modules-Repo/ReSuSFS)** <sup>🗄️ 已归档</sup><br>👤 [ahmed-alnassif](https://github.com/ahmed-alnassif) | ReSuSFS：把 SuSFS 变成开箱即用的 KernelSU 模块 + WebUI，内置防检测/隐藏脚本，一键强隐藏，还提供脚本管理器给高级用户，全在 WebUI 里操作。<br><sub>Root 隐藏 · KernelSU 模块 · SuSFS · WebUI · 一键隐藏</sub> | [Releases](https://github.com/KernelSU-Modules-Repo/ReSuSFS/releases)<br>🕒 2026-09-12 |
