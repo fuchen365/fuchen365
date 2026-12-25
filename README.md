@@ -6,10 +6,10 @@
 
 从这台手机能刷的 ROM、内核、Recovery，到 HyperOS 移植、MT6877 内核源码，以及日常在用的开源 App 与 Root 模块。按用途分好类，持续更新。
 
-[![Kernel](https://img.shields.io/badge/Kernel-87-ffa657?style=for-the-badge)](https://fuchen365.github.io/#kernel)
-[![ROM](https://img.shields.io/badge/ROM-23-ff7b72?style=for-the-badge)](https://fuchen365.github.io/#roms)
-[![APP](https://img.shields.io/badge/APP-60-3fb950?style=for-the-badge)](https://fuchen365.github.io/#apps)
-[![Module](https://img.shields.io/badge/Module-30-bc8cff?style=for-the-badge)](https://fuchen365.github.io/#modules)
+[![Kernel](https://img.shields.io/badge/Kernel-88-ffa657?style=for-the-badge)](https://fuchen365.github.io/#kernel)
+[![ROM](https://img.shields.io/badge/ROM-28-ff7b72?style=for-the-badge)](https://fuchen365.github.io/#roms)
+[![APP](https://img.shields.io/badge/APP-61-3fb950?style=for-the-badge)](https://fuchen365.github.io/#apps)
+[![Module](https://img.shields.io/badge/Module-52-bc8cff?style=for-the-badge)](https://fuchen365.github.io/#modules)
 
 <a href="https://fuchen365.github.io" target="_blank"><b>🌐 打开收藏主页（大卡片 + 搜索 + F-Droid 徽章）</b></a>
 
@@ -25,7 +25,7 @@
 
 ---
 
-## 🧪 MT6877 内核 & 移植工具（87）
+## 🧪 MT6877 内核 & 移植工具（88）
 
 > MT6877（天玑 920 / 1080 / 7050）内核源码、6.x GKI、设备树与固件、XNU 移植，以及刷写、镜像解包与 HyperOS 移植工具。
 
@@ -165,6 +165,7 @@
 | **[Porting-HyperOS-Marble](https://github.com/yudharn/Porting-HyperOS-Marble)**<br>👤 [yudharn](https://github.com/yudharn) | POCO F5（marble）的 HyperOS 3/4 移植 GitHub Actions 工作流：填 ROM 链接一键云端跑完打包，产出 OrangeFox 可刷的 zip，目录结构按 xiaomi.eu 组织；作者标注为测试阶段，跨 Android 版本有变砖或功能缺失的风险。<br><sub> 🛠️ 移植脚本 · GitHub Actions · HyperOS 3 / 4 · Android 16–17 · OrangeFox zip</sub> | [Releases](https://github.com/yudharn/Porting-HyperOS-Marble/releases)<br>🕒 2026-12-25 |
 | **[HyperOS-Auto-Port-Plugin](https://github.com/StabilityBrickOS/HyperOS-Auto-Port-Plugin)**<br>👤 [StabilityBrickOS](https://github.com/StabilityBrickOS) | DNA Tools 的 HyperOS 自动移植插件：合并 mi_ext 的 build.prop 到 product、迁移 mi_ext/product 与 pangu/system 目录、同步 device_features 和显示配置，并补齐 VNDK APEX；需配合 stock/port 两个工程使用。<br><sub> 🛠️ 移植脚本 · Shell 插件 · HyperOS 移植 · DNA Tools · build.prop 合并 · VNDK APEX</sub> | [Releases](https://github.com/StabilityBrickOS/HyperOS-Auto-Port-Plugin/releases)<br>🕒 2026-03-23 |
 | **[hyperos_port](https://github.com/wuabai/hyperos_port)**<br>👤 [wuabai](https://github.com/wuabai) | miui_port 的 HyperOS 移植分支。<br><sub> 🛠️ 移植脚本 · HyperOS · 脚本</sub> | [Releases](https://github.com/wuabai/hyperos_port/releases)<br>🕒 2025-11-13 |
+| **[HyperOS-Port-Python](https://github.com/toraidl/HyperOS-Port-Python)** <sup>🗄️ 已归档</sup><br>👤 [toraidl](https://github.com/toraidl) | HyperOS 3.0（Android 15）一键移植脚本，支持自动打包、GKI KernelSU 注入、AVB 禁用与重建，并输出差异报告；适用于高通 GKI 2.0（5.10+）机型。<br><sub> 🛠️ 移植脚本 · Python · HyperOS · 高通 GKI 2.0</sub> | [Releases](https://github.com/toraidl/HyperOS-Port-Python/releases)<br>🕒 2026-04-02 |
 
 ### XNU 与 iOS 兼容层
 
@@ -188,7 +189,7 @@
 
 ---
 
-## 📦 红米 Note 11 Pro ROM（23）
+## 📦 红米 Note 11 Pro ROM（28）
 
 > 红米 Note 11 Pro 可用的类原生 ROM、自定义内核与相关移植资源。
 
@@ -202,6 +203,10 @@
 | **[BlissROM](https://github.com/pissarro-development/BlissROM-Releases)**<br>👤 [z3rokwq](https://github.com/z3rokwq) | 由 z3rokwq 维护的 BlissROM 在 pissarro 上的非官方构建发布页。BlissROM 以流畅动画、主题自定义和独特交互细节著称的类原生 ROM。<br><sub>类原生 ROM · 主题自定义 · 动画流畅 · 非官方构建</sub> | [Releases](https://github.com/pissarro-development/BlissROM-Releases/releases)<br>🕒 2026-12-08 |
 | **[AxionOS](https://github.com/pissarro-development/AxionOS-Releases)**<br>👤 [z3rokwq](https://github.com/z3rokwq) | 由 z3rokwq 维护的 AxionOS 在 pissarro 上的非官方构建发布页。AxionOS 是一个较新的类原生 ROM，主打干净、流畅与现代 Material 设计。<br><sub>类原生 ROM · Material 设计 · 轻快 · 非官方构建</sub> | [Releases](https://github.com/pissarro-development/AxionOS-Releases/releases)<br>🕒 2026-12-08 |
 | **[PixelOS](https://github.com/pissarro-development/PixelOS-Releases)**<br>👤 [z3rokwq](https://github.com/z3rokwq) | 由 z3rokwq 维护的 PixelOS 红米 Note 11 Pro（pissarro）非官方构建发布页，含 Releases 下载、问题追踪和 Telegram 推送。PixelOS 是"AOSP + 谷歌应用 + Pixel 特性"的类原生 ROM，主打接近原生 Pixel 的体验。<br><sub>类原生 ROM · Pixel 风格 · 内置 GApps · 非官方构建 · 持续更新</sub> | [Releases](https://github.com/pissarro-development/PixelOS-Releases/releases)<br>🕒 2026-12-08 |
+| **[OTA](https://github.com/pissarro-dev/OTA)** <sup>🗄️ 已归档</sup><br>👤 [rio004](https://github.com/rio004) | pissarro 各 ROM 的 OTA 在线升级配置文件仓库，负责让系统检测到更新并推送。<br><sub>OTA 配置 · 在线升级 · 更新推送</sub> | [Releases](https://github.com/pissarro-dev/OTA/releases)<br>🕒 2024-03-12 |
+| **[device_xiaomi_pissarro](https://github.com/pissarro-dev/device_xiaomi_pissarro)** <sup>🗄️ 已归档</sup><br>👤 [rio004](https://github.com/rio004) | pissarro 的 LineageOS 设备树（device tree）—— 编译 ROM 必需的设备配置文件，定义了分区、驱动、硬件参数等。<br><sub>设备树 · LineageOS · ROM 编译必需 · pissarro</sub> | [Releases](https://github.com/pissarro-dev/device_xiaomi_pissarro/releases)<br>🕒 2024-07-20 |
+| **[vendor_xiaomi_pissarro](https://github.com/pissarro-dev/vendor_xiaomi_pissarro)** <sup>🗄️ 已归档</sup><br>👤 [rio004](https://github.com/rio004) | pissarro 的厂商 vendor 专有文件配置，编译 ROM 时提供闭源驱动与 HAL。<br><sub>vendor 文件 · 专有驱动 · ROM 编译必需</sub> | [Releases](https://github.com/pissarro-dev/vendor_xiaomi_pissarro/releases)<br>🕒 2024-07-10 |
+| **[vendor_xiaomi_miuicamera-pissarro](https://github.com/pissarro-dev/vendor_xiaomi_miuicamera-pissarro)** <sup>🗄️ 已归档</sup><br>👤 [rio004](https://github.com/rio004) | 把小米 MIUI 相机（MiuiCamera）移植到 pissarro 类原生 ROM 的 vendor 配置，让原生系统上也能用成像更好的小米相机。<br><sub>小米相机移植 · vendor 配置 · 成像增强 · 类原生可用</sub> | [Releases](https://github.com/pissarro-dev/vendor_xiaomi_miuicamera-pissarro/releases)<br>🕒 2024-03-19 |
 
 ### pissarro 自定义内核
 
@@ -211,6 +216,7 @@
 | **[kernel_xiaomi_pissarro](https://github.com/AbzRaider/kernel_xiaomi_pissarro)**<br>👤 [AbzRaider](https://github.com/AbzRaider) | Azrael Kernel —— 针对 pissarro / pissarro-IN 的第三方自定义内核，主打性能优化与可调参数。<br><sub> 🔨 源码/设备树 · 需自行编译 · 自定义内核 · 性能优化 · 可调参 · pissarro</sub> | [Releases](https://github.com/AbzRaider/kernel_xiaomi_pissarro/releases)<br>🕒 2024-08-30 |
 | **[android_kernel_xiaomi_pissarro-hydrogen](https://github.com/pissarro-development/android_kernel_xiaomi_pissarro-hydrogen)**<br>👤 [pissarro-development](https://github.com/pissarro-development) | Hydrogen Kernel 在 pissarro（MT6877）上的内核源码仓库，用于编译自定义内核。<br><sub> 🔨 源码/设备树 · 需自行编译 · 内核源码 · Hydrogen · 天玑920 · 自定义内核</sub> | [Releases](https://github.com/pissarro-development/android_kernel_xiaomi_pissarro-hydrogen/releases)<br>🕒 2026-11-08 |
 | **[pissarro_kernel](https://github.com/sujithmax/pissarro_kernel)**<br>👤 [sujithmax](https://github.com/sujithmax) | 另一位开发者维护的 pissarro 内核开发仓库，用于实验和编译自定义内核。<br><sub> 🔨 源码/设备树 · 需自行编译 · 内核源码 · pissarro · 开发实验</sub> | [Releases](https://github.com/sujithmax/pissarro_kernel/releases)<br>🕒 2026-08-03 |
+| **[kernel_xiaomi_mt6877](https://github.com/pissarro-dev/kernel_xiaomi_mt6877)** <sup>🗄️ 已归档</sup><br>👤 [pissarro-dev](https://github.com/pissarro-dev) | pissarro（天玑 920 / mt6877）的内核源码仓库，是给这台机器编译各种自定义内核、打 KSU/SuSFS 补丁的基础。<br><sub>内核源码 · 天玑920 · mt6877 · KSU 基础</sub> | [Releases](https://github.com/pissarro-dev/kernel_xiaomi_mt6877/releases)<br>🕒 2025-07-02 |
 
 ### Recovery 与刷机
 
@@ -247,7 +253,7 @@
 
 ---
 
-## 📱 收集的 APPS（60）
+## 📱 收集的 APPS（61）
 
 > 输入法、工具、通讯、图库、音乐、天气等日常实用的开源 App。
 
@@ -440,10 +446,11 @@
 | 项目 | 介绍 · 特点 | 发行 · 更新 |
 |---|---|---|
 | **[HelloGitHub](https://github.com/521xueweihan/HelloGitHub)**<br>👤 [521xueweihan](https://github.com/521xueweihan) | HelloGitHub：分享 GitHub 上有趣、入门级开源项目的月刊/清单，中文社区发现好项目的经典资源（star 极高）。属于资源合集，不是 App。<br><sub>资源合集 · 开源月刊 · 入门项目 · 中文社区</sub> | [Releases](https://github.com/521xueweihan/HelloGitHub/releases)<br>🕒 2026-11-27 |
+| **[degoogle](https://github.com/tycrek/degoogle)** <sup>🗄️ 已归档</sup><br>👤 [tycrek](https://github.com/tycrek) | 一份"去谷歌化"资源清单：列出 Google 产品的开源/隐私替代品、隐私技巧与链接。仓库已迁移到作者自建站，属于资料合集而非 App。<br><sub>去谷歌清单 · 资源合集 · 隐私指南 · 替代品索引</sub> | [Releases](https://github.com/tycrek/degoogle/releases)<br>🕒 2025-11-08 |
 
 ---
 
-## 🧩 模块（30）
+## 🧩 模块（52）
 
 > Magisk / KernelSU / LSPosed / Xposed 模块与 root 方案。
 
@@ -473,6 +480,7 @@
 | 项目 | 介绍 · 特点 | 发行 · 更新 |
 |---|---|---|
 | **[LSPosed](https://github.com/LSPosed/LSPosed)**<br>👤 [yujincheng08](https://github.com/yujincheng08) | LSPosed Framework：基于 LSPlant 的 ART Hook 框架，以 Riru/Zygisk 模块形式运行，提供与经典 Xposed 一致的 API。不改动 APK 就能让模块改变系统和应用行为，是安卓增强模块生态的基石。<br><sub>Hook 框架 · Xposed 继承 · LSPosed · Zygisk · ART Hook</sub> | [Releases](https://github.com/LSPosed/LSPosed/releases)<br>🕒 2026-12-24 |
+| **[LSPatch](https://github.com/LSPosed/LSPatch)** <sup>🗄️ 已归档</sup><br>👤 [Dr-TSNG](https://github.com/Dr-TSNG) | LSPatch：从 LSPosed 延伸的免 root Xposed 框架，通过重打包 APK 注入实现模块功能，适合没有 root 的设备。<br><sub>免 Root · Xposed 框架 · APK 注入 · LSPosed 衍生</sub> | [Releases](https://github.com/LSPosed/LSPatch/releases)<br>🕒 2023-12-13 |
 
 ### Zygisk 实现
 
@@ -486,6 +494,7 @@
 |---|---|---|
 | **[susfs4ksu-module](https://github.com/sidex15/susfs4ksu-module)**<br>👤 [sidex15](https://github.com/sidex15) | susfs4ksu：给打了 SUSFS 补丁的内核用的 KernelSU 模块，安装 ksu_susfs / sus_su 用户态工具和与内核通信的脚本，在内核层实现 root 隐藏（需 SUSFS 1.5.2+ 内核）。<br><sub>Root 隐藏 · SUSFS · KernelSU 模块 · 内核层隐藏 · 防检测</sub> | [Releases](https://github.com/sidex15/susfs4ksu-module/releases)<br>🕒 2026-12-22 |
 | **[BRENE](https://github.com/lvdao222/BRENE)**<br>👤 [lvdao222](https://github.com/lvdao222) | BRENE 中文版：SuSFS WebUI 的汉化 fork，加了 English / 简体中文 语言切换（跟随上游更新），AGPL-3.0 协议。<br><sub>Root 隐藏 · SuSFS WebUI · 中文汉化 · 语言切换 · AGPL</sub> | [Releases](https://github.com/lvdao222/BRENE/releases)<br>🕒 2026-12-16 |
+| **[ReSuSFS](https://github.com/KernelSU-Modules-Repo/ReSuSFS)** <sup>🗄️ 已归档</sup><br>👤 [ahmed-alnassif](https://github.com/ahmed-alnassif) | ReSuSFS：把 SuSFS 变成开箱即用的 KernelSU 模块 + WebUI，内置防检测/隐藏脚本，一键强隐藏，还提供脚本管理器给高级用户，全在 WebUI 里操作。<br><sub>Root 隐藏 · KernelSU 模块 · SuSFS · WebUI · 一键隐藏</sub> | [Releases](https://github.com/KernelSU-Modules-Repo/ReSuSFS/releases)<br>🕒 2026-09-12 |
 
 ### VFS 路径重定向
 
@@ -534,6 +543,36 @@
 |---|---|---|
 | **[HyperCeiler](https://github.com/ReChronoRain/HyperCeiler)**<br>👤 [ReChronoRain](https://github.com/ReChronoRain) | 澎湃 OS 的功能增强模块：在 LSPosed 中启用后开关状态栏、控制中心、桌面文件夹、手势与系统应用的众多定制项；当前基于 HyperOS 3（Android 16）适配，旧版 MIUI 需用 1.3.130 分支。<br><sub>LSPosed 模块 · HyperOS 增强 · 状态栏 / 控制中心 · 桌面与手势 · 功能开关</sub> | [Releases](https://github.com/ReChronoRain/HyperCeiler/releases)<br>🕒 2026-12-25 |
 
+### Kakashi · HyperOS 魔改
+
+| 项目 | 介绍 · 特点 | 发行 · 更新 |
+|---|---|---|
+| **[HyperOS-Rust-Launcher-Mod](https://gitlab.com/mods-center/HyperOS-Rust-Launcher-Mod)** <sup>GitLab</sup><br>👤 [mods-center](https://gitlab.com/mods-center) | Kakashi 面向 HyperOS 4 的新版桌面魔改：针对 Rust/Flutter 版 com.miui.home 做二进制补丁，附带 HyperLauncherExt 设置应用，可实时调整 Dock 背景与材质、柔光玻璃、搜索胶囊、图标 / 小组件 / 最近任务等；需 HyperOS 4 与 arm64，支持 Magisk / KernelSU / APatch。<br><sub>HyperOS 4 · Rust/Flutter 桌面 · HyperLauncherExt · Dock / 柔光玻璃 · 模块</sub> | [下载页](https://modscenter.org/modules/hyperos-rust-launcher-mod)<br>🕒 2026-12-25 |
+| **[HyperOS-Package-Installer](https://gitlab.com/mods-center/HyperOS-Package-Installer)** <sup>GitLab</sup><br>👤 [mods-center](https://gitlab.com/mods-center) | HyperOS 自带包安装器的魔改版：新 UI 展示更完整的应用信息，允许安装系统应用，去掉广告与弹窗，适配 HyperOS 4（5.5.4.0.0 底包）。<br><sub>HyperOS 4 · 新 UI · 系统应用安装 · 去广告 · 模块</sub> | [下载页](https://modscenter.org/modules/hyperos-package-installer)<br>🕒 2026-11-25 |
+| **[HyperOS-Theme-Manager](https://gitlab.com/mods-center/HyperOS-Theme-Manager)** <sup>GitLab</sup><br>👤 [mods-center](https://gitlab.com/mods-center) | HyperOS 主题应用魔改：可切换多个主题服务器、解锁付费主题与 AI 壁纸、导入第三方主题、启用超级图标和超级小组件，并给低端机开放高端机特性。<br><sub>主题服务器 · 付费主题 · AI 壁纸 · 超级图标/组件 · 模块</sub> | [下载页](https://modscenter.org/modules/hyperos-theme-manager)<br>🕒 2026-12-25 |
+| **[HyperOS-AOD](https://gitlab.com/mods-center/HyperOS-AOD)** <sup>GitLab</sup><br>👤 [mods-center](https://gitlab.com/mods-center) | HyperOS 息屏显示与锁屏编辑器魔改：全设备解锁杂志（景深）与动物风格、AI 动态壁纸、更多大号时钟、常亮 / 智能 AOD，并支持 IPS 屏幕。<br><sub>息屏显示 · 景深/动物样式 · AI 动态壁纸 · 大时钟 · 模块</sub> | [下载页](https://modscenter.org/modules/hyperos-aod)<br>🕒 2026-12-25 |
+| **[HyperOS-App-Vault](https://gitlab.com/mods-center/HyperOS-App-Vault)** <sup>GitLab</sup><br>👤 [mods-center](https://gitlab.com/mods-center) | HyperOS 负一屏（App Vault）魔改：解锁高端机小组件与功能，支持在线小组件实时翻译、小组件毛玻璃模糊与模糊强度调节，并扩展主屏小组件。<br><sub>负一屏 · 解锁高端组件 · 实时翻译 · 毛玻璃 · 模块</sub> | [下载页](https://modscenter.org/modules/hyperos-app-vault)<br>🕒 2026-12-25 |
+| **[HyperOS-Security-Center](https://gitlab.com/mods-center/HyperOS-Security-Center)** <sup>GitLab</sup><br>👤 [mods-center](https://gitlab.com/mods-center) | HyperOS 安全中心魔改：侧边栏加入剪贴板与 Circle to Search 快捷入口、保存短语、两栏布局；视频工具箱加睡眠定时 / 屏蔽通知 / 触摸锁定，支持自定义充电上限、游戏加速额外功能、按应用流量限制与系统应用 Wi-Fi 控制，并去除 root 与账号限制。<br><sub>安全中心 · 侧边栏/视频工具箱 · 充电上限 · Game Turbo · 模块</sub> | [下载页](https://modscenter.org/modules/hyperos-security-center)<br>🕒 2026-12-25 |
+| **[HyperOS-Screen-Recorder](https://gitlab.com/mods-center/HyperOS-Screen-Recorder)** <sup>GitLab</sup><br>👤 [mods-center](https://gitlab.com/mods-center) | HyperOS 录屏增强：解锁 120fps（原厂限制 90）、录制中暂停 / 继续，支持超级岛（增强 / 原版）与悬浮窗指示，录制时隐藏状态栏 / 通知 / 岛屿等元素、给视频套设备边框，还能在屏幕上涂鸦；提供 root 模块与 LSPosed（Recorder Plus）两种版本。<br><sub>120fps · 暂停/继续 · 超级岛控制 · 录制隐藏 · 模块 + LSPosed</sub> | [下载页](https://modscenter.org/modules/hyperos-screen-recorder)<br>🕒 2026-12-25 |
+| **[HyperOS-Screenshot-mod](https://gitlab.com/mods-center/HyperOS-Screenshot-mod)** <sup>GitLab</sup><br>👤 [mods-center](https://gitlab.com/mods-center) | HyperOS 截屏 / 截图编辑器魔改：给截图套任意机型边框、显示应用名胶囊、保存预设并在截屏时自动套用上次选项，不用每次手动进编辑器。<br><sub>截图编辑 · 设备边框 · 应用名胶囊 · 预设自动应用 · 模块</sub> | [下载页](https://modscenter.org/modules/hyperos-screenshot-mod)<br>🕒 2026-11-25 |
+| **[HyperOS-Launcher](https://gitlab.com/mods-center/HyperOS-Launcher)** <sup>GitLab</sup><br>👤 [mods-center](https://gitlab.com/mods-center) | HyperOS 2/3 桌面魔改（V7.5 为最终版）：小组件堆叠、任意应用超级图标、iOS 风格应用打开动画、图标形状、自适应 Dock 背景、自定义应用名、应用抽屉直接搜索、堆叠最近任务与更好模糊；HyperOS 4 请改用 Rust Launcher Mod。<br><sub>HyperOS 2/3 · 小组件堆叠 · 超级图标 · iOS 动画 · 模块</sub> | [下载页](https://modscenter.org/modules/hyperos-launcher)<br>🕒 2026-12-08 |
+| **[HyperOS-launcher-mod-lite](https://gitlab.com/mods-center/HyperOS-launcher-mod-lite)** <sup>GitLab</sup><br>👤 [mods-center](https://gitlab.com/mods-center) | HyperOS 桌面魔改的轻量版：面向低端设备优化应用打开动画，支持自定义网格、隐藏应用、堆叠最近任务与选择小组件提供器，保留部分主版本的小组件和性能调整。<br><sub>轻量版 · 低端机 · 自定义网格 · 隐藏应用 · 模块</sub> | [下载页](https://modscenter.org/modules/hyperos-launcher-mod-lite)<br>🕒 2026-11-25 |
+| **[Apk-Protection-Patch](https://gitlab.com/mods-center/Apk-Protection-Patch)** <sup>GitLab</sup><br>👤 [mods-center](https://gitlab.com/mods-center) | APK 保护补丁：在 Android 13+ 上移除系统对修改版 / 未签名 APK 的签名校验，让它们能作为系统应用运行；AOSP、HyperOS、ColorOS 等 ROM 通用，安装时按本机文件就地修改，也可以自己放 framework.jar / services.jar 让模块打补丁。多数 Mods Center 模块依赖它。<br><sub>去签名校验 · 系统应用 · HyperOS / ColorOS · 离线补丁 · 模块</sub> | [下载页](https://modscenter.org/modules/apk-protection-patch)<br>🕒 2026-12-05 |
+| **[Apk-Signature-Verification-Patch](https://gitlab.com/mods-center/Apk-Signature-Verification-Patch)** <sup>GitLab</sup><br>👤 [mods-center](https://gitlab.com/mods-center) | 彻底关闭 APK 签名校验：在设备上修改 framework.jar、services.jar 和可选的 miui-services.jar，让修改版应用可以直接安装，不必再装其他模块；支持 Android 16 与 ColorOS，工具全部内置可离线运行。<br><sub>关闭签名校验 · 直接安装修改版 · Android 16 · 离线 · 模块</sub> | [下载页](https://modscenter.org/modules/apk-signature-verification-patch)<br>🕒 2026-12-05 |
+| **[Package-Installer](https://gitlab.com/mods-center/Package-Installer)** <sup>GitLab</sup><br>👤 [mods-center](https://gitlab.com/mods-center) | 通用新 UI 包安装器：动画界面与 Monet 配色，拖动顶部胶囊展开应用详情，支持安装 .apks / .apkm、应用内更新与跳转应用信息页，不需要允许未知来源或登录小米账号；Android 17 可用。<br><sub>新 UI · Monet 配色 · .apks/.apkm · Android 17 · 模块</sub> | [下载页](https://modscenter.org/modules/package-installer)<br>🕒 2026-11-25 |
+| **[FPS-Limitation-Patcher](https://gitlab.com/mods-center/FPS-Limitation-Patcher)** <sup>GitLab</sup><br>👤 [mods-center](https://gitlab.com/mods-center) | FPS 限制解除补丁：安装时直接修改设备上的 PowerKeeper，去掉 MIUI/HyperOS 的帧率上限，让游戏更流畅；支持最高 Android 16。<br><sub>解锁帧率 · PowerKeeper · HyperOS / MIUI · Android 16 · 模块</sub> | [下载页](https://modscenter.org/modules/fps-limitation-patcher)<br>🕒 2026-11-25 |
+| **[iOS-Control-Center-HyperOS](https://gitlab.com/mods-center/iOS-Control-Center-HyperOS)** <sup>GitLab</sup><br>👤 [mods-center](https://gitlab.com/mods-center) | 把 HyperOS 控制中心换成 iOS 风格：连接 / 媒体 / Smart Hub 模块原地展开，果冻动画与开关动画可切换回原版，iOS 音量面板（可关）、玻璃模糊与可调半径、媒体输出设备显示、磁贴分组与 iOS 图标，长按页面进入编辑。<br><sub>iOS 控制中心 · 果冻动画 · 玻璃模糊 · iOS 音量面板 · 模块</sub> | [下载页](https://modscenter.org/modules/ios-control-center)<br>🕒 2026-12-25 |
+| **[ColorOS_Control_Center](https://gitlab.com/mods-center/ColorOS_Control_Center)** <sup>GitLab</sup><br>👤 [mods-center](https://gitlab.com/mods-center) | ColorOS 风格控制中心：方形可调整大小的磁贴、自由拖拽布局，声音 / 耳机 / 咖啡因磁贴、可调模糊半径、iOS 风格音量面板与动态音乐岛设置；HyperOS 4 适配（HyperOS 3 用 Releases 里的 V4）。<br><sub>ColorOS 风格 · 方形磁贴 · 自由布局 · 模糊调节 · 模块</sub> | [下载页](https://modscenter.org/modules/coloros-control-center)<br>🕒 2026-12-25 |
+| **[FreeStyle-Control-Center](https://gitlab.com/mods-center/FreeStyle-Control-Center)** <sup>GitLab</sup><br>👤 [mods-center](https://gitlab.com/mods-center) | 解锁 HyperOS FreeStyle 控制中心：任意磁贴可换成不同样式，媒体播放器可展开，扩展电源菜单（Xiaomi.eu 也可用），新增 5G 与重启 SystemUI 磁贴，HyperOS 4 上为每种磁贴样式加毛玻璃；支持 HyperOS 3/4。<br><sub>FreeStyle 控制中心 · 磁贴样式 · 扩展电源菜单 · 5G/RestartUI · 模块</sub> | [下载页](https://modscenter.org/modules/freestyle-control-center)<br>🕒 2026-11-25 |
+| **[Enhanced-keyboard-unlocker](https://gitlab.com/mods-center/Enhanced-keyboard-unlocker)** <sup>GitLab</sup><br>👤 [mods-center](https://gitlab.com/mods-center) | 解锁 MIUI/HyperOS 增强输入法工具栏，让 Gboard 等第三方输入法也能用：常用栏加入助手与笔记快捷，短语面板颜色跟随键盘，修复 Gboard 底栏颜色并减少 Global ROM 键盘下方空白，可选移除下箭头。<br><sub>输入法工具栏 · Gboard 支持 · 短语面板 · 底栏配色 · 模块</sub> | [下载页](https://modscenter.org/modules/enhanced-keyboard-unlocker)<br>🕒 2026-11-25 |
+
+### Kakashi · MIUI 旧版 Mod
+
+| 项目 | 介绍 · 特点 | 发行 · 更新 |
+|---|---|---|
+| **[Miui_Launcher_Mod](https://gitlab.com/mods-center/Miui_Launcher_Mod)** <sup>GitLab</sup><br>👤 [mods-center](https://gitlab.com/mods-center) | 旧版 MIUI 13–14 桌面魔改（基于 CN 版）：新 UI 与大量额外选项，测试覆盖 Global/CN/EU ROM；属于 Legacy 项目，Android 11+ 与 Magisk 使用。<br><sub>Legacy · MIUI · MIUI 13–14 · 新 UI · 多区域 ROM · 模块</sub> | [下载页](https://modscenter.org/modules/miui-launcher-mod)<br>🕒 2026-11-25 |
+| **[Lawnchair_Mod](https://gitlab.com/mods-center/Lawnchair_Mod)** <sup>GitLab</sup><br>👤 [mods-center](https://gitlab.com/mods-center) | 给 MIUI 12–13 或 AOSP（Android 11/12）用的 Lawnchair 系统桌面魔改：附带 LawnExtension 设置应用控制更多偏好，可切换主题图标包，安装时选择 MIUI 或 AOSP。<br><sub>Legacy · MIUI · Lawnchair · LawnExtension · 主题图标包 · 模块</sub> | [下载页](https://modscenter.org/modules/lawnchair-mod)<br>🕒 2026-11-25 |
+
 ### 来电与通知
 
 | 项目 | 介绍 · 特点 | 发行 · 更新 |
@@ -567,23 +606,6 @@
 | **[nfc-wallet-compat](https://github.com/jimmywang620/nfc-wallet-compat)**<br>👤 [jimmywang620](https://github.com/jimmywang620) | OPPO / 一加钱包 AOSP 兼容模块：在类原生 ROM 上运行 OPPO 钱包并支持 NFC 交通卡，补齐 ColorOS 私有框架缺失的兼容行为。已在一加 Ace 3 + PixelOS 验证开卡和刷卡。<br><sub>NFC 兼容 · 钱包适配 · 类原生 ROM · 交通卡 · PixelOS 验证</sub> | [Releases](https://github.com/jimmywang620/nfc-wallet-compat/releases)<br>🕒 2026-12-06 |
 | **[AliLoginCompat](https://github.com/LIghtJUNction/AliLoginCompat)**<br>👤 [LIghtJUNction](https://github.com/LIghtJUNction) | AliLoginCompat（实验版）：LSPosed / Vector 模块，把淘宝拒绝访问的全屏页收起成可关闭的小悬浮球，并提供匹配安全库的 WUA 状态改写实验，尝试解决自动退登。仅兼容性实验，不改账号/设备标识。<br><sub>LSPosed 模块 · 淘宝适配 · 悬浮球 · 登录兼容 · 实验性</sub> | [Releases](https://github.com/LIghtJUNction/AliLoginCompat/releases)<br>🕒 2026-12-13 |
 
----
-
-## 🔴 已归档 · 只读（9）
-
-> 作者已归档或停止维护的项目。
-
-| 项目 | 介绍 · 特点 | 发行 · 更新 |
-|---|---|---|
-| 🔴 **[LSPatch](https://github.com/LSPosed/LSPatch)**<br>👤 [Dr-TSNG](https://github.com/Dr-TSNG) | LSPatch：从 LSPosed 延伸的免 root Xposed 框架，通过重打包 APK 注入实现模块功能，适合没有 root 的设备。<br><sub>免 Root · Xposed 框架 · APK 注入 · LSPosed 衍生</sub> | [Releases](https://github.com/LSPosed/LSPatch/releases)<br>🕒 2023-12-13 |
-| 🔴 **[degoogle](https://github.com/tycrek/degoogle)**<br>👤 [tycrek](https://github.com/tycrek) | 一份"去谷歌化"资源清单：列出 Google 产品的开源/隐私替代品、隐私技巧与链接。仓库已迁移到作者自建站，属于资料合集而非 App。<br><sub>去谷歌清单 · 资源合集 · 隐私指南 · 替代品索引</sub> | [Releases](https://github.com/tycrek/degoogle/releases)<br>🕒 2025-11-08 |
-| 🔴 **[OTA](https://github.com/pissarro-dev/OTA)**<br>👤 [rio004](https://github.com/rio004) | pissarro 各 ROM 的 OTA 在线升级配置文件仓库，负责让系统检测到更新并推送。<br><sub>OTA 配置 · 在线升级 · 更新推送</sub> | [Releases](https://github.com/pissarro-dev/OTA/releases)<br>🕒 2024-03-12 |
-| 🔴 **[device_xiaomi_pissarro](https://github.com/pissarro-dev/device_xiaomi_pissarro)**<br>👤 [rio004](https://github.com/rio004) | pissarro 的 LineageOS 设备树（device tree）—— 编译 ROM 必需的设备配置文件，定义了分区、驱动、硬件参数等。<br><sub>设备树 · LineageOS · ROM 编译必需 · pissarro</sub> | [Releases](https://github.com/pissarro-dev/device_xiaomi_pissarro/releases)<br>🕒 2024-07-20 |
-| 🔴 **[ReSuSFS](https://github.com/KernelSU-Modules-Repo/ReSuSFS)**<br>👤 [ahmed-alnassif](https://github.com/ahmed-alnassif) | ReSuSFS：把 SuSFS 变成开箱即用的 KernelSU 模块 + WebUI，内置防检测/隐藏脚本，一键强隐藏，还提供脚本管理器给高级用户，全在 WebUI 里操作。<br><sub>Root 隐藏 · KernelSU 模块 · SuSFS · WebUI · 一键隐藏</sub> | [Releases](https://github.com/KernelSU-Modules-Repo/ReSuSFS/releases)<br>🕒 2026-09-12 |
-| 🔴 **[kernel_xiaomi_mt6877](https://github.com/pissarro-dev/kernel_xiaomi_mt6877)**<br>👤 [pissarro-dev](https://github.com/pissarro-dev) | pissarro（天玑 920 / mt6877）的内核源码仓库，是给这台机器编译各种自定义内核、打 KSU/SuSFS 补丁的基础。<br><sub>内核源码 · 天玑920 · mt6877 · KSU 基础</sub> | [Releases](https://github.com/pissarro-dev/kernel_xiaomi_mt6877/releases)<br>🕒 2025-07-02 |
-| 🔴 **[vendor_xiaomi_pissarro](https://github.com/pissarro-dev/vendor_xiaomi_pissarro)**<br>👤 [rio004](https://github.com/rio004) | pissarro 的厂商 vendor 专有文件配置，编译 ROM 时提供闭源驱动与 HAL。<br><sub>vendor 文件 · 专有驱动 · ROM 编译必需</sub> | [Releases](https://github.com/pissarro-dev/vendor_xiaomi_pissarro/releases)<br>🕒 2024-07-10 |
-| 🔴 **[vendor_xiaomi_miuicamera-pissarro](https://github.com/pissarro-dev/vendor_xiaomi_miuicamera-pissarro)**<br>👤 [rio004](https://github.com/rio004) | 把小米 MIUI 相机（MiuiCamera）移植到 pissarro 类原生 ROM 的 vendor 配置，让原生系统上也能用成像更好的小米相机。<br><sub>小米相机移植 · vendor 配置 · 成像增强 · 类原生可用</sub> | [Releases](https://github.com/pissarro-dev/vendor_xiaomi_miuicamera-pissarro/releases)<br>🕒 2024-03-19 |
-| 🔴 **[HyperOS-Port-Python](https://github.com/toraidl/HyperOS-Port-Python)**<br>👤 [toraidl](https://github.com/toraidl) | HyperOS 3.0（Android 15）一键移植脚本，支持自动打包、GKI KernelSU 注入、AVB 禁用与重建，并输出差异报告；适用于高通 GKI 2.0（5.10+）机型。<br><sub>🛠️ 移植脚本 · Python · HyperOS · 高通 GKI 2.0</sub> | [Releases](https://github.com/toraidl/HyperOS-Port-Python/releases)<br>🕒 2026-04-02 |
 
 ---
 
