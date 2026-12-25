@@ -4,11 +4,12 @@
 
 **值得收藏的精品开源项目**
 
-一位红米 Note 11 Pro 用户、开源爱好者发现并收集整理的项目推荐：能刷的 ROM 与内核、好用的开源 App、Root 与 Magisk / KernelSU 模块。
+一位红米 Note 11 Pro 用户、开源爱好者发现并收集整理的项目推荐：能刷的 ROM 与内核、好用的开源 App、Root 与 Magisk / KernelSU 模块，以及 MT6877 内核与 HyperOS 移植工具。
 
 [![ROM](https://img.shields.io/badge/ROM-16-ff7b72?style=for-the-badge)](https://fuchen365.github.io/#roms)
 [![APP](https://img.shields.io/badge/APP-60-3fb950?style=for-the-badge)](https://fuchen365.github.io/#apps)
 [![Module](https://img.shields.io/badge/Module-25-bc8cff?style=for-the-badge)](https://fuchen365.github.io/#modules)
+[![Kernel](https://img.shields.io/badge/Kernel-21-ffa657?style=for-the-badge)](https://fuchen365.github.io/#kernel)
 
 <a href="https://fuchen365.github.io" target="_blank"><b>🌐 打开收藏主页（大卡片 + 搜索 + F-Droid 徽章）</b></a>
 
@@ -71,6 +72,47 @@
 
 ---
 
+## 🧪 MT6877 内核 & 移植工具（21）
+
+> MT6877 家族同平台内核源码、6.x GKI 实验和 HyperOS / 澎湃移植工具。
+
+### 同平台内核源 · MT6877 家族
+
+| 项目 | 介绍 · 特点 | 发行 · 更新 |
+|---|---|---|
+| **[android_kernel_xiaomi_pissarro-hydrogen](https://github.com/wosnxn123/android_kernel_xiaomi_pissarro-hydrogen)**<br>👤 [wosnxn123](https://github.com/wosnxn123) | Hydrogen 内核面向 MT6877（天玑920）的源码树，适合作为给现有 4.14 内核回移植补丁的对照基准。<br><sub> 🔨 源码/设备树 · 需自行编译 · 4.14 · MT6877 · 天玑920</sub> | [Releases](https://github.com/wosnxn123/android_kernel_xiaomi_pissarro-hydrogen/releases)<br>🕒 2026-10-31 |
+| **[kernel_xiaomi_mt6877](https://github.com/MDYY1/kernel_xiaomi_mt6877)**<br>👤 [MDYY1](https://github.com/MDYY1) | 面向 pissarro（mt6877）与 agate / ares（mt6893）的内核源码仓库，可用于比对 pissarro 分支的改法。<br><sub> 🔨 源码/设备树 · 需自行编译 · 4.14 · MT6877 · pissarro</sub> | [Releases](https://github.com/MDYY1/kernel_xiaomi_mt6877/releases)<br>🕒 2026-01-24 |
+| **[realme_9pro-plus_narzo50pro-5g-AndroidT-kernel-source](https://github.com/realme-kernel-opensource/realme_9pro-plus_narzo50pro-5g-AndroidT-kernel-source)**<br>👤 [realme-kernel-opensource](https://github.com/realme-kernel-opensource) | realme 9 Pro+ / Narzo 50 Pro 5G（天玑920 / MT6877）官方 Android T 内核源码，与 pissarro 同频同平台，是最直接的同级参照。<br><sub> 🔨 源码/设备树 · 需自行编译 · 4.19 · 官方源码 · MT6877 · 天玑920 · realme</sub> | [Releases](https://github.com/realme-kernel-opensource/realme_9pro-plus_narzo50pro-5g-AndroidT-kernel-source/releases)<br>🕒 2023-01-31 |
+| **[kernel_realme_mt6877](https://github.com/AbzRaider/kernel_realme_mt6877)**<br>👤 [AbzRaider](https://github.com/AbzRaider) | Azrael Kernel：面向 realme MT6877 机型（Android 13 RUI4 底）的自定义内核，提供同平台性能调校与补丁参考。<br><sub> 🔨 源码/设备树 · 需自行编译 · 4.19 · 自定义内核 · MT6877 · realme · 性能调校</sub> | [Releases](https://github.com/AbzRaider/kernel_realme_mt6877/releases)<br>🕒 2024-04-24 |
+| **[android_kernel_xiaomi_mt6877](https://github.com/xiaomi-mediatek-devs/android_kernel_xiaomi_mt6877)**<br>👤 [xiaomi-mediatek-devs](https://github.com/xiaomi-mediatek-devs) | ruby（Redmi Note 12 Pro 5G / 天玑1080，4.19）社区核心内核源，含 ruby_defconfig、逆向屏幕驱动与 HWID 驱动，是 MT6877 社区最活跃的树之一。<br><sub> 🔨 源码/设备树 · 需自行编译 · 4.19 · MT6877 · ruby · 天玑1080</sub> | [Releases](https://github.com/xiaomi-mediatek-devs/android_kernel_xiaomi_mt6877/releases)<br>🕒 2025-03-23 |
+| **[moonwake_kernel_xiaomi_ruby](https://github.com/DXRN-MoonWake/moonwake_kernel_xiaomi_ruby)**<br>👤 [DXRN-MoonWake](https://github.com/DXRN-MoonWake) | MoonWake Kernel：ruby（Redmi Note 12 Pro 5G）省电向内核，集成 KernelSU、SUSFS、BBR3、ln8000 快充，clang 19，GitHub Actions 一键构建。<br><sub> 🔨 源码/设备树 · 需自行编译 · 4.19 · KernelSU · SUSFS · BBR3 · ln8000 快充 · ruby</sub> | [Releases](https://github.com/DXRN-MoonWake/moonwake_kernel_xiaomi_ruby/releases)<br>🕒 2026-10-16 |
+| **[android_kernel_xiaomi_ruby_exp](https://github.com/Error-106/android_kernel_xiaomi_ruby_exp)**<br>👤 [Error-106](https://github.com/Error-106) | ruby（Redmi Note 12 Pro）4.19.191 实验内核源，README 详细列出 MTK 闭源模块来源，可对照 4.14→4.19 的驱动衔接。<br><sub> 🔨 源码/设备树 · 需自行编译 · 4.19.191 · ruby · MTK 闭源模块</sub> | [Releases](https://github.com/Error-106/android_kernel_xiaomi_ruby_exp/releases)<br>🕒 2024-01-02 |
+| **[kernel_xiaomi_mt6877](https://github.com/rubyx-prjkt/kernel_xiaomi_mt6877)**<br>👤 [rubyx-prjkt](https://github.com/rubyx-prjkt) | rubyx 项目维护的 MT6877 内核源，覆盖 Redmi Note 12 Pro / Pro+ 5G / 探索版，用于对照 ruby 同平台代码。<br><sub> 🔨 源码/设备树 · 需自行编译 · 4.19 · MT6877 · ruby</sub> | [Releases](https://github.com/rubyx-prjkt/kernel_xiaomi_mt6877/releases)<br>🕒 2026-12-06 |
+| **[realme_10pro-plus-AndroidT-kernel-source](https://github.com/realme-kernel-opensource/realme_10pro-plus-AndroidT-kernel-source)**<br>👤 [realme-kernel-opensource](https://github.com/realme-kernel-opensource) | realme 10 Pro+（天玑1080 / MT6877V）官方 Android T 内核源码，与天玑920 频率最接近的官方参照之一。<br><sub> 🔨 源码/设备树 · 需自行编译 · 4.19 · 官方源码 · MT6877 · 天玑1080 · realme</sub> | [Releases](https://github.com/realme-kernel-opensource/realme_10pro-plus-AndroidT-kernel-source/releases)<br>🕒 2023-01-31 |
+| **[realme_11pro_11pro-plus-AndroidT-kernel-source](https://github.com/realme-kernel-opensource/realme_11pro_11pro-plus-AndroidT-kernel-source)**<br>👤 [realme-kernel-opensource](https://github.com/realme-kernel-opensource) | realme 11 Pro / 11 Pro+（天玑7050 / MT6877）官方 Android T 内核源码，补全天玑7050 这条同平台支线的官方代码。<br><sub> 🔨 源码/设备树 · 需自行编译 · 4.19 · 官方源码 · MT6877 · 天玑7050 · realme</sub> | [Releases](https://github.com/realme-kernel-opensource/realme_11pro_11pro-plus-AndroidT-kernel-source/releases)<br>🕒 2023-08-14 |
+
+### 6.x GKI 与跨平台实验
+
+| 项目 | 介绍 · 特点 | 发行 · 更新 |
+|---|---|---|
+| **[android_kernel_OPPO_PEQM00](https://github.com/dabao1955/android_kernel_OPPO_PEQM00)**<br>👤 [dabao1955](https://github.com/dabao1955) | OPPO Reno6（PEQM00 / 天玑900 / MT6877）的 6.x GKI 社区内核方案，是 MT6877 家族目前唯一的 6.6.143 实证，可作中长期目标（快充 / GPU 仍未完全攻克）。<br><sub> 🧪 实验 / 参考 · 6.6 GKI · 社区项目 · MT6877 · 天玑900 · PEQM00</sub> | [Releases](https://github.com/dabao1955/android_kernel_OPPO_PEQM00/releases)<br>🕒 2025-06-23 |
+| **[android_device_realme_RMX3771](https://github.com/Likhithsai2580/android_device_realme_RMX3771)**<br>👤 [Likhithsai2580](https://github.com/Likhithsai2580) | realme 11 Pro 5G / Narzo 60 Pro（RMX3771，天玑7050 / MT6877）设备树，DTB/DTBO 取自原厂固件；README 提到 6.6 DTS 线索，可用于核对同平台设备树写法与 GKI 参考。<br><sub> 🧪 实验 / 参考 · 设备树 · MT6877 · 天玑7050 · DTB/DTBO · 6.6 DTS 线索</sub> | [Releases](https://github.com/Likhithsai2580/android_device_realme_RMX3771/releases)<br>🕒 2026-10-06 |
+| **[hackios-ruby](https://github.com/SergShast2010/hackios-ruby)**<br>👤 [SergShast2010](https://github.com/SergShast2010) | HackiOS：在 ruby（Redmi Note 12 Pro 5G / 天玑1080）上移植 XNU（Darwin 22.5）与 Mu-Silicium UEFI 的裸机项目；为 MT6877 编写的触控 FT3680、Mali-G68 GPU、UFS 等裸机驱动是寄存器级硬件参考，与 Android 系统互不影响。<br><sub> 🧪 实验 / 参考 · XNU · 裸机驱动 · MT6877 · ruby · 硬件参考</sub> | [Releases](https://github.com/SergShast2010/hackios-ruby/releases)<br>🕒 2026-12-01 |
+| **[hakios-xnu-kernel](https://github.com/oosexgang/hakios-xnu-kernel)**<br>👤 [oosexgang](https://github.com/oosexgang) | Apple 开源 XNU 内核移植到 Android 手机项目（自带 loader 与驱动，Adreno 上跑 Metal），是 hackios-ruby 所依赖的 XNU 底座。<br><sub> 🧪 实验 / 参考 · XNU · 跨平台实验 · 内核源码 · HackiOS</sub> | [Releases](https://github.com/oosexgang/hakios-xnu-kernel/releases)<br>🕒 2026-12-23 |
+
+### HyperOS / 澎湃移植工具
+
+| 项目 | 介绍 · 特点 | 发行 · 更新 |
+|---|---|---|
+| **[MIO-KITCHEN-SOURCE](https://github.com/ColdWindScholar/MIO-KITCHEN-SOURCE)**<br>👤 [ColdWindScholar](https://github.com/ColdWindScholar) | MIO-KITCHEN：Python 写的跨平台 Android ROM 工具套件，图形界面，能解包/打包 boot、dtbo、ext4、erofs、payload、super，内置 lpunpack、erofs-utils 与 fs_config/file_contexts 修正，最适合当手工移植的「手术台」。<br><sub> 🛠️ 移植工具 · Python · 跨平台 · 解包/打包 · erofs/ext4 · super · 通用工具</sub> | [Releases](https://github.com/ColdWindScholar/MIO-KITCHEN-SOURCE/releases)<br>🕒 2026-12-25 |
+| **[XMAPort](https://github.com/NorthStarK-Lvy/XMAPort)**<br>👤 [NorthStarK-Lvy](https://github.com/NorthStarK-Lvy) | XMAPort：Windows + Python 的 HyperOS 双包自动移植工具，7 步完成下载→解包→分区迁移→补丁→重打包，支持 erofs/ext4、super、禁 vbmeta、GitHub Actions 云端构建；MTK 分支仅实测天玑8100/8200，pissarro 需自行验证。<br><sub> 🛠️ 移植工具 · Python · 一键移植 · HyperOS · GitHub Actions · MTK 分支参考</sub> | [Releases](https://github.com/NorthStarK-Lvy/XMAPort/releases)<br>🕒 2026-12-19 |
+| **[miui_port](https://github.com/ljc-fight/miui_port)**<br>👤 [ljc-fight](https://github.com/ljc-fight) | 基于官方 ROM 的 MIUI/HyperOS 移植脚本项目，测试机均为高通平台，联发科未测试；流程与分区处理可参考。<br><sub> 🛠️ 移植工具 · 脚本 · MIUI/HyperOS · 一键移植 · 高通测试</sub> | [Releases](https://github.com/ljc-fight/miui_port/releases)<br>🕒 2023-09-30 |
+| **[hyperos_port_tiny](https://github.com/ColdWindScholar/hyperos_port_tiny)**<br>👤 [ColdWindScholar](https://github.com/ColdWindScholar) | 用 Python 重新实现的 HyperOS 移植脚本（Android 13 底包 → Android 14 HyperOS），测试支持小米10/10 Pro/10 Ultra；仅高通，pissarro 不可直接用。<br><sub> 🛠️ 移植工具 · Python · 一键移植 · HyperOS · 小米10 系列 · 高通</sub> | [Releases](https://github.com/ColdWindScholar/hyperos_port_tiny/releases)<br>🕒 2024-04-27 |
+| **[hyperos_port](https://github.com/wuabai/hyperos_port)**<br>👤 [wuabai](https://github.com/wuabai) | miui_port 的 HyperOS 移植分支版本，思路与目录结构可用来对照自己的移植脚本。<br><sub> 🛠️ 移植工具 · 一键移植 · HyperOS · 脚本参考</sub> | [Releases](https://github.com/wuabai/hyperos_port/releases)<br>🕒 2025-11-13 |
+| **[hyperos4-houji-port-builder](https://github.com/SonyDew/hyperos4-houji-port-builder)**<br>👤 [SonyDew](https://github.com/SonyDew) | HyperOS 4 / Android 17 国行移植包一键构建脚本：用小米 14（houji）与小米 17（pudding）两个官方 OTA 直接构建；其双包 OTA 流程对更新澎湃 4 底包有直接参考价值。<br><sub> 🛠️ 移植工具 · Python · HyperOS 4 · Android 17 · OTA 双包 · 机型专用</sub> | [Releases](https://github.com/SonyDew/hyperos4-houji-port-builder/releases)<br>🕒 2026-08-21 |
+| **[mtk-garbage-porttool](https://github.com/SteveZMTstudios/mtk-garbage-porttool)**<br>👤 [SteveZMTstudios](https://github.com/SteveZMTstudios) | 面向老 MTK 低端机的一键移植工具（mt6572/82/92 3.4.67、mt6735/37 3.18.22），内核太老不适用于 MT6877，仅作 MTK 移植历史参考。<br><sub> 🛠️ 移植工具 · Python · MTK 移植 · 老内核 · 参考</sub> | [Releases](https://github.com/SteveZMTstudios/mtk-garbage-porttool/releases)<br>🕒 2024-02-02 |
+
+---
 ## 📱 收集的 APPS（60）
 
 > 输入法、工具、通讯、图库、音乐、天气等日常实用的开源 App。
@@ -373,7 +415,7 @@
 
 ---
 
-## 🔴 已归档 · 只读（8）
+## 🔴 已归档 · 只读（9）
 
 > 作者已归档或停止维护的项目。
 
@@ -387,6 +429,7 @@
 | 🔴 **[kernel_xiaomi_mt6877](https://github.com/pissarro-dev/kernel_xiaomi_mt6877)**<br>👤 [pissarro-dev](https://github.com/pissarro-dev) | pissarro（天玑 920 / mt6877）的内核源码仓库，是给这台机器编译各种自定义内核、打 KSU/SuSFS 补丁的基础。<br><sub>内核源码 · 天玑920 · mt6877 · KSU 基础</sub> | [Releases](https://github.com/pissarro-dev/kernel_xiaomi_mt6877/releases)<br>🕒 2025-07-02 |
 | 🔴 **[vendor_xiaomi_pissarro](https://github.com/pissarro-dev/vendor_xiaomi_pissarro)**<br>👤 [rio004](https://github.com/rio004) | pissarro 的厂商 vendor 专有文件配置，编译 ROM 时提供闭源驱动与 HAL。<br><sub>vendor 文件 · 专有驱动 · ROM 编译必需</sub> | [Releases](https://github.com/pissarro-dev/vendor_xiaomi_pissarro/releases)<br>🕒 2024-07-10 |
 | 🔴 **[vendor_xiaomi_miuicamera-pissarro](https://github.com/pissarro-dev/vendor_xiaomi_miuicamera-pissarro)**<br>👤 [rio004](https://github.com/rio004) | 把小米 MIUI 相机（MiuiCamera）移植到 pissarro 类原生 ROM 的 vendor 配置，让原生系统上也能用成像更好的小米相机。<br><sub>小米相机移植 · vendor 配置 · 成像增强 · 类原生可用</sub> | [Releases](https://github.com/pissarro-dev/vendor_xiaomi_miuicamera-pissarro/releases)<br>🕒 2024-03-19 |
+| 🔴 **[HyperOS-Port-Python](https://github.com/toraidl/HyperOS-Port-Python)**<br>👤 [toraidl](https://github.com/toraidl) | HyperOS 3.0（Android 15）一键移植脚本，支持自动打包、GKI KernelSU 注入、AVB 禁用/重建与差异报告；限定高通 GKI 2.0（5.10+），pissarro 不适用，仅作流程参考。<br><sub>🛠️ 移植工具 · Python · 一键移植 · GKI 2.0 限定 · 高通 · 已归档</sub> | [Releases](https://github.com/toraidl/HyperOS-Port-Python/releases)<br>🕒 2026-04-02 |
 
 ---
 
