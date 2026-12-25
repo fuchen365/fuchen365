@@ -6,7 +6,7 @@
 
 从这台手机能刷的 ROM、内核、Recovery，到 HyperOS 移植、MT6877 内核源码，以及日常在用的开源 App 与 Root 模块。按用途分好类，持续更新。
 
-[![Kernel](https://img.shields.io/badge/Kernel-91-ffa657?style=for-the-badge)](https://fuchen365.github.io/#kernel)
+[![Kernel](https://img.shields.io/badge/Kernel-98-ffa657?style=for-the-badge)](https://fuchen365.github.io/#kernel)
 [![ROM](https://img.shields.io/badge/ROM-28-ff7b72?style=for-the-badge)](https://fuchen365.github.io/#roms)
 [![APP](https://img.shields.io/badge/APP-61-3fb950?style=for-the-badge)](https://fuchen365.github.io/#apps)
 [![Module](https://img.shields.io/badge/Module-53-bc8cff?style=for-the-badge)](https://fuchen365.github.io/#modules)
@@ -25,7 +25,7 @@
 
 ---
 
-## 🧪 MT6877 内核 & 移植工具（91）
+## 🧪 MT6877 内核 & 移植工具（98）
 
 > MT6877（天玑 920 / 1080 / 7050）内核源码、6.x GKI、设备树与固件、XNU 移植，以及刷写、镜像解包与 HyperOS 移植工具。
 
@@ -120,6 +120,18 @@
 | **[mtk-payloads](https://github.com/shomykohai/mtk-payloads)**<br>👤 [shomykohai](https://github.com/shomykohai) | 给 MTK 下载代理（DA）用的扩展与 payload 集合：包含 V5/XFlash 与 V6/XML 的 DA 扩展、extloader、brom_defuse 等，配合 penumbra / mtkclient 完成解锁、刷写与命令扩展。<br><sub> 🛠️ 刷写与解锁 · DA 扩展 · V5 / V6 · brom_defuse · payload 集合</sub> | [Releases](https://github.com/shomykohai/mtk-payloads/releases)<br>🕒 2026-12-07 |
 | **[umbrage](https://github.com/progzone122/umbrage)**<br>👤 [progzone122](https://github.com/progzone122) | 基于 penumbra v2 内核的跨平台 MTK 图形化工具：把解锁 bootloader、刷机、读分区这些步骤做成向导式界面，不用敲命令；配套的 umbrage-repo 按机型提供 DA / Auth / Preloader 模板。<br><sub> 🛠️ 刷写与解锁 · 图形界面 · 基于 penumbra · 解锁 bootloader · 向导式刷机 · 模板仓库</sub> | [Releases](https://github.com/progzone122/umbrage/releases)<br>🕒 2026-12-24 |
 | **[MTKAuthBypassQT](https://github.com/mfdl/MTKAuthBypassQT)**<br>👤 [mfdl](https://github.com/mfdl) | MTK BROM 鉴权绕过工具的 Qt C++ 源码：绕过 SLA / DAA 校验后让 mtkclient 等工具直连 BROM，漏洞利用与 payload 思路来自 Chaosmaster 与 Bjoern Kerler；需要自己改 payload 或核对绕过流程时可对照。<br><sub> 🛠️ 刷写与解锁 · BROM 鉴权绕过 · Qt 源码 · SLA / DAA · 参考实现</sub> | [Releases](https://github.com/mfdl/MTKAuthBypassQT/releases)<br>🕒 2021-12-27 |
+
+### 刷机匣（GeekFlashTool）
+
+| 项目 | 介绍 · 特点 | 发行 · 更新 |
+|---|---|---|
+| **[Package_Qualcomm_EDL](https://gitee.com/geekflashtool/package_qualcomm_edl)** <sup>Gitee</sup><br>👤 [GeekFlashTool](https://gitee.com/geekflashtool) | 刷机匣（GeekFlashTool）使用的高通 EDL 资源包。Config.xml 维护品牌、系列、机型对应的 Firehose loader、Digest 与存储类型，打包为 zip 后在刷机匣内调用；配置覆盖小米红米、OPPO/一加/真我等 470 余个机型条目。<br><sub> 🛠️ 刷机匣 · 高通 EDL · Firehose · 资源包 · 刷机匣 · 多品牌机型</sub> | [Releases](https://gitee.com/geekflashtool/package_qualcomm_edl/releases)<br>🕒 2026-11-27 |
+| **[Package_MTK_EDL](https://gitee.com/geekflashtool/package_mtk_edl)** <sup>Gitee</sup><br>👤 [GeekFlashTool](https://gitee.com/geekflashtool) | 刷机匣（GeekFlashTool）的联发科 EDL 资源包。Config.xml 按品牌与系列列出 MTK 机型对应的 DA1/DA2、Preloader 路径与 BROM 漏洞方案；其中包含 MT6877（天玑 900 / 920 / 1080 / 7050）的多个 DA 与 Preloader 条目，可用于天玑 920 刷写与救砖。<br><sub> 🛠️ 刷机匣 · 联发科 EDL · MT6877 / 天玑920 · DA/Preloader · BROM · 资源包</sub> | [Releases](https://gitee.com/geekflashtool/package_mtk_edl/releases)<br>🕒 2026-12-19 |
+| **[Package_SPRD_U2S](https://gitee.com/geekflashtool/package_sprd_u2s)** <sup>Gitee</sup><br>👤 [GeekFlashTool](https://gitee.com/geekflashtool) | 刷机匣（GeekFlashTool）的紫光展锐（SPRD）资源包。Config.xml 按品牌与机型配置 FDL1/FDL2、Payload 与 FDL 执行地址，以及解锁 BL 用的 NoVerify/Super 变体，打包后由刷机匣调用。<br><sub> 🛠️ 刷机匣 · 紫光展锐 · SPRD U2S · FDL1/FDL2 · 解锁 BL · 资源包</sub> | [Releases](https://gitee.com/geekflashtool/package_sprd_u2s/releases)<br>🕒 2026-11-27 |
+| **[GeekFlashCore](https://gitee.com/geekflashtool/GeekFlashCore)** <sup>Gitee</sup><br>👤 [GeekFlashTool](https://gitee.com/geekflashtool) | GeekFlashTool 的 .NET 刷写核心库与 CLI：统一封装高通 EDL、MediaTek、SPRD、Fastboot 等芯片级协议，支持 ZIP/OZIP、OFP、OPS、PAC、KDZ/DZ、UPDATE.APP 与 Android payload v2 固件解析，可列分区、读写镜像并执行 Firehose/DA 流程。CLI 可自动识别 USB 设备与协议，也支持 --port / --usb 显式指定。<br><sub> 🛠️ 刷机匣 · 刷写框架 · .NET 10 · CLI · 高通 EDL · MTK/SPRD · OFP/PAC/KDZ</sub> | [Releases](https://gitee.com/geekflashtool/GeekFlashCore/releases)<br>🕒 2026-11-13 |
+| **[OplusDigestUtils](https://gitee.com/geekflashtool/OplusDigestUtils)** <sup>Gitee</sup><br>👤 [GeekFlashTool](https://gitee.com/geekflashtool) | 针对 OPPO、realme、一加固件中 Oplus 自定义 Digest MBN/ELF 的 .NET 只读解析器：读取 Digest 头与分区记录，提取分区标签、文件名、权限、扇区范围与哈希，并借助 QualcommImageUtils 识别 OEM、SoC、Root CA 哈希及封装镜像的哈希表验证状态。提供类库、NuGet 包与 Windows Native AOT CLI（支持 JSON 输出）。<br><sub> 🛠️ 刷机匣 · Oplus Digest · MBN/ELF 解析 · 哈希验证 · NuGet · Windows CLI</sub> | [Releases](https://gitee.com/geekflashtool/OplusDigestUtils/releases)<br>🕒 2026-10-30 |
+| **[QualcommImageUtils](https://gitee.com/geekflashtool/QualcommImageUtils)** <sup>Gitee</sup><br>👤 [GeekFlashTool](https://gitee.com/geekflashtool) | 面向高通 ELF/MBN 固件镜像的 .NET 只读解析与验证库/CLI：识别 ELF32/ELF64、MBN v3–v7、SBL 与多 ELF 容器，提取 SoC、OEM、产品型号、防回滚版本与构建信息，静态分析 Firehose 命令表，并校验 ELF 哈希表、RSA/ECDSA 签名、证书链与 metadata Root 哈希。<br><sub> 🛠️ 刷机匣 · 高通镜像 · ELF/MBN · Firehose · 签名验证 · .NET</sub> | [Releases](https://gitee.com/geekflashtool/QualcommImageUtils/releases)<br>🕒 2026-09-18 |
+| **[MtkPt](https://gitee.com/geekflashtool/mtk-pt)** <sup>Gitee</sup><br>👤 [GeekFlashTool](https://gitee.com/geekflashtool) | 一篇解析 MediaTek Legacy 设备 PMT / MPT 分区表的文档：说明 eMMC USER 区末尾 1 MiB 保留区中的主 PT 与镜像 MPT 布局、4 KiB 块结构、40 条分区项、Magic 与版本校验规则，以及从完整字库中定位分区表的偏移换算。<br><sub> 🛠️ 刷机匣 · MTK 分区表 · PMT/MPT · Legacy 设备 · 格式文档</sub> | [Releases](https://gitee.com/geekflashtool/mtk-pt/releases)<br>🕒 2026-08-11 |
 
 ### 内核构建与 root 工具
 
