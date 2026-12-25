@@ -6,10 +6,10 @@
 
 一位红米 Note 11 Pro 用户、开源爱好者发现并收集整理的项目推荐：能刷的 ROM 与内核、好用的开源 App、Root 与 Magisk / KernelSU 模块，以及 MT6877 内核与 HyperOS 移植工具。
 
-[![ROM](https://img.shields.io/badge/ROM-16-ff7b72?style=for-the-badge)](https://fuchen365.github.io/#roms)
+[![ROM](https://img.shields.io/badge/ROM-22-ff7b72?style=for-the-badge)](https://fuchen365.github.io/#roms)
 [![APP](https://img.shields.io/badge/APP-60-3fb950?style=for-the-badge)](https://fuchen365.github.io/#apps)
-[![Module](https://img.shields.io/badge/Module-25-bc8cff?style=for-the-badge)](https://fuchen365.github.io/#modules)
-[![Kernel](https://img.shields.io/badge/Kernel-21-ffa657?style=for-the-badge)](https://fuchen365.github.io/#kernel)
+[![Module](https://img.shields.io/badge/Module-26-bc8cff?style=for-the-badge)](https://fuchen365.github.io/#modules)
+[![Kernel](https://img.shields.io/badge/Kernel-26-ffa657?style=for-the-badge)](https://fuchen365.github.io/#kernel)
 
 <a href="https://fuchen365.github.io" target="_blank"><b>🌐 打开收藏主页（大卡片 + 搜索 + F-Droid 徽章）</b></a>
 
@@ -25,7 +25,7 @@
 
 ---
 
-## 📦 红米 Note 11 Pro ROM（16）
+## 📦 红米 Note 11 Pro ROM（22）
 
 > 红米 Note 11 Pro 可用的类原生 ROM、自定义内核与相关移植资源。
 
@@ -38,6 +38,7 @@
 | **[crDroid](https://github.com/pissarro-development/crDroid-Releases)**<br>👤 [z3rokwq](https://github.com/z3rokwq) | 由 z3rokwq 维护的功能丰富类原生 ROM crDroid 在 pissarro 上的非官方构建发布页。crDroid 在 LineageOS 基础上加入大量自定义选项，主打高度可定制与性能调校。<br><sub>类原生 ROM · 高度可定制 · 内置 GApps · 性能调校 · 非官方构建</sub> | [Releases](https://github.com/pissarro-development/crDroid-Releases/releases)<br>🕒 2026-12-08 |
 | **[BlissROM](https://github.com/pissarro-development/BlissROM-Releases)**<br>👤 [z3rokwq](https://github.com/z3rokwq) | 由 z3rokwq 维护的 BlissROM 在 pissarro 上的非官方构建发布页。BlissROM 以流畅动画、主题自定义和独特交互细节著称的类原生 ROM。<br><sub>类原生 ROM · 主题自定义 · 动画流畅 · 非官方构建</sub> | [Releases](https://github.com/pissarro-development/BlissROM-Releases/releases)<br>🕒 2026-12-08 |
 | **[AxionOS](https://github.com/pissarro-development/AxionOS-Releases)**<br>👤 [z3rokwq](https://github.com/z3rokwq) | 由 z3rokwq 维护的 AxionOS 在 pissarro 上的非官方构建发布页。AxionOS 是一个较新的类原生 ROM，主打干净、流畅与现代 Material 设计。<br><sub>类原生 ROM · Material 设计 · 轻快 · 非官方构建</sub> | [Releases](https://github.com/pissarro-development/AxionOS-Releases/releases)<br>🕒 2026-12-08 |
+| **[aosp_pissarro](https://github.com/samrth012/aosp_pissarro)**<br>👤 [samrth012](https://github.com/samrth012) | pissarro 的类原生卡刷包发布页：包含 SuperiorOS 13 / 14 的 GApps 与 Vanilla 版本，适合想换轻量原生系统的用户。<br><sub>SuperiorOS · AOSP · GApps / Vanilla · 类原生 ROM</sub> | [Releases](https://github.com/samrth012/aosp_pissarro/releases)<br>🕒 2024-08-05 |
 
 ### 其他类原生 ROM 项目
 
@@ -67,6 +68,10 @@
 |---|---|---|
 | **[skyward](https://github.com/kirklin/skyward)**<br>👤 [kirklin](https://github.com/kirklin) | 由 kirklin 用 Rust 从零编写的新一代 Android Recovery，可替代 TWRP。支持数据解密、刷入卡刷包与 OTA 在线更新、备份恢复、双系统、文件管理、终端、MTP/adb/fastbootd，并直接复用手机出厂固件自带的驱动与服务。<br><sub>Rust 编写 · TWRP 替代 · 数据解密 · OTA 更新 · 备份恢复 · 双系统 · MTP / adb</sub> | [Releases](https://github.com/kirklin/skyward/releases)<br>🕒 2026-12-12 |
 | **[recovery_device_xiaomi_pissarro](https://github.com/pjgowtham/recovery_device_xiaomi_pissarro)**<br>👤 [pjgowtham](https://github.com/pjgowtham) | pissarro / Redmi Note 11 Pro 系列的 TWRP Recovery 设备树，用来编译第三方 Recovery（刷机、备份、救砖用）。<br><sub> 🔨 源码/设备树 · 需自行编译 · TWRP · Recovery · 刷机必备 · 设备树</sub> | [Releases](https://github.com/pjgowtham/recovery_device_xiaomi_pissarro/releases)<br>🕒 2022-02-02 |
+| **[ofrp-pissarro](https://github.com/StabilityBrickOS/ofrp-pissarro)**<br>👤 [StabilityBrickOS](https://github.com/StabilityBrickOS) | pissarro（Redmi Note 11 Pro/Pro+ 5G、小米 11i / 11i HyperCharge）的 OrangeFox Recovery 设备树（fox_12.1），基于 OS1.0.24.0 底包提取 kernel 与 blobs，支持 Virtual A/B。<br><sub> 🔨 源码/设备树 · 需自行编译 · OrangeFox · Recovery · Virtual A/B · pissarro</sub> | [Releases](https://github.com/StabilityBrickOS/ofrp-pissarro/releases)<br>🕒 2026-05-04 |
+| **[pissarro-skyward](https://github.com/as6l/pissarro-skyward)**<br>👤 [as6l](https://github.com/as6l) | Skyward Recovery 的 pissarro 适配版（Rust 从零编写）：支持双系统、图案/密码解密 data、刷机包安装、在线更新、备份恢复、MTP/adb 与终端；仅适配类原生系统。<br><sub>Rust · Skyward · 双系统 · 数据解密 · MTP / adb</sub> | [Releases](https://github.com/as6l/pissarro-skyward/releases)<br>🕒 2026-12-18 |
+| **[Pissarro-TWRP](https://github.com/cherrybsd/Pissarro-TWRP)**<br>👤 [cherrybsd](https://github.com/cherrybsd) | pissarro 的 TWRP 3.7.1_12 成品镜像发布页：提供去掉 AVB 与加密的 boot.img 和 TWRP ramdisk，适配 Android 13 的 MIUI / HyperOS。<br><sub>TWRP · Recovery 镜像 · 去除 AVB · Android 13 · MIUI / HyperOS</sub> | [Releases](https://github.com/cherrybsd/Pissarro-TWRP/releases)<br>🕒 2026-12-06 |
+| **[recovery_releases-pissarro](https://github.com/ShazuxD/recovery_releases-pissarro)**<br>👤 [ShazuxD](https://github.com/ShazuxD) | pissarro / 小米 11i 的第三方 Recovery 成品发布页：提供 OrangeFox R12.0 非官方镜像与卡刷包，覆盖 Android 13 至 Android 16。<br><sub>OrangeFox · Recovery 成品 · Android 13–16 · img / zip</sub> | [Releases](https://github.com/ShazuxD/recovery_releases-pissarro/releases)<br>🕒 2026-10-31 |
 
 ### 实验性系统项目
 
@@ -74,10 +79,11 @@
 |---|---|---|
 | **[projectmaxos](https://github.com/sujithmax/projectmaxos)**<br>👤 [sujithmax](https://github.com/sujithmax) | 基于小米 HyperOS 二次开发的 Project MaxOS 项目展示页（HTML），属于 ROM 实验/展示性质，不是可直接刷入的完整构建。<br><sub> 🔨 源码/设备树 · 需自行编译 · HyperOS 衍生 · 实验项目 · 展示页</sub> | [Releases](https://github.com/sujithmax/projectmaxos/releases)<br>🕒 2026-11-01 |
 | **[ArkOS](https://github.com/ArkUI-Project/ArkOS)**<br>👤 [heDuke](https://github.com/heDuke) | ArkOS 是一个用 C 语言从零编写的操作系统：包含 x86-64 内核、Ring3 图形桌面、存储/输入/网络栈，不依赖 Linux 内核，通过 QEMU 启动运行。<br><sub> 🔨 源码/设备树 · 需自行编译 · 自研内核 · 非 Linux · x86-64 · QEMU 运行</sub> | [Releases](https://github.com/ArkUI-Project/ArkOS/releases)<br>🕒 2026-10-06 |
+| **[redmi-note-11-pro-postmarketos-server](https://github.com/Nxages/redmi-note-11-pro-postmarketos-server)**<br>👤 [Nxages](https://github.com/Nxages) | 把 pissarro 变成无头 postmarketOS 服务器的完整教程与脚本：独立自启、静态 IP、仅密钥 SSH、60%–80% 充电区间控制，并可切回 Android；操作会改写 super 与 boot_b，仅限 pissarro。<br><sub> 🔨 源码/设备树 · 需自行编译 · postmarketOS · Linux 服务器 · SSH · 仅限 pissarro</sub> | [Releases](https://github.com/Nxages/redmi-note-11-pro-postmarketos-server/releases)<br>🕒 2026-09-29 |
 
 ---
 
-## 🧪 MT6877 内核 & 移植工具（21）
+## 🧪 MT6877 内核 & 移植工具（26）
 
 > MT6877（天玑 920 / 1080 / 7050）平台的内核源码、GKI 尝试与 HyperOS 移植工具。
 
@@ -87,6 +93,8 @@
 |---|---|---|
 | **[android_kernel_xiaomi_pissarro-hydrogen](https://github.com/wosnxn123/android_kernel_xiaomi_pissarro-hydrogen)**<br>👤 [wosnxn123](https://github.com/wosnxn123) | Hydrogen 内核针对 MT6877（天玑920）的源码树。<br><sub> 🔨 源码/设备树 · 需自行编译 · 4.14 · Hydrogen · MT6877 · 内核源码</sub> | [Releases](https://github.com/wosnxn123/android_kernel_xiaomi_pissarro-hydrogen/releases)<br>🕒 2026-10-31 |
 | **[kernel_xiaomi_mt6877](https://github.com/MDYY1/kernel_xiaomi_mt6877)**<br>👤 [MDYY1](https://github.com/MDYY1) | 包含 pissarro（mt6877）与 agate / ares（mt6893）分支的内核源码。<br><sub> 🔨 源码/设备树 · 需自行编译 · 4.14 · MT6877 · pissarro · 内核源码</sub> | [Releases](https://github.com/MDYY1/kernel_xiaomi_mt6877/releases)<br>🕒 2026-01-24 |
+| **[android_kernel_xiaomi_pissarro_rely](https://github.com/Rely-xcy/android_kernel_xiaomi_pissarro_rely)**<br>👤 [Rely-xcy](https://github.com/Rely-xcy) | 基于 Hydrogen 4.14.357 的 pissarro 定制内核：集成 BakaSU 内核侧 Root、SUSFS v2.4.0、Baseband-guard 防写入、BBR + fq 网络与 zram zstd/lz4 多编解码，自带 GitHub Actions 构建。<br><sub> 🔨 源码/设备树 · 需自行编译 · 4.14.357 · Hydrogen · BakaSU · SUSFS 2.4.0 · zram zstd/lz4</sub> | [Releases](https://github.com/Rely-xcy/android_kernel_xiaomi_pissarro_rely/releases)<br>🕒 2026-12-12 |
+| **[android_kernel_xiaomi_pissarro_stock](https://github.com/Rely-xcy/android_kernel_xiaomi_pissarro_stock)**<br>👤 [Rely-xcy](https://github.com/Rely-xcy) | 小米官方 pissarro-s-oss 4.14.186 内核源码的未修改镜像，仅供构建参考；附带 CI 配置，适合作为 4.14 内核基线与差异对照。<br><sub> 🔨 源码/设备树 · 需自行编译 · 4.14.186 · 官方源码 · 未修改 · 构建镜像</sub> | [Releases](https://github.com/Rely-xcy/android_kernel_xiaomi_pissarro_stock/releases)<br>🕒 2026-12-14 |
 
 ### 天玑920 同级机型
 
@@ -113,6 +121,12 @@
 | **[android_kernel_OPPO_PEQM00](https://github.com/dabao1955/android_kernel_OPPO_PEQM00)**<br>👤 [dabao1955](https://github.com/dabao1955) | OPPO Reno6（PEQM00，天玑900）的 6.x GKI 内核源码，基于 Linux 6.6.143；快充与 GPU 适配尚不完整。<br><sub> 🧪 6.x GKI / 设备树 · 6.6 GKI · MT6877 · 天玑900 · PEQM00</sub> | [Releases](https://github.com/dabao1955/android_kernel_OPPO_PEQM00/releases)<br>🕒 2025-06-23 |
 | **[android_device_realme_RMX3771](https://github.com/Likhithsai2580/android_device_realme_RMX3771)**<br>👤 [Likhithsai2580](https://github.com/Likhithsai2580) | realme 11 Pro 5G / Narzo 60 Pro（RMX3771，天玑7050）设备树，DTB/DTBO 取自原厂固件，README 提到 6.6 DTS。<br><sub> 🧪 6.x GKI / 设备树 · 设备树 · MT6877 · RMX3771 · 6.6 DTS</sub> | [Releases](https://github.com/Likhithsai2580/android_device_realme_RMX3771/releases)<br>🕒 2026-10-06 |
 
+### 主线 Linux 移植
+
+| 项目 | 介绍 · 特点 | 发行 · 更新 |
+|---|---|---|
+| **[pissarro-kernel](https://github.com/Ac1d1x/pissarro-kernel)**<br>👤 [Ac1d1x](https://github.com/Ac1d1x) | 面向 MT6877 / pissarro 的主线 Linux 7.2.15 移植补丁集（WIP）：包含 clk、pinctrl、PMIC、DRM/DSI、Panfrost、IOMMU、触控等 bring-up 补丁与记录，尚不可日常使用。<br><sub> 🧪 主线 Linux · 主线 Linux 7.2.15 · WIP · bring-up 补丁 · MT6877 · DTS</sub> | [Releases](https://github.com/Ac1d1x/pissarro-kernel/releases)<br>🕒 2026-11-29 |
+
 ### XNU 裸机移植
 
 | 项目 | 介绍 · 特点 | 发行 · 更新 |
@@ -125,12 +139,14 @@
 | 项目 | 介绍 · 特点 | 发行 · 更新 |
 |---|---|---|
 | **[MIO-KITCHEN-SOURCE](https://github.com/ColdWindScholar/MIO-KITCHEN-SOURCE)**<br>👤 [ColdWindScholar](https://github.com/ColdWindScholar) | MIO-KITCHEN：Python 写的跨平台 Android ROM 工具，带图形界面，支持 boot、dtbo、ext4、erofs、payload、super 的解包与打包，内置 lpunpack、erofs-utils 以及 fs_config / file_contexts 修正。<br><sub> 🛠️ ROM 工具 · Python · 解包/打包 · erofs/ext4 · super</sub> | [Releases](https://github.com/ColdWindScholar/MIO-KITCHEN-SOURCE/releases)<br>🕒 2026-12-25 |
+| **[DNA-Android](https://github.com/StabilityBrickOS/DNA-Android)**<br>👤 [StabilityBrickOS](https://github.com/StabilityBrickOS) | 无需电脑的 Android 手机端 ROM 工具箱：解包、重打包和修补系统分区镜像，覆盖常见镜像与压缩格式，并支持插件扩展；配套 HyperOS 自动移植插件使用。<br><sub> 🛠️ ROM 工具 · Java · ROM 工具箱 · 解包/打包 · 手机端 · 插件</sub> | [Releases](https://github.com/StabilityBrickOS/DNA-Android/releases)<br>🕒 2026-03-22 |
 
 ### HyperOS 一键移植脚本
 
 | 项目 | 介绍 · 特点 | 发行 · 更新 |
 |---|---|---|
 | **[XMAPort](https://github.com/NorthStarK-Lvy/XMAPort)**<br>👤 [NorthStarK-Lvy](https://github.com/NorthStarK-Lvy) | Windows 上的 Python HyperOS 双包自动移植工具，7 步完成下载、解包、分区迁移、打补丁与重打包，支持 erofs/ext4、super、禁用 vbmeta 和 GitHub Actions 云端构建；MTK 分支目前只适配了天玑8100/8200。<br><sub> 🛠️ 移植脚本 · Python · 一键移植 · HyperOS · GitHub Actions</sub> | [Releases](https://github.com/NorthStarK-Lvy/XMAPort/releases)<br>🕒 2026-12-19 |
+| **[HyperOS-Auto-Port-Plugin](https://github.com/StabilityBrickOS/HyperOS-Auto-Port-Plugin)**<br>👤 [StabilityBrickOS](https://github.com/StabilityBrickOS) | DNA Tools 的 HyperOS 自动移植插件：合并 mi_ext 的 build.prop 到 product、迁移 mi_ext/product 与 pangu/system 目录、同步 device_features 和显示配置，并补齐 VNDK APEX；需配合 stock/port 两个工程使用。<br><sub> 🛠️ 移植脚本 · Shell 插件 · HyperOS 移植 · DNA Tools · build.prop 合并 · VNDK APEX</sub> | [Releases](https://github.com/StabilityBrickOS/HyperOS-Auto-Port-Plugin/releases)<br>🕒 2026-03-23 |
 | **[miui_port](https://github.com/ljc-fight/miui_port)**<br>👤 [ljc-fight](https://github.com/ljc-fight) | 基于官方 ROM 的 MIUI / HyperOS 移植脚本，测试机型为高通平台，联发科未测试。<br><sub> 🛠️ 移植脚本 · 脚本 · HyperOS · 高通</sub> | [Releases](https://github.com/ljc-fight/miui_port/releases)<br>🕒 2023-09-30 |
 | **[hyperos_port_tiny](https://github.com/ColdWindScholar/hyperos_port_tiny)**<br>👤 [ColdWindScholar](https://github.com/ColdWindScholar) | 用 Python 重写的 HyperOS 移植脚本，从 Android 13 底包到 Android 14 HyperOS，测试支持小米 10 / 10 Pro / 10 Ultra。<br><sub> 🛠️ 移植脚本 · Python · HyperOS · 小米10 系列</sub> | [Releases](https://github.com/ColdWindScholar/hyperos_port_tiny/releases)<br>🕒 2024-04-27 |
 | **[hyperos_port](https://github.com/wuabai/hyperos_port)**<br>👤 [wuabai](https://github.com/wuabai) | miui_port 的 HyperOS 移植分支。<br><sub> 🛠️ 移植脚本 · HyperOS · 脚本</sub> | [Releases](https://github.com/wuabai/hyperos_port/releases)<br>🕒 2025-11-13 |
@@ -340,7 +356,7 @@
 
 ---
 
-## 🧩 模块（25）
+## 🧩 模块（26）
 
 > Magisk / KernelSU / LSPosed / Xposed 模块与 root 方案。
 
@@ -443,6 +459,12 @@
 |---|---|---|
 | **[nfc-wallet-compat](https://github.com/jimmywang620/nfc-wallet-compat)**<br>👤 [jimmywang620](https://github.com/jimmywang620) | OPPO / 一加钱包 AOSP 兼容模块：在类原生 ROM 上运行 OPPO 钱包并支持 NFC 交通卡，补齐 ColorOS 私有框架缺失的兼容行为。已在一加 Ace 3 + PixelOS 验证开卡和刷卡。<br><sub>NFC 兼容 · 钱包适配 · 类原生 ROM · 交通卡 · PixelOS 验证</sub> | [Releases](https://github.com/jimmywang620/nfc-wallet-compat/releases)<br>🕒 2026-12-06 |
 | **[AliLoginCompat](https://github.com/LIghtJUNction/AliLoginCompat)**<br>👤 [LIghtJUNction](https://github.com/LIghtJUNction) | AliLoginCompat（实验版）：LSPosed / Vector 模块，把淘宝拒绝访问的全屏页收起成可关闭的小悬浮球，并提供匹配安全库的 WUA 状态改写实验，尝试解决自动退登。仅兼容性实验，不改账号/设备标识。<br><sub>LSPosed 模块 · 淘宝适配 · 悬浮球 · 登录兼容 · 实验性</sub> | [Releases](https://github.com/LIghtJUNction/AliLoginCompat/releases)<br>🕒 2026-12-13 |
+
+### 性能与频率调节
+
+| 项目 | 介绍 · 特点 | 发行 · 更新 |
+|---|---|---|
+| **[mt6877_freq_cap](https://github.com/fenghao520/mt6877_freq_cap)**<br>👤 [fenghao520](https://github.com/fenghao520) | 天玑 920 / MT6877 的 KernelSU 限频模块：走 MTK PPM 原生通道限制 CPU 最高频，日用/游戏双场景自动切档，可自定义 16 个频点，支持熄屏解锁、刷新率管理与深度睡眠。<br><sub>KernelSU 模块 · CPU 限频 · MTK PPM · 日用 / 游戏 · 可自定义频点</sub> | [Releases](https://github.com/fenghao520/mt6877_freq_cap/releases)<br>🕒 2026-10-16 |
 
 ---
 
