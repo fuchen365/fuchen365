@@ -9,7 +9,7 @@
 [![ROM](https://img.shields.io/badge/ROM-23-ff7b72?style=for-the-badge)](https://fuchen365.github.io/#roms)
 [![APP](https://img.shields.io/badge/APP-60-3fb950?style=for-the-badge)](https://fuchen365.github.io/#apps)
 [![Module](https://img.shields.io/badge/Module-30-bc8cff?style=for-the-badge)](https://fuchen365.github.io/#modules)
-[![Kernel](https://img.shields.io/badge/Kernel-82-ffa657?style=for-the-badge)](https://fuchen365.github.io/#kernel)
+[![Kernel](https://img.shields.io/badge/Kernel-87-ffa657?style=for-the-badge)](https://fuchen365.github.io/#kernel)
 
 <a href="https://fuchen365.github.io" target="_blank"><b>🌐 打开收藏主页（大卡片 + 搜索 + F-Droid 徽章）</b></a>
 
@@ -84,7 +84,7 @@
 
 ---
 
-## 🧪 MT6877 内核 & 移植工具（82）
+## 🧪 MT6877 内核 & 移植工具（87）
 
 > MT6877（天玑 920 / 1080 / 7050）内核源码、6.x GKI、设备树与固件、XNU 移植，以及刷写、镜像解包与 HyperOS 移植工具。
 
@@ -162,6 +162,7 @@
 | **[xnu](https://github.com/darwin-on-arm/xnu)**<br>👤 [darwin-on-arm](https://github.com/darwin-on-arm) | 把 Darwin / XNU 移植到 ARM 的历史工程，留下构建流程、头文件安装与 Linux 主机交叉编译的完整说明，可作为 XNU 移植的早期文档对照。<br><sub> 🧪 XNU / iOS 兼容层 · XNU 移植 · AArch64 / ARMv7 · 构建文档 · 历史工程</sub> | [Releases](https://github.com/darwin-on-arm/xnu/releases)<br>🕒 2017-10-05 |
 | **[IOS-for-Merlinx](https://github.com/Yousef13710/IOS-for-Merlinx)**<br>👤 [Yousef13710](https://github.com/Yousef13710) | 把 HakiOS（XNU 8796 + iOS 16.5 用户态）移植到红米 Note 9（merlinx，Helio G85 / MT6768）的项目：另一台联发科设备上从 launchd 到 SpringBoard 的启动记录，附安装与 bring-up 文档。<br><sub> 🧪 XNU / iOS 兼容层 · HakiOS · iOS 16.5 · MT6768 · 联发科 · 启动文档</sub> | [Releases](https://github.com/Yousef13710/IOS-for-Merlinx/releases)<br>🕒 2026-11-19 |
 | **[hackios-redmi-k90-annibale](https://github.com/iola1999/hackios-redmi-k90-annibale)**<br>👤 [iola1999](https://github.com/iola1999) | 在红米 K90（骁龙 8 至尊版）上原生运行 iOS 26.6.2、同时保留 Android 双系统的 HackiOS 移植：基于 XNU 12377 与未修改的 iOS 用户态，仓库给出原理、支持状态与安装说明。<br><sub> 🧪 XNU / iOS 兼容层 · HackiOS · iOS 26.6.2 · XNU 12377 · 双系统 · 安装说明</sub> | [Releases](https://github.com/iola1999/hackios-redmi-k90-annibale/releases)<br>🕒 2026-12-25 |
+| **[PongoOS](https://github.com/checkra1n/PongoOS)**<br>👤 [checkra1n](https://github.com/checkra1n) | Apple 设备的前引导执行环境：基于 checkra1n，在系统启动前加载自己的模块与 payload，常用来做 boot 链与内核加载的实验；给 iPhone 硬件上运行自定义代码时可以参照。<br><sub> 🧪 XNU / iOS 兼容层 · 前引导环境 · checkra1n · pongoOS 模块 · boot 链</sub> | [Releases](https://github.com/checkra1n/PongoOS/releases)<br>🕒 2025-07-03 |
 
 ### MT6877 设备树与恢复
 
@@ -204,6 +205,7 @@
 | **[WeebX-Clang](https://github.com/XSans0/WeebX-Clang)**<br>👤 [XSans0](https://github.com/XSans0) | 自动跟随最新 LLVM 构建的 WeebX Clang 工具链，README 提供一行下载命令；适合替代老版 Clang 去编译较新的内核或内核模块。<br><sub> 🛠️ 内核构建 / root · Clang 19 · 自动构建 · 一行下载 · 内核工具链</sub> | [Releases](https://github.com/XSans0/WeebX-Clang/releases)<br>🕒 2024-12-06 |
 | **[scripts](https://github.com/akhilnarang/scripts)**<br>👤 [akhilnarang](https://github.com/akhilnarang) | 内核 / ROM 编译环境的一键配置脚本：setup 脚本按 Ubuntu、Arch 等发行版安装依赖，另有 gerrit、GitHub Actions、GitLab 相关辅助脚本，省去手搭编译环境的时间。<br><sub> 🛠️ 内核构建 / root · 编译环境脚本 · 多发行版 · GitHub Actions · ROM / 内核构建</sub> | [Releases](https://github.com/akhilnarang/scripts/releases)<br>🕒 2026-12-20 |
 | **[AnyKernel3](https://github.com/osm0sis/AnyKernel3)**<br>👤 [osm0sis](https://github.com/osm0sis) | 自定义内核的卡刷包模板：把编译好的内核做成 zip，不必严格匹配某个 ROM 就能刷入，并能在刷机时修改 ramdisk、注入属性与执行脚本，是内核与 root 模块分发最常用的打包方式。<br><sub> 🛠️ 内核构建 / root · 卡刷包模板 · 任意内核 · 改 ramdisk · 免匹配 ROM · root 兼容</sub> | [Releases](https://github.com/osm0sis/AnyKernel3/releases)<br>🕒 2026-10-27 |
+| **[KPatch-Next-Module](https://github.com/KernelSU-Next/KPatch-Next-Module)**<br>👤 [KernelSU-Next](https://github.com/KernelSU-Next) | KPatch-Next 的独立模块版：把 KPM 能力打成 Magisk / KernelSU 模块，用自带脚本 patch 内核镜像并加载 KPM 二进制；不想整套换 APatch 时可用它单独获得 KPM。<br><sub> 🛠️ 内核构建 / root · KPM 模块 · Magisk / KernelSU · 内核 patch · 独立模块</sub> | [Releases](https://github.com/KernelSU-Next/KPatch-Next-Module/releases)<br>🕒 2026-03-05 |
 
 ### 镜像解包、打包与签名
 
@@ -219,6 +221,7 @@
 | **[erofs-tools](https://github.com/sekaiacg/erofs-tools)**<br>👤 [sekaiacg](https://github.com/sekaiacg) | 从 EROFS 镜像提取内容的工具：除文件外还能导出 fs_config、files_context 与 mkfs 参数，便于在保留 EROFS 格式的前提下替换或重打包分区（比如 system_ext）。<br><sub> 🛠️ 镜像工具 · EROFS · fs_config · files_context · mkfs 参数 · system_ext</sub> | [Releases](https://github.com/sekaiacg/erofs-tools/releases)<br>🕒 2026-11-16 |
 | **[DumprX](https://github.com/DumprX/DumprX)**<br>👤 [DumprX](https://github.com/DumprX) | Android 固件转储脚本：从 Mega、Google Drive 等链接或本地文件下载 / 解包原厂包，自动识别格式并整理成分区镜像与文件清单，适合补齐 vendor 或整机备份。<br><sub> 🛠️ 镜像工具 · 固件转储 · 自动下载 · 格式识别 · 分区整理</sub> | [Releases](https://github.com/DumprX/DumprX/releases)<br>🕒 2026-12-07 |
 | **[Android-Image-Kitchen](https://github.com/osm0sis/Android-Image-Kitchen)**<br>👤 [osm0sis](https://github.com/osm0sis) | 解包 / 重打包 boot、recovery 镜像与 ramdisk 的脚本合集：支持多种压缩格式，分离内核与 ramdisk，修改后按原格式封回，Windows 下提供 bat 脚本。<br><sub> 🛠️ 镜像工具 · boot / recovery · ramdisk · 解包重打包 · Windows bat</sub> | [Releases](https://github.com/osm0sis/Android-Image-Kitchen/releases)<br>🕒 2023-04-04 |
+| **[lpunpack_and_lpmake](https://github.com/LonelyFool/lpunpack_and_lpmake)**<br>👤 [LonelyFool](https://github.com/LonelyFool) | lpmake / lpunpack 的 AOSP 源码构建版：除了从 super.img 抽分区，还能按分区表把 system / vendor / product 反向打包回 super，改完分区后封包用得上。<br><sub> 🛠️ 镜像工具 · lpmake · lpunpack · super.img · 反向打包</sub> | [Releases](https://github.com/LonelyFool/lpunpack_and_lpmake/releases)<br>🕒 2023-07-23 |
 
 ### HyperOS 一键移植脚本
 
@@ -233,6 +236,8 @@
 | **[hyperos_port](https://github.com/toraidl/hyperos_port)**<br>👤 [toraidl](https://github.com/toraidl) | HyperOS 一键移植打包脚本：支持 A-only 与 A/B 机型，把 HyperOS 官方包或 xiaomi.eu 包移植到 Android 13 底包的机型；作者在小米 10 系列、平板 5 Pro 等机型上测过相机、指纹、NFC 等功能。<br><sub> 🛠️ 移植脚本 · 一键移植 · A-only / A/B · xiaomi.eu 包 · Android 13 底包</sub> | [Releases](https://github.com/toraidl/hyperos_port/releases)<br>🕒 2024-12-16 |
 | **[OnePlus15-Port-Script](https://github.com/yangFenTuoZi/OnePlus15-Port-Script)**<br>👤 [yangFenTuoZi](https://github.com/yangFenTuoZi) | 一加 15 移植小米 17 系列澎湃 OS 的补丁脚本：补丁按 common / features / devices 拆分，带 apk_patcher 管理 APK / JAR / Smali 的修改与失败回滚；README 说明多数补丁与同处理器移植通用，更新澎湃版本时可参考这套流程。<br><sub> 🛠️ 移植脚本 · 澎湃 OS 移植 · apk_patcher · 补丁回滚 · 按模块拆分</sub> | [Releases](https://github.com/yangFenTuoZi/OnePlus15-Port-Script/releases)<br>🕒 2026-08-30 |
 | **[Build_local_HyperOS](https://github.com/imHawthorne/Build_local_HyperOS)**<br>👤 [imHawthorne](https://github.com/imHawthorne) | 本地部署的 HyperOS 自动移植工具：Build_local_HyperOS.sh 配合 rom_download.sh 与 setup.sh，从下载底包、解包到生成移植包一条命令跑完，适合在自己电脑上反复出包。<br><sub> 🛠️ 移植脚本 · 本地一键 · 自动下载 · Shell 脚本 · 反复出包</sub> | [Releases](https://github.com/imHawthorne/Build_local_HyperOS/releases)<br>🕒 2026-12-08 |
+| **[Rosemary-Porter](https://github.com/ArshamEbr/Rosemary-Porter)**<br>👤 [ArshamEbr](https://github.com/ArshamEbr) | Linux 上的一键 MIUI / HyperOS 移植脚本（Pyro-Porter）：解包底包、替换应用与配置再重打包，README 有逐步操作说明；只支持 recovery 包，不支持 fastboot 包。<br><sub> 🛠️ 移植脚本 · 一键移植 · Linux · recovery 包 · 逐步说明</sub> | [Releases](https://github.com/ArshamEbr/Rosemary-Porter/releases)<br>🕒 2025-08-12 |
+| **[Porting-HyperOS-Marble](https://github.com/yudharn/Porting-HyperOS-Marble)**<br>👤 [yudharn](https://github.com/yudharn) | POCO F5（marble）的 HyperOS 3/4 移植 GitHub Actions 工作流：填 ROM 链接一键云端跑完打包，产出 OrangeFox 可刷的 zip，目录结构按 xiaomi.eu 组织；作者标注为测试阶段，跨 Android 版本有变砖或功能缺失的风险。<br><sub> 🛠️ 移植脚本 · GitHub Actions · HyperOS 3 / 4 · Android 16–17 · OrangeFox zip</sub> | [Releases](https://github.com/yudharn/Porting-HyperOS-Marble/releases)<br>🕒 2026-12-25 |
 
 ### 老 MTK 机型移植
 
