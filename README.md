@@ -4,7 +4,7 @@
 
 **红米Note11Pro·MT6877开源项目**
 
-内核、ROM、Recovery、HyperOS 移植与 MT6877 内核源码，以及日常在用的开源 App 与 Root 模块。按用途分类，持续更新。
+内核、ROM、Recovery、HyperOS 移植与 MT6877 内核源码，以及日常在用的开源 App 与 Root 模块。
 
 <p><sub>Android · Kernel 4.14/6.x · MT6877 · HyperOS Port · FOSS</sub></p>
 
