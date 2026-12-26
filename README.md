@@ -1,10 +1,10 @@
 <div align="center">
 
-<h1><a href="https://fuchen365.github.io" style="color:inherit;text-decoration:none">伏晨玩机站</a></h1>
+<h1><a href="https://fuchen365.github.io" style="color:inherit;text-decoration:none">fuchen365</a></h1>
 
-**红米 Note 11 Pro 的玩机资源收藏**
+**红米Note11Pro·MT6877开源项目**
 
-从这台手机能刷的 ROM、内核、Recovery，到 HyperOS 移植、MT6877 内核源码，以及日常在用的开源 App 与 Root 模块。按用途分好类，持续更新。
+内核、ROM、Recovery、HyperOS 移植与 MT6877 内核源码，以及日常在用的开源 App 与 Root 模块。按用途分类，持续更新。
 
 [![Kernel](https://img.shields.io/badge/Kernel-98-ffa657?style=for-the-badge)](https://fuchen365.github.io/#kernel)
 [![ROM](https://img.shields.io/badge/ROM-28-ff7b72?style=for-the-badge)](https://fuchen365.github.io/#roms)
@@ -633,6 +633,6 @@
 
 <div align="center">
 
-<a href="https://fuchen365.github.io">🔗 打开伏晨玩机站</a>
+<a href="https://fuchen365.github.io">🔗 打开项目主页</a>
 
 </div>
