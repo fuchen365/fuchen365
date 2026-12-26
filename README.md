@@ -2,7 +2,7 @@
 
 <h1><a href="https://fuchen365.github.io" style="color:inherit;text-decoration:none">fuchen365</a></h1>
 
-**红米Note11Pro·MT6877开源项目**
+**红米Note11Pro·MT6877开源收集**
 
 内核、ROM、Recovery、HyperOS 移植与 MT6877 内核源码，以及日常在用的开源 App 与 Root 模块。
 
@@ -270,7 +270,7 @@
 
 ---
 
-## 📱 收集的 APPS（62）
+## 📱 收集的 APPS（63）
 
 > 输入法、工具、通讯、图库、音乐、天气等日常实用的开源 App。
 
@@ -429,6 +429,12 @@
 |---|---|---|
 | **[candy-browser](https://github.com/sk2andy/candy-browser)**<br>👤 [sk2andy](https://github.com/sk2andy) | Candy Browser：手势优先的安卓浏览器，默认用 GeckoView 引擎（可切换系统 WebView），支持在安卓上装 Firefox 扩展、本地隐私工具，还有 iOS WKWebView 版本。Material 3 Expressive 设计。<br><sub>Firefox 扩展 · GeckoView · 手势操作 · 隐私工具 · Material 3 · 可选引擎</sub> | [Releases](https://github.com/sk2andy/candy-browser/releases)<br>🕒 2026-12-25 |
 | **[Acid-Browser](https://github.com/AcidGr/Acid-Browser)**<br>👤 [AcidGr](https://github.com/AcidGr) | Acid Browser：基于系统 WebView 的轻量浏览器，无 AndroidX 和大型 SDK 依赖，内置自主 AI Agent（页内语义树 + 原生触摸操控）、用户脚本、ABP 广告拦截、WebDAV 备份和本地 MCP 网关。<br><sub>轻量浏览器 · AI Agent · 广告拦截 · 用户脚本 · WebDAV · MCP 网关</sub> | [Releases](https://github.com/AcidGr/Acid-Browser/releases)<br>🕒 2026-12-25 |
+
+### 地图与导航
+
+| 项目 | 介绍 · 特点 | 发行 · 更新 |
+|---|---|---|
+| **[atlas-maps](https://github.com/cndichengyu/atlas-maps)**<br>👤 [cndichengyu](https://github.com/cndichengyu) | Atlas Maps（山河地图）：iOS 26 风格的安卓原生苹果地图客户端，采用液态玻璃设计、Android 16 实时活动与 GPU 多线程渲染引擎，主打流畅的路网与地图浏览体验，闭源免费发布，在 GitHub Releases 提供 apk 安装包。<br><sub>iOS 26 风格 · 液态玻璃 · 苹果地图 · Android 16 实时活动 · GPU 多线程 · 闭源免费</sub> | [Releases](https://github.com/cndichengyu/atlas-maps/releases)<br>🕒 2026-12-25 |
 
 ### AI 助手与客户端
 
