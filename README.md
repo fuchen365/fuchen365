@@ -6,6 +6,8 @@
 
 内核、ROM、Recovery、HyperOS 移植与 MT6877 内核源码，以及日常在用的开源 App 与 Root 模块。按用途分类，持续更新。
 
+<p><sub>Android · Kernel 4.14/6.x · MT6877 · HyperOS Port · FOSS</sub></p>
+
 [![Kernel](https://img.shields.io/badge/Kernel-98-ffa657?style=for-the-badge)](https://fuchen365.github.io/#kernel)
 [![ROM](https://img.shields.io/badge/ROM-28-ff7b72?style=for-the-badge)](https://fuchen365.github.io/#roms)
 [![APP](https://img.shields.io/badge/APP-62-3fb950?style=for-the-badge)](https://fuchen365.github.io/#apps)
