@@ -29,7 +29,7 @@
 
 <!-- NAV:START -->
 <details>
-<summary>📚 分类导航 · 9 大类 / 398 项（展开查看子分类）</summary>
+<summary>📚 分类导航 · 9 大类 / 395 项（展开查看子分类）</summary>
 
 - [🧪 MT6877 内核 & 移植工具（98）](https://fuchen365.github.io/#kernel)
   - [pissarro（天玑920）内核（4）](https://fuchen365.github.io/#sub-kernel-0)
@@ -48,13 +48,13 @@
   - [XNU 与 iOS 兼容层（9）](https://fuchen365.github.io/#sub-kernel-13)
   - [老 MTK 机型移植（1）](https://fuchen365.github.io/#sub-kernel-14)
 
-- [📦 红米 Note 11 Pro ROM（28）](https://fuchen365.github.io/#roms)
+- [📦 红米 Note 11 Pro ROM（26）](https://fuchen365.github.io/#roms)
   - [pissarro 类原生 ROM（10）](https://fuchen365.github.io/#sub-roms-0)
   - [pissarro 自定义内核（5）](https://fuchen365.github.io/#sub-roms-1)
   - [Recovery 与刷机（7）](https://fuchen365.github.io/#sub-roms-2)
   - [其他类原生 ROM 项目（2）](https://fuchen365.github.io/#sub-roms-3)
   - [其他平台内核源码（1）](https://fuchen365.github.io/#sub-roms-4)
-  - [实验性系统项目（3）](https://fuchen365.github.io/#sub-roms-5)
+  - [实验性系统项目（1）](https://fuchen365.github.io/#sub-roms-5)
 
 - [🧩 Root 与系统模块（53）](https://fuchen365.github.io/#modules)
   - [Magisk（1）](https://fuchen365.github.io/#sub-modules-0)
@@ -89,7 +89,7 @@
   - [向量检索与 RAG（3）](https://fuchen365.github.io/#sub-ai-7)
   - [语音与生成（2）](https://fuchen365.github.io/#sub-ai-8)
 
-- [🛠️ 开发者工具与基础设施（35）](https://fuchen365.github.io/#dev)
+- [🛠️ 开发者工具与基础设施（34）](https://fuchen365.github.io/#dev)
   - [GitHub 工具（3）](https://fuchen365.github.io/#sub-dev-0)
   - [容器与构建（6）](https://fuchen365.github.io/#sub-dev-1)
   - [监控与可观测（4）](https://fuchen365.github.io/#sub-dev-2)
@@ -98,7 +98,7 @@
   - [数据与分析（2）](https://fuchen365.github.io/#sub-dev-5)
   - [网站与博客（1）](https://fuchen365.github.io/#sub-dev-6)
   - [UI 组件与开发（1）](https://fuchen365.github.io/#sub-dev-7)
-  - [开源资源清单（2）](https://fuchen365.github.io/#sub-dev-8)
+  - [开源资源清单（1）](https://fuchen365.github.io/#sub-dev-8)
   - [站点生成与文档框架（9）](https://fuchen365.github.io/#sub-dev-9)
 
 - [🧱 App 开发 · 建站 · 服务器（54）](https://fuchen365.github.io/#build)
@@ -327,7 +327,7 @@
 
 ---
 
-## 📦 红米 Note 11 Pro ROM（28）
+## 📦 红米 Note 11 Pro ROM（26）
 
 > 红米 Note 11 Pro 可用的类原生 ROM、自定义内核与相关移植资源。
 
@@ -386,8 +386,6 @@
 | 项目 | 介绍 · 特点 | 发行 · 更新 |
 |---|---|---|
 | **[redmi-note-11-pro-postmarketos-server](https://github.com/Nxages/redmi-note-11-pro-postmarketos-server)**<br>👤 [Nxages](https://github.com/Nxages) | 把 pissarro 变成无头 postmarketOS 服务器的完整教程与脚本：独立自启、静态 IP、仅密钥 SSH、60%–80% 充电区间控制，并可切回 Android；操作会改写 super 与 boot_b，仅限 pissarro。<br><sub> 🔨 源码/设备树 · 需自行编译 · postmarketOS · Linux 服务器 · SSH · 仅限 pissarro</sub> | [项目主页](https://github.com/Nxages/redmi-note-11-pro-postmarketos-server)<br>🕒 2026-09-29 |
-| **[ArkOS](https://github.com/ArkUI-Project/ArkOS)**<br>👤 [youshen2](https://github.com/youshen2) | ArkOS 是一个用 C 语言从零编写的操作系统：包含 x86-64 内核、Ring3 图形桌面、存储/输入/网络栈，不依赖 Linux 内核，通过 QEMU 启动运行。<br><sub> 🔨 源码/设备树 · 需自行编译 · 自研内核 · 非 Linux · x86-64 · QEMU 运行</sub> | [项目主页](https://github.com/ArkUI-Project/ArkOS)<br>🕒 2026-10-06 |
-| **[projectmaxos](https://github.com/sujithmax/projectmaxos)**<br>👤 [sujithmax](https://github.com/sujithmax) | 基于小米 HyperOS 二次开发的 Project MaxOS 项目展示页（HTML），属于 ROM 实验/展示性质，不是可直接刷入的完整构建。<br><sub> 🔨 源码/设备树 · 需自行编译 · HyperOS 衍生 · 实验项目 · 展示页</sub> | [项目主页](https://github.com/sujithmax/projectmaxos)<br>🕒 2026-11-01 |
 
 ---
 
@@ -666,7 +664,7 @@
 
 ---
 
-## 🛠️ 开发者工具与基础设施（35）
+## 🛠️ 开发者工具与基础设施（34）
 
 > 开发工具链、容器与构建、监控与可观测、安全与密钥、数据与分析，以及多页面站点生成与文档框架。
 
@@ -739,7 +737,6 @@
 | 项目 | 介绍 · 特点 | 发行 · 更新 |
 |---|---|---|
 | **[HelloGitHub](https://github.com/521xueweihan/HelloGitHub)** <sup>国内</sup><br>👤 [521xueweihan](https://github.com/521xueweihan) | HelloGitHub：分享 GitHub 上有趣、入门级开源项目的月刊/清单，中文社区发现好项目的经典资源（star 极高）。属于资源合集，不是 App。<br><sub>资源合集 · 开源月刊 · 入门项目 · 中文社区</sub> | [Releases](https://github.com/521xueweihan/HelloGitHub/releases)<br>🕒 2026-12-28 |
-| **[degoogle](https://github.com/tycrek/degoogle)** <sup>🗂️ 空仓库</sup> <sup>🗄️ 已归档</sup><br>👤 [tycrek](https://github.com/tycrek) | 一份“去谷歌化”资源清单：列出 Google 产品的开源 / 隐私替代品、隐私技巧与链接。原仓库内容已迁移到作者自建归档站，GitHub 上只剩迁移说明，仓库已空，属于资料合集而非 App。<br><sub>去谷歌清单 · 资源合集 · 隐私指南 · 替代品索引</sub> | [项目主页](https://github.com/tycrek/degoogle)<br>🕒 2025-11-08 |
 
 ### 站点生成与文档框架
 
