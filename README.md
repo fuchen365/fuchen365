@@ -10,7 +10,7 @@
 
 [![Kernel](https://img.shields.io/badge/Kernel-98-ffa657?style=for-the-badge)](https://fuchen365.github.io/#kernel)
 [![ROM](https://img.shields.io/badge/ROM-28-ff7b72?style=for-the-badge)](https://fuchen365.github.io/#roms)
-[![APP](https://img.shields.io/badge/APP-56-3fb950?style=for-the-badge)](https://fuchen365.github.io/#apps)
+[![APP](https://img.shields.io/badge/APP-54-3fb950?style=for-the-badge)](https://fuchen365.github.io/#apps)
 [![Dev & Build](https://img.shields.io/badge/Dev%20%26%20Build-54-58a6ff?style=for-the-badge)](https://fuchen365.github.io/#build)
 [![Module](https://img.shields.io/badge/Module-53-bc8cff?style=for-the-badge)](https://fuchen365.github.io/#modules)
 [![Closed Free](https://img.shields.io/badge/Closed%20Free-3-80868b?style=for-the-badge)](https://fuchen365.github.io/#closed)
