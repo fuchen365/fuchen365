@@ -4,13 +4,14 @@
 
 **红米Note11Pro·MT6877开源收集**
 
-内核、ROM、Recovery、HyperOS 移植与 MT6877 内核源码，以及日常在用的开源 App 与 Root 模块。
+内核、ROM、Recovery、HyperOS 移植与 MT6877 内核源码，并收录国内团队主导的 App 开发、建站、服务器运维与后端组件，以及 AI 工具、日常应用与 Root 模块。
 
 <p><sub>Android · Kernel 4.14/6.x · MT6877 · HyperOS Port · FOSS</sub></p>
 
 [![Kernel](https://img.shields.io/badge/Kernel-98-ffa657?style=for-the-badge)](https://fuchen365.github.io/#kernel)
 [![ROM](https://img.shields.io/badge/ROM-28-ff7b72?style=for-the-badge)](https://fuchen365.github.io/#roms)
-[![APP](https://img.shields.io/badge/APP-62-3fb950?style=for-the-badge)](https://fuchen365.github.io/#apps)
+[![APP](https://img.shields.io/badge/APP-56-3fb950?style=for-the-badge)](https://fuchen365.github.io/#apps)
+[![Dev & Build](https://img.shields.io/badge/Dev%20%26%20Build-54-58a6ff?style=for-the-badge)](https://fuchen365.github.io/#build)
 [![Module](https://img.shields.io/badge/Module-53-bc8cff?style=for-the-badge)](https://fuchen365.github.io/#modules)
 
 <a href="https://fuchen365.github.io" target="_blank"><b>🌐 打开收藏主页（大卡片 + 搜索 + F-Droid 徽章）</b></a>
@@ -22,7 +23,7 @@
 </div>
 
 > ### 🟢 开源软件声明 · Open Source Notice
-> 本站收录的项目均为自由及开源软件（FOSS），其中 **20** 个可直接在 [F-Droid](https://f-droid.org/) 获取 —— 一个不依赖 Google Play、无需注册开发者账号即可分发的开源应用商店。
+> 本站收录以自由及开源软件（FOSS）为主，少量为闭源免费发布；其中 **20** 个可直接在 [F-Droid](https://f-droid.org/) 获取 —— 一个不依赖 Google Play、无需注册开发者账号即可分发的开源应用商店。
 > [访问 F-Droid](https://f-droid.org/) · [什么是 F-Droid？](https://f-droid.org/docs/)
 
 ---
@@ -195,7 +196,7 @@
 | **[hakios-xnu-kernel](https://github.com/oosexgang/hakios-xnu-kernel)**<br>👤 [oosexgang](https://github.com/oosexgang) | 把 Apple 开源的 XNU 内核移植到 Android 手机的项目，自带 loader 与驱动。<br><sub> 🧪 XNU / iOS 兼容层 · XNU · 内核源码 · 跨平台</sub> | [项目主页](https://github.com/oosexgang/hakios-xnu-kernel)<br>🕒 2026-12-26 |
 | **[PongoOS](https://github.com/checkra1n/PongoOS)**<br>👤 [checkra1n](https://github.com/checkra1n) | Apple 设备的前引导执行环境：基于 checkra1n，在系统启动前加载自己的模块与 payload，常用来做 boot 链与内核加载的实验；给 iPhone 硬件上运行自定义代码时可以参照。<br><sub> 🧪 XNU / iOS 兼容层 · 前引导环境 · checkra1n · pongoOS 模块 · boot 链</sub> | [Releases](https://github.com/checkra1n/PongoOS/releases)<br>🕒 2025-07-03 |
 | **[xnu](https://github.com/darwin-on-arm/xnu)**<br>👤 [darwin-on-arm](https://github.com/darwin-on-arm) | 把 Darwin / XNU 移植到 ARM 的历史工程，留下构建流程、头文件安装与 Linux 主机交叉编译的完整说明，可作为 XNU 移植的早期文档对照。<br><sub> 🧪 XNU / iOS 兼容层 · XNU 移植 · AArch64 / ARMv7 · 构建文档 · 历史工程</sub> | [项目主页](https://github.com/darwin-on-arm/xnu)<br>🕒 2017-10-05 |
-| **[hackios-redmi-k90-annibale](https://github.com/iola1999/hackios-redmi-k90-annibale)**<br>👤 [iola1999](https://github.com/iola1999) | 在红米 K90（骁龙 8 至尊版）上原生运行 iOS 26.6.2、同时保留 Android 双系统的 HackiOS 移植：基于 XNU 12377 与未修改的 iOS 用户态，仓库给出原理、支持状态与安装说明。<br><sub> 🧪 XNU / iOS 兼容层 · HackiOS · iOS 26.6.2 · XNU 12377 · 双系统 · 安装说明</sub> | [Releases](https://github.com/iola1999/hackios-redmi-k90-annibale/releases)<br>🕒 2026-12-29 |
+| **[hackios-redmi-k90-annibale](https://github.com/iola1999/hackios-redmi-k90-annibale)**<br>👤 [iola1999](https://github.com/iola1999) | 在红米 K90（骁龙 8 至尊版）上原生运行 iOS 26.6.2、同时保留 Android 双系统的 HackiOS 移植：基于 XNU 12377 与未修改的 iOS 用户态，仓库给出原理、支持状态与安装说明。<br><sub> 🧪 XNU / iOS 兼容层 · HackiOS · iOS 26.6.2 · XNU 12377 · 双系统 · 安装说明</sub> | [Releases](https://github.com/iola1999/hackios-redmi-k90-annibale/releases)<br>🕒 2026-12-30 |
 | **[ioswine](https://github.com/dipa-studio/ioswine)**<br>👤 [dipa-studio](https://github.com/dipa-studio) | 在已 root 的 arm64 Android 上原生运行未修改 iOS 应用的兼容层：应用与 Apple 自带框架照常运行，只替换底层的 XNU 系统调用、Mach IPC 与系统服务，图形通过 Vulkan 渲染；需自备 IPSW，不带任何 Apple 代码。<br><sub> 🧪 XNU / iOS 兼容层 · iOS 兼容层 · 无模拟器 / 虚拟机 · Vulkan 渲染 · arm64 Android · 自备 IPSW</sub> | [Releases](https://github.com/dipa-studio/ioswine/releases)<br>🕒 2026-12-10 |
 
 ### 老 MTK 机型移植
@@ -429,7 +430,7 @@
 
 ---
 
-## 🤖 AI 与大模型（59）
+## 🤖 AI 与大模型（65）
 
 > 本地推理、模型微调、Agent 框架、向量检索与自托管 AI 界面，覆盖从端侧到服务端的主流开源项目。
 
@@ -478,6 +479,10 @@
 | **[Continue](https://github.com/continuedev/continue)**<br>👤 [continuedev](https://github.com/continuedev) | Continue：开源的代码助手与 coding agent，支持 VS Code / JetBrains，可接入 Ollama 本地模型或云端模型，配置与 prompt 全部本地可定制，支持 @ 文件引用、工具调用与自动化代理模式。<br><sub>IDE 扩展 · 本地模型 · 高度可定制 · 工具调用 · 代码补全 · TypeScript</sub> | [Releases](https://github.com/continuedev/continue/releases)<br>🕒 2026-12-28 |
 | **[Qwen Code](https://github.com/QwenLM/qwen-code)**<br>👤 [QwenLM](https://github.com/QwenLM) | Qwen Code：阿里云 Qwen 团队开源的 AI coding agent，覆盖终端、IDE、桌面与浏览器，围绕 Qwen3-Coder 优化仓库理解与长上下文编辑，支持 MCP 工具与自定义工作流。<br><sub>阿里通义开源 · 全平台 · Qwen3-Coder · MCP 扩展 · 终端 / IDE · TypeScript</sub> | [Releases](https://github.com/QwenLM/qwen-code/releases)<br>🕒 2026-12-30 |
 | **[Void](https://github.com/voideditor/void)**<br>👤 [voideditor](https://github.com/voideditor) | Void：基于 VS Code 分叉的开源 AI 代码编辑器，主打本地优先与模型自由，支持内联编辑、聊天、代码库索引与自定义模型 / API，是闭源 AI IDE 的开源替代方案之一。<br><sub>AI 原生 IDE · VS Code 分叉 · 模型自由 · 本地优先 · 代码库索引 · 开源替代</sub> | [Releases](https://github.com/voideditor/void/releases)<br>🕒 2026-12-29 |
+| **[Orca](https://github.com/stablyai/orca)**<br>👤 [stablyai](https://github.com/stablyai) | 用自己的 Claude / Codex / Grok 等订阅统一调度多只 AI 编码代理，兼容 30 余种 CLI 与工具，支持并行运行与集中管理。<br><sub>多代理调度 · 复用订阅 · 兼容 30+ 工具 · 并行任务</sub> | [Releases](https://github.com/stablyai/orca/releases)<br>🕒 2026-12-30 |
+| **[grok-build](https://github.com/xai-org/grok-build)**<br>👤 [xai-org](https://github.com/xai-org) | xAI 开源的编码 Agent 框架与全屏终端界面，支持鼠标交互与扩展，面向终端内的编码协作体验。<br><sub>xAI · 编码 Agent · 全屏 TUI · 鼠标交互 · Rust</sub> | [项目主页](https://github.com/xai-org/grok-build)<br>🕒 2026-09-29 |
+| **[OpenCode](https://github.com/anomalyco/opencode)**<br>👤 [anomalyco](https://github.com/anomalyco) | 开源终端编码 Agent，不绑定单一模型服务商，支持接入多家模型 API、会话管理与工具调用，社区活跃度高。<br><sub>开源编码助手 · 不绑定模型 · 终端 TUI · 多模型 · Rust</sub> | [Releases](https://github.com/anomalyco/opencode/releases)<br>🕒 2026-12-30 |
+| **[open-code-review](https://github.com/alibaba/open-code-review)**<br>👤 [alibaba](https://github.com/alibaba) | 阿里巴巴开源的 AI 代码审查工具，结合静态分析与大模型给出行级精准审查评论，已在阿里大规模研发流程中验证。<br><sub>阿里巴巴 · AI 代码审查 · 行级评论 · 混合架构 · Go</sub> | [Releases](https://github.com/alibaba/open-code-review/releases)<br>🕒 2026-12-29 |
 
 ### 自主 Agent 与浏览器执行
 
@@ -489,6 +494,7 @@
 | **[smolagents](https://github.com/huggingface/smolagents)**<br>👤 [huggingface](https://github.com/huggingface) | smolagents：Hugging Face 出品的轻量 Agent 库，核心思想是「让 Agent 用写代码来调用工具」，整个框架代码量小、易读易改，支持本地模型、工具装饰器与沙箱执行，适合学习与快速原型。<br><sub>Hugging Face · 极简实现 · Code Agent · 轻量 · 易定制 · Python</sub> | [Releases](https://github.com/huggingface/smolagents/releases)<br>🕒 2026-12-29 |
 | **[Browser Use WebUI](https://github.com/browser-use/web-ui)**<br>👤 [browser-use](https://github.com/browser-use) | Browser Use WebUI：给 browser-use 配的本地 Web 控制台，在浏览器里选择模型、输入任务、实时查看 Agent 的浏览步骤与截图，不用写代码即可体验网页 AI Agent。<br><sub>Web UI · 可视化 Agent · 浏览器自动化 · 本地运行 · browser-use · Python</sub> | [Releases](https://github.com/browser-use/web-ui/releases)<br>🕒 2026-12-11 |
 | **[E2B](https://github.com/e2b-dev/E2B)**<br>👤 [e2b-dev](https://github.com/e2b-dev) | E2B：给 AI Agent 提供隔离云端沙箱的开源基础设施，毫秒级启动带文件系统、终端、浏览器与代码解释器的环境，让 Agent 安全执行不可信代码，是编码与通用 Agent 的常用执行底座。<br><sub>Agent 沙箱 · 安全隔离 · 代码解释器 · 浏览器环境 · 快速启动 · Python / JS</sub> | [Releases](https://github.com/e2b-dev/E2B/releases)<br>🕒 2026-12-29 |
+| **[NOCA](https://github.com/NVIDIA/NOCA)**<br>👤 [NVIDIA](https://github.com/NVIDIA) | NVIDIA 开源的计算机使用代理（Open Computer Agent）与命令行工具，可在隔离环境里执行桌面与浏览器工作流。<br><sub>NVIDIA · Computer Use · 桌面 / 浏览器 · 隔离执行 · CLI</sub> | [Releases](https://github.com/NVIDIA/NOCA/releases)<br>🕒 2026-12-29 |
 
 ### Agent 编排与自动化
 
@@ -529,6 +535,7 @@
 |---|---|---|
 | **[FAISS](https://github.com/facebookresearch/faiss)**<br>👤 [facebookresearch](https://github.com/facebookresearch) | FAISS：Meta AI（Facebook Research）开源的向量检索库，C++ 核心 + Python 接口，提供 IVF、HNSW、PQ 等索引与 GPU 加速，百万到十亿级向量的近邻搜索仍是 RAG 与语义检索最经典的底座。<br><sub>Meta 开源 · 向量检索 · C++ / Python · IVF / HNSW / PQ · GPU 加速 · RAG 底座</sub> | [Releases](https://github.com/facebookresearch/faiss/releases)<br>🕒 2026-12-30 |
 | **[Qdrant](https://github.com/qdrant/qdrant)**<br>👤 [qdrant](https://github.com/qdrant) | Qdrant：用 Rust 从零写的开源向量搜索引擎，支持过滤条件与混合检索、量化压缩与分布式部署，单二进制 / Docker 就能跑，内存与延迟表现优秀，是自建 RAG 语义检索的热门选择。<br><sub>Rust · 向量数据库 · 单二进制 · 过滤检索 · 量化压缩 · 自托管</sub> | [Releases](https://github.com/qdrant/qdrant/releases)<br>🕒 2026-12-29 |
+| **[MinerU](https://github.com/opendatalab/MinerU)**<br>👤 [opendatalab](https://github.com/opendatalab) | 上海人工智能实验室 OpenDataLab 开源的文档解析工具，把 PDF、Office 等复杂文档转成 LLM 可直接使用的 Markdown / JSON，服务 RAG 与智能体工作流。<br><sub>OpenDataLab · PDF 解析 · Markdown / JSON · RAG · 国内团队</sub> | [Releases](https://github.com/opendatalab/MinerU/releases)<br>🕒 2026-12-30 |
 
 ### 语音与生成
 
@@ -539,7 +546,7 @@
 
 ---
 
-## 🛠️ 开发者工具与基础设施（35）
+## 🛠️ 开发者工具与基础设施（36）
 
 > 开发工具链、容器与构建、监控与可观测、安全与密钥、数据与分析，以及多页面站点生成与文档框架。
 
@@ -567,7 +574,7 @@
 | 项目 | 介绍 · 特点 | 发行 · 更新 |
 |---|---|---|
 | **[Prometheus](https://github.com/prometheus/prometheus)**<br>👤 [prometheus](https://github.com/prometheus) | Prometheus：CNCF 第二个毕业项目， pull 模式采集指标的内置时序数据库与告警引擎，Go 单二进制开箱即用，PromQL 查询语言强大，配合 Grafana 是自建监控的事实标准。<br><sub>CNCF · 时序数据库 · Pull 采集 · PromQL · 告警规则 · 单二进制</sub> | [Releases](https://github.com/prometheus/prometheus/releases)<br>🕒 2026-12-29 |
-| **[Loki](https://github.com/grafana/loki)**<br>👤 [grafana](https://github.com/grafana) | Loki：Grafana Labs 出品的日志聚合系统，设计成「日志界的 Prometheus」——只给标签建索引、日志正文压缩存储，因此比全文索引方案省资源得多，LogQL 查询并与 Grafana 无缝联动，适合自建轻量日志中心。<br><sub>Grafana Labs · 日志聚合 · 标签索引 · 低存储成本 · LogQL · Grafana 集成</sub> | [Releases](https://github.com/grafana/loki/releases)<br>🕒 2026-12-29 |
+| **[Loki](https://github.com/grafana/loki)**<br>👤 [grafana](https://github.com/grafana) | Loki：Grafana Labs 出品的日志聚合系统，设计成「日志界的 Prometheus」——只给标签建索引、日志正文压缩存储，因此比全文索引方案省资源得多，LogQL 查询并与 Grafana 无缝联动，适合自建轻量日志中心。<br><sub>Grafana Labs · 日志聚合 · 标签索引 · 低存储成本 · LogQL · Grafana 集成</sub> | [Releases](https://github.com/grafana/loki/releases)<br>🕒 2026-12-30 |
 | **[Vector](https://github.com/vectordotdev/vector)**<br>👤 [vectordotdev](https://github.com/vectordotdev) | Vector：原 Timber.io 出品、现属 Datadog 的轻量可观测数据管道，Rust 单二进制，吞下指标/日志/追踪后做过滤、解析、转换再路由到 Prometheus、Loki、S3 等下游，内存占用低、吞吐高，可替代笨重的 Logstash/Fluentd。<br><sub>Datadog · Rust 单二进制 · 日志/指标管道 · 高吞吐低内存 · 可编程转换 · 轻量替代</sub> | [Releases](https://github.com/vectordotdev/vector/releases)<br>🕒 2026-12-29 |
 | **[Netdata](https://github.com/netdata/netdata)**<br>👤 [netdata](https://github.com/netdata) | Netdata：Netdata 公司开源的单 Agent 全栈可观测工具，安装后自动发现系统、容器与服务的数百项指标，秒级刷新、内置 Web 面板与异常检测，资源占用小，适合单机与小规模集群的快速排障。<br><sub>Netdata · 秒级实时 · 零配置自动发现 · 内置面板 · 异常检测 · 轻量 Agent</sub> | [Releases](https://github.com/netdata/netdata/releases)<br>🕒 2026-12-30 |
 
@@ -612,6 +619,7 @@
 | 项目 | 介绍 · 特点 | 发行 · 更新 |
 |---|---|---|
 | **[HelloGitHub](https://github.com/521xueweihan/HelloGitHub)**<br>👤 [521xueweihan](https://github.com/521xueweihan) | HelloGitHub：分享 GitHub 上有趣、入门级开源项目的月刊/清单，中文社区发现好项目的经典资源（star 极高）。属于资源合集，不是 App。<br><sub>资源合集 · 开源月刊 · 入门项目 · 中文社区</sub> | [Releases](https://github.com/521xueweihan/HelloGitHub/releases)<br>🕒 2026-12-28 |
+| **[LLUG-Guides](https://github.com/Linux-CN/LLUG-Guides)**<br>👤 [Linux-CN](https://github.com/Linux-CN) | Linux 中国（Linux-CN）维护的 LUG 本地用户组活动组织手册，涵盖活动策划、宣传、场地与执行流程，适合国内开源社区组织者参考。<br><sub>Linux 中国 · LUG · 活动策划 · 社区手册</sub> | [项目主页](https://github.com/Linux-CN/LLUG-Guides)<br>🕒 2023-06-21 |
 | **[degoogle](https://github.com/tycrek/degoogle)** <sup>🗂️ 空仓库</sup> <sup>🗄️ 已归档</sup><br>👤 [tycrek](https://github.com/tycrek) | 一份“去谷歌化”资源清单：列出 Google 产品的开源 / 隐私替代品、隐私技巧与链接。原仓库内容已迁移到作者自建归档站，GitHub 上只剩迁移说明，仓库已空，属于资料合集而非 App。<br><sub>去谷歌清单 · 资源合集 · 隐私指南 · 替代品索引</sub> | [项目主页](https://github.com/tycrek/degoogle)<br>🕒 2025-11-08 |
 
 ### 站点生成与文档框架
@@ -627,6 +635,106 @@
 | **[Pagefind](https://github.com/Pagefind/pagefind)**<br>👤 [Pagefind](https://github.com/Pagefind) | Pagefind：不绑定任何框架的静态全文搜索引擎，Rust 编写，在构建完成后扫描生成的 HTML 并输出分片索引，浏览器按需加载、低带宽，给任意多页面静态目录站补上搜索能力。<br><sub>Rust · 静态全文搜索 · 零后端 · 分片按需加载 · 框架无关 · 低带宽</sub> | [Releases](https://github.com/Pagefind/pagefind/releases)<br>🕒 2026-12-23 |
 | **[Nextra](https://github.com/shuding/nextra)**<br>👤 [shuding](https://github.com/shuding) | Nextra：由 Shu Ding 发起的 Next.js 内容站框架，把 MDX 文件直接映射为多页面路由，默认文档主题简洁，可复用 Next.js 生态的部署与组件能力，适合想要 React 灵活性的文档与目录站。<br><sub>Next.js · MDX 即页面 · 多页面路由 · React 生态 · 文档主题 · 静态导出</sub> | [Releases](https://github.com/shuding/nextra/releases)<br>🕒 2026-07-31 |
 | **[Just the Docs](https://github.com/just-the-docs/just-the-docs)**<br>👤 [just-the-docs](https://github.com/just-the-docs) | Just the Docs：Jekyll 的响应式文档主题，支持可折叠导航树、站内搜索、暗色模式与前沿 matter 排序，直接配合 GitHub Pages 使用，无需构建工具链，适合纯 Markdown 维护的技术目录。<br><sub>Jekyll 主题 · GitHub Pages · 导航树 · 站内搜索 · 响应式 · 零构建链</sub> | [Releases](https://github.com/just-the-docs/just-the-docs/releases)<br>🕒 2026-12-28 |
+
+---
+
+## 🧱 App 开发 · 建站 · 服务器（54）
+
+> 国内团队主导的跨端与 Android 开发组件、建站程序与 CMS、前端与后台框架、服务器面板、运维与数据库。
+
+### 跨平台 App 开发
+
+| 项目 | 介绍 · 特点 | 发行 · 更新 |
+|---|---|---|
+| **[uni-app](https://github.com/dcloudio/uni-app)**<br>👤 [dcloudio](https://github.com/dcloudio) | DCloud 推出的跨端开发框架，基于 Vue.js 一套代码可编译到 Android、iOS、鸿蒙、H5 与各大小程序平台，配套 HBuilderX 与插件市场。<br><sub>Vue.js · 一套代码多端 · Android / iOS / 鸿蒙 · 小程序 · 国内团队</sub> | [项目主页](https://github.com/dcloudio/uni-app)<br>🕒 2026-12-29 |
+| **[Taro](https://github.com/NervJS/taro)**<br>👤 [NervJS](https://github.com/NervJS) | 开放式跨端跨框架方案，支持用 React / Vue 编写微信、京东、百度、支付宝、字节跳动、QQ 小程序以及 H5 与 React Native 应用。<br><sub>React / Vue · 多端小程序 · H5 · RN · 国内团队</sub> | [Releases](https://github.com/NervJS/taro/releases)<br>🕒 2026-12-29 |
+| **[Flutter](https://github.com/flutter/flutter)**<br>👤 [flutter](https://github.com/flutter) | Google 开源的自绘渲染跨端 UI 工具包，用 Dart 一套代码构建 Android、iOS、Web 与桌面应用，热重载与高帧率表现突出。<br><sub>Dart · 自绘引擎 · Android / iOS · 桌面 / Web · 热重载</sub> | [Releases](https://github.com/flutter/flutter/releases)<br>🕒 2026-12-29 |
+| **[Lynx](https://github.com/lynx-family/lynx)**<br>👤 [lynx-family](https://github.com/lynx-family) | 字节跳动开源的高性能跨端 UI 框架，用 Web 技术栈面向原生体验，主打多线程渲染与快速首屏，服务抖音等国民级应用。<br><sub>字节跳动 · Web 技术栈 · 多线程渲染 · 原生体验 · 跨端</sub> | [Releases](https://github.com/lynx-family/lynx/releases)<br>🕒 2026-12-29 |
+| **[OpenHarmony 文档](https://gitee.com/openharmony/docs)** <sup>Gitee</sup><br>👤 [openharmony_admin](https://gitee.com/openharmony) | Gitee 上的 OpenHarmony 官方文档仓库，覆盖 ArkTS / ArkUI、系统能力、设备开发与应用开发指南，是国产分布式操作系统开发入口。<br><sub>Gitee · OpenHarmony · ArkTS / ArkUI · 应用开发 · 官方文档</sub> | [Releases](https://gitee.com/openharmony/docs/releases)<br>🕒 2026-12-22 |
+
+### Android 开发与基础组件
+
+| 项目 | 介绍 · 特点 | 发行 · 更新 |
+|---|---|---|
+| **[QMUI Android](https://github.com/Tencent/QMUI_Android)**<br>👤 [Tencent](https://github.com/Tencent) | 腾讯 QUI 团队出品的 Android UI 组件库，提供基础控件、主题皮肤、工具类与通用页面模板，便于统一视觉与快速搭界面。<br><sub>腾讯 · Android UI · 主题换肤 · 通用控件 · 组件库</sub> | [Releases](https://github.com/Tencent/QMUI_Android/releases)<br>🕒 2024-11-05 |
+| **[MMKV](https://github.com/Tencent/MMKV)**<br>👤 [Tencent](https://github.com/Tencent) | 微信团队基于 mmap 与 protobuf 实现的高性能移动端 Key-Value 存储库，支持 Android / iOS / Web / Windows / POSIX，读写远快于 SharedPreferences。<br><sub>微信 · mmap · protobuf · KV 存储 · 跨平台</sub> | [Releases](https://github.com/Tencent/MMKV/releases)<br>🕒 2026-12-22 |
+| **[WCDB](https://github.com/Tencent/wcdb)**<br>👤 [Tencent](https://github.com/Tencent) | 微信团队开源的跨平台 SQLite 数据库框架，支持 ORM、加密、全文检索与多线程并发优化，在 iOS / Android / macOS / Windows 使用。<br><sub>微信 · SQLite · ORM · 数据库加密 · 全文检索</sub> | [Releases](https://github.com/Tencent/wcdb/releases)<br>🕒 2026-12-27 |
+| **[Mars](https://github.com/Tencent/mars)**<br>👤 [Tencent](https://github.com/Tencent) | 微信客户端基础网络组件，含长连接、短连接与信号感知的智能调度（STN）和跨端日志组件（Xlog），经大规模线上验证。<br><sub>微信 · 长连接 · 网络调度 · Xlog · 跨平台 C++</sub> | [Releases](https://github.com/Tencent/mars/releases)<br>🕒 2025-09-11 |
+| **[Shadow](https://github.com/Tencent/Shadow)**<br>👤 [Tencent](https://github.com/Tencent) | 腾讯开源的零反射全动态 Android 插件化框架，把插件加载逻辑与宿主解耦，强调稳定与动态更新能力。<br><sub>腾讯 · 插件化 · 零反射 · 动态加载 · Android</sub> | [Releases](https://github.com/Tencent/Shadow/releases)<br>🕒 2026-10-19 |
+| **[Matrix](https://github.com/Tencent/matrix)**<br>👤 [Tencent](https://github.com/Tencent) | 微信开源的非侵入式 Android 性能监控框架，以插件形式检查卡顿、启动耗时、内存泄漏与安装包体积。<br><sub>微信 · APM · 卡顿检测 · 启动监控 · 插件化</sub> | [Releases](https://github.com/Tencent/matrix/releases)<br>🕒 2024-07-23 |
+| **[AndroidUtilCode](https://github.com/Blankj/AndroidUtilCode)**<br>👤 [Blankj](https://github.com/Blankj) | 国内 Android 开发者常用的工具类合集，封装设备、网络、存储、图片、Activity 等高频操作，附带 Demo 与单元测试。<br><sub>工具类 · Android · 开箱即用 · 国内常用</sub> | [Releases](https://github.com/Blankj/AndroidUtilCode/releases)<br>🕒 2024-08-15 |
+| **[SmartRefreshLayout](https://github.com/scwang90/SmartRefreshLayout)**<br>👤 [scwang90](https://github.com/scwang90) | 功能完整的 Android 下拉刷新与上拉加载框架，支持越界回弹、二级刷新、淘宝二楼与多种 Header / Footer 动画。<br><sub>下拉刷新 · 上拉加载 · 越界回弹 · Android · 可扩展</sub> | [Releases](https://github.com/scwang90/SmartRefreshLayout/releases)<br>🕒 2024-12-04 |
+| **[BRVAH](https://github.com/CymChad/BaseRecyclerViewAdapterHelper)**<br>👤 [CymChad](https://github.com/CymChad) | 国内广泛使用的 RecyclerView 适配器封装库，简化多类型条目、空视图、加载更多、拖拽排序与动画等常见列表需求。<br><sub>RecyclerView · 适配器 · 多类型条目 · 加载更多 · Android</sub> | [Releases](https://github.com/CymChad/BaseRecyclerViewAdapterHelper/releases)<br>🕒 2026-10-22 |
+
+### 建站程序与 CMS
+
+| 项目 | 介绍 · 特点 | 发行 · 更新 |
+|---|---|---|
+| **[Halo](https://github.com/halo-dev/halo)**<br>👤 [halo-dev](https://github.com/halo-dev) | 国内活跃度很高的现代建站工具，基于 Java / Spring Boot，从个人博客、知识库到企业官网与内容站点都能搭建，插件与主题生态完善。<br><sub>Java · 博客 / CMS · 插件与主题 · 企业官网 · 国内团队</sub> | [Releases](https://github.com/halo-dev/halo/releases)<br>🕒 2026-12-29 |
+| **[Typecho](https://github.com/typecho/typecho)**<br>👤 [typecho](https://github.com/typecho) | 国内经典的轻量 PHP 博客程序，单文件安装、数据库轻巧、模板与插件体系灵活，适合个人站长长期维护。<br><sub>PHP · 轻量博客 · 模板主题 · 国内经典 · 易部署</sub> | [Releases](https://github.com/typecho/typecho/releases)<br>🕒 2026-10-28 |
+| **[Z-BlogPHP](https://github.com/zblogcn/zblogphp)**<br>👤 [zblogcn](https://github.com/zblogcn) | 国内老牌建站程序 Z-Blog 的 PHP 版本，支持博客与企业站点，插件和主题资源丰富，对国内主机与备案环境友好。<br><sub>PHP · 建站程序 · 主题插件 · 国内老牌</sub> | [Releases](https://github.com/zblogcn/zblogphp/releases)<br>🕒 2026-12-26 |
+| **[VanBlog](https://github.com/Mereithhh/vanblog)**<br>👤 [Mereithhh](https://github.com/Mereithhh) | 国内作者维护的自托管博客与无头 CMS，支持 Markdown 在线编辑、对比修订、图床与 AI 辅助，部署简单、界面清爽。<br><sub>自托管 · 博客 / CMS · Markdown · 无头 CMS · TypeScript</sub> | [Releases](https://github.com/Mereithhh/vanblog/releases)<br>🕒 2026-12-26 |
+| **[WordPress](https://github.com/WordPress/WordPress)**<br>👤 [WordPress](https://github.com/WordPress) | 全球使用量最大的 PHP 内容管理系统，主题、插件与建站生态最完整，适合从博客到电商的各类站点。<br><sub>PHP · CMS · 主题插件 · 多站点 · 生态完善</sub> | [项目主页](https://github.com/WordPress/WordPress)<br>🕒 2026-12-30 |
+
+### 前端 UI 与后台框架
+
+| 项目 | 介绍 · 特点 | 发行 · 更新 |
+|---|---|---|
+| **[Ant Design](https://github.com/ant-design/ant-design)**<br>👤 [ant-design](https://github.com/ant-design) | 蚂蚁集团开源的企业级 React UI 设计体系与组件库，配套设计规范、图标与 Pro 系列，是中后台建站的常用底座。<br><sub>蚂蚁集团 · React · 中后台 · 设计规范 · 组件库</sub> | [Releases](https://github.com/ant-design/ant-design/releases)<br>🕒 2026-12-30 |
+| **[Element Plus](https://github.com/element-plus/element-plus)**<br>👤 [element-plus](https://github.com/element-plus) | 源自饿了么 Element 团队的 Vue 3 组件库，表单、表格、弹窗等后台常用组件齐全，国内 Vue 生态使用广泛。<br><sub>Vue 3 · 饿了么系 · 中后台 · 组件库 · TypeScript</sub> | [Releases](https://github.com/element-plus/element-plus/releases)<br>🕒 2026-12-29 |
+| **[Vue Vben Admin](https://github.com/vbenjs/vue-vben-admin)**<br>👤 [vbenjs](https://github.com/vbenjs) | 国内团队维护的现代 Vue 3 中后台管理框架，基于 Vite、TypeScript 与 Monorepo，内置权限、路由与常用页面模板。<br><sub>Vue 3 · Vite · 后台管理 · 权限路由 · Monorepo</sub> | [Releases](https://github.com/vbenjs/vue-vben-admin/releases)<br>🕒 2026-12-29 |
+| **[amis](https://github.com/baidu/amis)**<br>👤 [baidu](https://github.com/baidu) | 百度开源的前端低代码框架，用 JSON 配置即可生成表单、表格、图表与完整后台页面，适合快速搭建内部管理系统。<br><sub>百度 · 低代码 · JSON 配置 · 后台页面 · React</sub> | [Releases](https://github.com/baidu/amis/releases)<br>🕒 2026-12-07 |
+| **[Umi](https://github.com/umijs/umi)**<br>👤 [umijs](https://github.com/umijs) | 蚂蚁集团发起的企业级 React 应用框架，约定式路由、插件体系与构建配置开箱即用，服务大量中后台与官网项目。<br><sub>蚂蚁集团 · React · 约定式路由 · 插件化 · 企业级</sub> | [Releases](https://github.com/umijs/umi/releases)<br>🕒 2026-12-29 |
+| **[TDesign](https://github.com/Tencent/tdesign)**<br>👤 [Tencent](https://github.com/Tencent) | 腾讯开源的企业级设计体系，同时提供 Vue / React / 小程序 / 移动端多端组件实现，统一跨端视觉与交互规范。<br><sub>腾讯 · 设计体系 · 多端组件 · Vue / React · 小程序</sub> | [Releases](https://github.com/Tencent/tdesign/releases)<br>🕒 2026-12-29 |
+| **[ruoyi-vue-pro](https://github.com/YunaiV/ruoyi-vue-pro)**<br>👤 [YunaiV](https://github.com/YunaiV) | 国内热门的后台管理脚手架，基于 Spring Boot + MyBatis Plus + Vue，内置权限、租户、工作流、代码生成与移动端管理端。<br><sub>Spring Boot · Vue · 后台脚手架 · 代码生成 · 多租户</sub> | [Releases](https://github.com/YunaiV/ruoyi-vue-pro/releases)<br>🕒 2026-12-30 |
+| **[JeecgBoot](https://github.com/jeecgboot/JeecgBoot)**<br>👤 [jeecgboot](https://github.com/jeecgboot) | 国内开源的低代码业务系统基座，集成权限、工作流、报表、大屏与 AI 知识库，适合快速搭建企业内部应用。<br><sub>低代码 · Spring Boot · Vue · 工作流 · 报表大屏</sub> | [Releases](https://github.com/jeecgboot/JeecgBoot/releases)<br>🕒 2026-12-02 |
+| **[LowCodeEngine](https://github.com/alibaba/lowcode-engine)**<br>👤 [alibaba](https://github.com/alibaba) | 阿里巴巴开源的企业级低代码技术体系，提供可视化搭建引擎、物料协议与插件扩展机制，可定制自己的建站/搭建平台。<br><sub>阿里 · 低代码引擎 · 可视化搭建 · 物料协议 · 可扩展</sub> | [Releases](https://github.com/alibaba/lowcode-engine/releases)<br>🕒 2025-03-10 |
+
+### 内容创作与知识库
+
+| 项目 | 介绍 · 特点 | 发行 · 更新 |
+|---|---|---|
+| **[doocs/md](https://github.com/doocs/md)**<br>👤 [doocs](https://github.com/doocs) | 国内 Doocs 社区维护的微信 Markdown 编辑器，支持自定义主题样式、多图床、内容管理与 AI 助手，写完可直接排版到公众号。<br><sub>微信排版 · Markdown · 图床 · 主题样式 · 国内社区</sub> | [Releases](https://github.com/doocs/md/releases)<br>🕒 2026-12-29 |
+| **[思源笔记](https://github.com/siyuan-note/siyuan)**<br>👤 [siyuan-note](https://github.com/siyuan-note) | 国内 b3log 团队开发的本地优先、自托管知识库与笔记应用，支持块级编辑、双链、Markdown 与端到端加密同步。<br><sub>本地优先 · 双链笔记 · Markdown · 自托管 · b3log</sub> | [Releases](https://github.com/siyuan-note/siyuan/releases)<br>🕒 2026-12-30 |
+
+### 服务器面板与运维
+
+| 项目 | 介绍 · 特点 | 发行 · 更新 |
+|---|---|---|
+| **[1Panel](https://github.com/1Panel-dev/1Panel)**<br>👤 [1Panel-dev](https://github.com/1Panel-dev) | 国内团队开源的现代 Linux 服务器管理面板，Go 编写、容器化部署，提供建站、SSL、数据库、容器、文件与备份的一站式管理。<br><sub>服务器面板 · 建站 · Docker · SSL · Go</sub> | [Releases](https://github.com/1Panel-dev/1Panel/releases)<br>🕒 2026-12-29 |
+| **[JumpServer](https://github.com/jumpserver/jumpserver)**<br>👤 [jumpserver](https://github.com/jumpserver) | 国内广受欢迎的开源堡垒机与特权访问管理（PAM）平台，提供 SSH / RDP / 数据库审计、MFA 与运维权限管控。<br><sub>堡垒机 · PAM · 运维审计 · MFA · Python</sub> | [Releases](https://github.com/jumpserver/jumpserver/releases)<br>🕒 2026-12-30 |
+| **[frp](https://github.com/fatedier/frp)**<br>👤 [fatedier](https://github.com/fatedier) | 国内作者 fatedier 开源的高性能内网穿透反向代理，支持 TCP / UDP / HTTP / HTTPS 与 P2P，常用于把内网服务暴露到公网。<br><sub>内网穿透 · 反向代理 · TCP / UDP · P2P · Go</sub> | [Releases](https://github.com/fatedier/frp/releases)<br>🕒 2026-12-30 |
+| **[Cloudreve](https://github.com/cloudreve/cloudreve)**<br>👤 [cloudreve](https://github.com/cloudreve) | 国内团队开源的自托管文件管理与分享系统，支持本机、S3、OSS、COS、WebDAV 等多种存储后端，可搭私有网盘。<br><sub>私有网盘 · 多存储后端 · 文件分享 · Go · 自托管</sub> | [Releases](https://github.com/cloudreve/cloudreve/releases)<br>🕒 2026-12-11 |
+| **[AList](https://github.com/AlistGo/alist)**<br>👤 [AlistGo](https://github.com/AlistGo) | 国内开源的多存储文件列表与 WebDAV 程序，把阿里云盘、OneDrive、S3、本地盘等聚合为统一目录并支持直链分享。<br><sub>文件聚合 · WebDAV · 多网盘 · 直链 · Go</sub> | [Releases](https://github.com/AlistGo/alist/releases)<br>🕒 2026-12-29 |
+| **[OpenResty](https://github.com/openresty/openresty)**<br>👤 [openresty](https://github.com/openresty) | 章亦春发起的基于 Nginx 与 LuaJIT 的高性能 Web 平台，用 Lua 在 Nginx 内编写网关、限流、WAF 与动态路由逻辑。<br><sub>Nginx · LuaJIT · Web 网关 · 高性能 · 动态逻辑</sub> | [Releases](https://github.com/openresty/openresty/releases)<br>🕒 2026-12-28 |
+| **[Tengine](https://github.com/alibaba/tengine)**<br>👤 [alibaba](https://github.com/alibaba) | 淘宝发起并开源的 Nginx 衍生 Web 服务器，完全兼容 Nginx，增强动态模块加载、健康检查、并发连接与运维监控能力。<br><sub>阿里 / 淘宝 · Nginx 兼容 · 负载均衡 · 健康检查 · 高性能</sub> | [Releases](https://github.com/alibaba/tengine/releases)<br>🕒 2026-12-24 |
+| **[NGINX](https://github.com/nginx/nginx)**<br>👤 [nginx](https://github.com/nginx) | 官方开源的高性能 HTTP / 反向代理 / 邮件代理服务器，建站、负载均衡与静态资源服务的通用基础设施。<br><sub>Web 服务器 · 反向代理 · 负载均衡 · 静态资源 · C</sub> | [Releases](https://github.com/nginx/nginx/releases)<br>🕒 2026-12-29 |
+| **[青龙面板](https://github.com/whyour/qinglong)**<br>👤 [whyour](https://github.com/whyour) | 国内作者 whyour 开源的定时任务管理平台，支持 Python3、JavaScript、Shell、TypeScript 脚本与可视化 Cron 管理。<br><sub>定时任务 · Cron · 脚本管理 · 面板 · 国内作者</sub> | [Releases](https://github.com/whyour/qinglong/releases)<br>🕒 2026-12-29 |
+| **[HertzBeat](https://github.com/apache/hertzbeat)**<br>👤 [apache](https://github.com/apache) | 国内 Dromara 社区发起、现由 Apache 孵化的实时可观测系统，自定义 HTTP / SMB / SNMP / JDBC 指标采集与告警，轻量免 Agent。<br><sub>监控告警 · 免 Agent · 自定义采集 · Dromara · Apache</sub> | [Releases](https://github.com/apache/hertzbeat/releases)<br>🕒 2026-12-26 |
+| **[DataEase](https://github.com/dataease/dataease)**<br>👤 [dataease](https://github.com/dataease) | 飞致云开源的人人可用 BI 与数据可视化工具，可对接多种数据库与数据源，拖拉拽制作仪表盘与大屏。<br><sub>飞致云 · BI · 数据可视化 · 仪表盘 · 自托管</sub> | [Releases](https://github.com/dataease/dataease/releases)<br>🕒 2026-12-30 |
+
+### 后端框架与微服务
+
+| 项目 | 介绍 · 特点 | 发行 · 更新 |
+|---|---|---|
+| **[go-zero](https://github.com/zeromicro/go-zero)**<br>👤 [zeromicro](https://github.com/zeromicro) | 国内团队开源并广泛使用的 Go 云原生微服务框架，内置 API 网关、RPC、限流、熔断与代码生成工具 goctl。<br><sub>Go · 微服务 · goctl · 限流熔断 · 云原生</sub> | [Releases](https://github.com/zeromicro/go-zero/releases)<br>🕒 2026-12-30 |
+| **[Kitex](https://github.com/cloudwego/kitex)**<br>👤 [cloudwego](https://github.com/cloudwego) | 字节跳动 CloudWeGo 开源的高性能 Go RPC 框架，支持 Thrift / Protobuf、多协议扩展与服务治理。<br><sub>字节跳动 · Go RPC · Thrift · 服务治理 · 高性能</sub> | [Releases](https://github.com/cloudwego/kitex/releases)<br>🕒 2026-12-25 |
+| **[Hertz](https://github.com/cloudwego/hertz)**<br>👤 [cloudwego](https://github.com/cloudwego) | 字节跳动 CloudWeGo 开源的 Go HTTP 框架，面向高并发 API 服务，配套路由、中间件与代码生成工具 Hz。<br><sub>字节跳动 · Go HTTP · 高并发 · 中间件 · Hz 工具</sub> | [Releases](https://github.com/cloudwego/hertz/releases)<br>🕒 2026-12-28 |
+| **[Sa-Token](https://github.com/dromara/Sa-Token)**<br>👤 [dromara](https://github.com/dromara) | 国内 Dromara 社区的一站式 Java 权限认证框架，覆盖登录会话、权限校验、单点登录、OAuth2 与网关鉴权，API 简洁。<br><sub>Java · 登录认证 · 权限 · SSO / OAuth2 · Dromara</sub> | [Releases](https://github.com/dromara/Sa-Token/releases)<br>🕒 2026-12-24 |
+| **[Hutool](https://github.com/chinabugotech/hutool)**<br>👤 [chinabugotech](https://github.com/chinabugotech) | 国内 Java 开发者常用的基础工具库，封装日期、加密、文件、HTTP、JSON、Excel 与反射等常见操作，减少重复代码。<br><sub>Java · 工具库 · 加密 · HTTP · 开箱即用</sub> | [Releases](https://github.com/chinabugotech/hutool/releases)<br>🕒 2026-12-30 |
+| **[MyBatis-Plus](https://github.com/baomidou/mybatis-plus)**<br>👤 [baomidou](https://github.com/baomidou) | 国内团队维护的 MyBatis 增强工具，只做增强不做改变，内置 CRUD、条件构造、分页、逻辑删除与代码生成。<br><sub>Java · MyBatis 增强 · CRUD · 分页 · 代码生成</sub> | [Releases](https://github.com/baomidou/mybatis-plus/releases)<br>🕒 2026-12-21 |
+| **[Nacos](https://github.com/alibaba/nacos)**<br>👤 [alibaba](https://github.com/alibaba) | 阿里巴巴开源的动态服务发现、配置管理与服务平台，是 Spring Cloud Alibaba 与国内微服务体系的核心组件。<br><sub>阿里 · 服务发现 · 配置中心 · 动态推送 · Java</sub> | [Releases](https://github.com/alibaba/nacos/releases)<br>🕒 2026-12-29 |
+| **[Arthas](https://github.com/alibaba/arthas)**<br>👤 [alibaba](https://github.com/alibaba) | 阿里巴巴开源的 Java 线上诊断工具，无需重启即可查看类加载、方法耗时、线程栈与火焰图，排查生产问题很实用。<br><sub>阿里 · Java 诊断 · 方法追踪 · 线程栈 · 火焰图</sub> | [Releases](https://github.com/alibaba/arthas/releases)<br>🕒 2026-12-28 |
+| **[RocketMQ](https://github.com/apache/rocketmq)**<br>👤 [apache](https://github.com/apache) | 阿里发起并捐赠给 Apache 的分布式消息与流处理平台，支持事务消息、顺序消息与高吞吐，国内后端广泛使用。<br><sub>阿里发起 · 消息队列 · 事务消息 · 高吞吐 · Java</sub> | [Releases](https://github.com/apache/rocketmq/releases)<br>🕒 2026-12-22 |
+
+### 国产数据库
+
+| 项目 | 介绍 · 特点 | 发行 · 更新 |
+|---|---|---|
+| **[TDengine](https://github.com/taosdata/TDengine)**<br>👤 [taosdata](https://github.com/taosdata) | 涛思数据开源的国产时序数据库，针对工业物联网与车联网海量时序数据优化，内置采集、缓存、查询与流式计算。<br><sub>涛思数据 · 时序数据库 · IoT · 高性能 · C</sub> | [Releases](https://github.com/taosdata/TDengine/releases)<br>🕒 2026-12-30 |
+| **[OceanBase](https://github.com/oceanbase/oceanbase)**<br>👤 [oceanbase](https://github.com/oceanbase) | 蚂蚁集团自研并开源的分布式关系数据库，兼容 MySQL 与 Oracle 语法，支持多副本高可用、HTAP 与大规模水平扩展。<br><sub>蚂蚁集团 · 分布式数据库 · MySQL 兼容 · HTAP · 高可用</sub> | [Releases](https://github.com/oceanbase/oceanbase/releases)<br>🕒 2026-12-29 |
+| **[TiDB](https://github.com/pingcap/tidb)**<br>👤 [pingcap](https://github.com/pingcap) | PingCAP 开源的分布式 SQL 数据库，兼容 MySQL 协议，支持弹性水平扩展、强一致事务与实时分析（HTAP）。<br><sub>PingCAP · 分布式 SQL · MySQL 兼容 · HTAP · Go</sub> | [Releases](https://github.com/pingcap/tidb/releases)<br>🕒 2026-12-30 |
+| **[openGauss](https://gitee.com/opengauss/openGauss-server)** <sup>Gitee</sup><br>👤 [georgecao](https://gitee.com/opengauss) | 华为开源并捐赠给开放原子基金会的关系型数据库内核，基于 PostgreSQL 演进，强化多核并发、高可用与企业级安全。<br><sub>Gitee · 华为 · 关系型数据库 · 多核优化 · 高可用</sub> | [Releases](https://gitee.com/opengauss/openGauss-server/releases)<br>🕒 2026-12-30 |
 
 ---
 
@@ -654,7 +762,7 @@
 
 ---
 
-## 📱 日常应用（56）
+## 📱 日常应用（57）
 
 > 输入法、工具、通讯、图库、音乐、天气等日常实用的开源 App。
 
@@ -833,6 +941,12 @@
 |---|---|---|
 | **[android](https://github.com/SmartisanTech/android)**<br>👤 [zhangjizxc](https://github.com/zhangjizxc) | 锤子科技开源的一步（One Step）与大爆炸（Big Bang）功能源码：拖拽跨应用分享、按压文字智能拆词。供其他厂商/ROM 集成，是系统级功能源码，不是可安装的 ROM。<br><sub>锤子开源 · 一步 OneStep · 大爆炸 BigBang · 系统功能源码</sub> | [项目主页](https://github.com/SmartisanTech/android)<br>🕒 2023-01-13 |
 | **[SmartisanOS_APP_Port](https://github.com/People-11/SmartisanOS_APP_Port)**<br>👤 [People-11](https://github.com/People-11) | Smartisan OS 应用移植计划：把锤子系统的经典应用移植到现代类原生系统上的项目集合与 Wiki，并推荐更现代的复刻版本。<br><sub>锤子移植 · 应用合集 · Wiki · 类原生适配</sub> | [项目主页](https://github.com/People-11/SmartisanOS_APP_Port)<br>🕒 2026-12-26 |
+
+### Telegram 客户端
+
+| 项目 | 介绍 · 特点 | 发行 · 更新 |
+|---|---|---|
+| **[Turrit](https://iturrit.com)**<br>👤 [SEASTAR FUTURE](https://iturrit.com) | Turrit：SEASTAR FUTURE 出品的第三方 Telegram 客户端，内置收发消息自动翻译、最多 10 个账号、频道流与视频流、关键词屏蔽和群管理增强；闭源免费发布，重要账号建议仍使用官方客户端。<br><sub>第三方 Telegram · 内置翻译 · 多账号 · 频道流 / 视频流 · 屏蔽过滤 · 闭源免费</sub> | [项目主页](https://iturrit.com)<br>🕒 2026-12-30 |
 
 
 ---
