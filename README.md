@@ -9,13 +9,13 @@ Redmi Note 11 Pro（pissarro / MT6877）的类原生内核与 ROM 是这里的�
 <p><sub>pissarro · MT6877 · Kernel 4.14/4.19/6.x · HyperOS Port · FOSS</sub></p>
 
 <!-- BADGES:START -->
-[![All](https://img.shields.io/badge/Total-417-24292f?style=for-the-badge)](https://fuchen365.github.io/)
+[![All](https://img.shields.io/badge/Total-418-24292f?style=for-the-badge)](https://fuchen365.github.io/)
 [![AI](https://img.shields.io/badge/AI-16-d2a8ff?style=for-the-badge)](https://fuchen365.github.io/cat/ai.html)
 [![Dev Tools](https://img.shields.io/badge/Dev%20Tools-38-58a6ff?style=for-the-badge)](https://fuchen365.github.io/cat/dev.html)
 [![Dev & Build](https://img.shields.io/badge/Dev%20%26%20Build-32-79c0ff?style=for-the-badge)](https://fuchen365.github.io/cat/build.html)
 [![Self Host](https://img.shields.io/badge/Self%20Host-21-f0883e?style=for-the-badge)](https://fuchen365.github.io/cat/selfhost.html)
 [![Flash Tools](https://img.shields.io/badge/Flash%20Tools-36-39c5cf?style=for-the-badge)](https://fuchen365.github.io/cat/tools.html)
-[![APP](https://img.shields.io/badge/APP-86-3fb950?style=for-the-badge)](https://fuchen365.github.io/cat/apps.html)
+[![APP](https://img.shields.io/badge/APP-87-3fb950?style=for-the-badge)](https://fuchen365.github.io/cat/apps.html)
 [![Closed Free](https://img.shields.io/badge/Closed%20Free-3-80868b?style=for-the-badge)](https://fuchen365.github.io/cat/closed.html)
 [![Device](https://img.shields.io/badge/Redmi%20Note%2011%20Pro-30-1f6feb?style=for-the-badge)](https://fuchen365.github.io/device.html)
 [![MT6877](https://img.shields.io/badge/MT6877-47-ffa657?style=for-the-badge)](https://fuchen365.github.io/mt6877.html)
@@ -53,7 +53,7 @@ Redmi Note 11 Pro（pissarro / MT6877）的类原生内核与 ROM 是这里的�
 - [App 开发 · 建站 · 服务器（32）](https://fuchen365.github.io/cat/build.html)
 - [自托管与组网（21）](https://fuchen365.github.io/cat/selfhost.html)
 - [刷机与系统工具（36）](https://fuchen365.github.io/cat/tools.html)
-- [日常应用（86）](https://fuchen365.github.io/cat/apps.html)
+- [日常应用（87）](https://fuchen365.github.io/cat/apps.html)
 - [闭源免费（3）](https://fuchen365.github.io/cat/closed.html)
 
 - [标签索引 · 交叉浏览](https://fuchen365.github.io/tags.html) · [最近更新](https://fuchen365.github.io/updates.html) · [完整清单](https://fuchen365.github.io/projects.html) · [RSS 订阅](https://fuchen365.github.io/feed.xml)
