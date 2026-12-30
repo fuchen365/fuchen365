@@ -2,24 +2,23 @@
 
 <h1><a href="https://fuchen365.github.io" style="color:inherit;text-decoration:none">fuchen365</a></h1>
 
-**红米Note11Pro·MT6877开源收集**
+**开源项目收录与推荐**
 
-开源项目收录：App 开发、建站、服务器运维、AI 工具与日常应用；红米 Note 11 Pro（pissarro / MT6877）的内核、ROM 与模块单独整理在设备专页。
+面向个人开发者，按主题精选真正用得上、一个人就能上手的开源项目：AI、开发者工具、App 开发、建站与服务器、自托管、日常应用与闭源免费。设备与专项合集独立成页，不占主站篇幅。
 
 <p><sub>Android · Kernel 4.14/6.x · MT6877 · HyperOS Port · FOSS</sub></p>
 
 <!-- BADGES:START -->
 [![All](https://img.shields.io/badge/Total-274-24292f?style=for-the-badge)](https://fuchen365.github.io/)
-[![Device](https://img.shields.io/badge/Redmi%20Note%2011%20Pro-164-1f6feb?style=for-the-badge)](https://fuchen365.github.io/device.html)
 [![AI](https://img.shields.io/badge/AI-12-d2a8ff?style=for-the-badge)](https://fuchen365.github.io/cat/ai.html)
-[![Dev Tools](https://img.shields.io/badge/Dev%20Tools-20-58a6ff?style=for-the-badge)](https://fuchen365.github.io/cat/dev.html)
-[![Dev & Build](https://img.shields.io/badge/Dev%20%26%20Build-22-79c0ff?style=for-the-badge)](https://fuchen365.github.io/cat/build.html)
-[![Self Host](https://img.shields.io/badge/Self%20Host-4-f0883e?style=for-the-badge)](https://fuchen365.github.io/cat/selfhost.html)
+[![Dev Tools](https://img.shields.io/badge/Dev%20Tools-22-58a6ff?style=for-the-badge)](https://fuchen365.github.io/cat/dev.html)
+[![Dev & Build](https://img.shields.io/badge/Dev%20%26%20Build-26-79c0ff?style=for-the-badge)](https://fuchen365.github.io/cat/build.html)
+[![Self Host](https://img.shields.io/badge/Self%20Host-7-f0883e?style=for-the-badge)](https://fuchen365.github.io/cat/selfhost.html)
 [![APP](https://img.shields.io/badge/APP-49-3fb950?style=for-the-badge)](https://fuchen365.github.io/cat/apps.html)
 [![Closed Free](https://img.shields.io/badge/Closed%20Free-3-80868b?style=for-the-badge)](https://fuchen365.github.io/cat/closed.html)
-[![Kernel](https://img.shields.io/badge/Kernel-89-ffa657?style=for-the-badge)](https://fuchen365.github.io/cat/kernel.html)
-[![ROM](https://img.shields.io/badge/ROM-24-ff7b72?style=for-the-badge)](https://fuchen365.github.io/cat/roms.html)
-[![Module](https://img.shields.io/badge/Module-51-bc8cff?style=for-the-badge)](https://fuchen365.github.io/cat/modules.html)
+[![Device](https://img.shields.io/badge/Redmi%20Note%2011%20Pro-167-1f6feb?style=for-the-badge)](https://fuchen365.github.io/device.html)
+[![AOSP Port](https://img.shields.io/badge/AOSP%20Port-9-d29922?style=for-the-badge)](https://fuchen365.github.io/aosp.html)
+[![HyperOS Mods](https://img.shields.io/badge/HyperOS%20Mods-19-db61a2?style=for-the-badge)](https://fuchen365.github.io/mods.html)
 <!-- BADGES:END -->
 
 <a href="https://fuchen365.github.io" target="_blank"><b>🌐 打开收藏主页（大卡片 + 搜索 + F-Droid 徽章）</b></a>
@@ -36,73 +35,83 @@
 
 <!-- NAV:START -->
 <details>
-<summary>📚 分类导航 · 6 大类 / 110 项 + 设备专页（展开查看子分类）</summary>
+<summary>📚 分类导航 · 6 大类 / 110 项 + 3 个专题页（展开查看子分类）</summary>
 
-- [📱 Redmi Note 11 Pro 设备专页（164）](https://fuchen365.github.io/device.html)
+- [📱 Redmi Note 11 Pro 设备专页（167）](https://fuchen365.github.io/device.html)
+- [🧩 类原生应用 · 移植与复刻（9）](https://fuchen365.github.io/aosp.html)
+- [🪄 HyperOS / MIUI 魔改模块（19）](https://fuchen365.github.io/mods.html)
 
 - [🤖 AI 与大模型（12）](https://fuchen365.github.io/#ai)
-  - [本地推理与运行时（2）](https://fuchen365.github.io/#sub-ai-0)
-  - [AI 工作台与客户端（2）](https://fuchen365.github.io/#sub-ai-1)
-  - [AI 编码 Agent（2）](https://fuchen365.github.io/#sub-ai-2)
-  - [自主 Agent 与浏览器执行（1）](https://fuchen365.github.io/#sub-ai-3)
-  - [Agent 编排与自动化（2）](https://fuchen365.github.io/#sub-ai-4)
-  - [向量检索与 RAG（2）](https://fuchen365.github.io/#sub-ai-5)
-  - [语音与生成（1）](https://fuchen365.github.io/#sub-ai-6)
+  - [本地推理与运行时（2）](https://fuchen365.github.io/cat/ai.html#sub-ai-0)
+  - [AI 工作台与客户端（2）](https://fuchen365.github.io/cat/ai.html#sub-ai-1)
+  - [AI 编码 Agent（2）](https://fuchen365.github.io/cat/ai.html#sub-ai-2)
+  - [自主 Agent 与浏览器执行（1）](https://fuchen365.github.io/cat/ai.html#sub-ai-3)
+  - [Agent 编排与自动化（2）](https://fuchen365.github.io/cat/ai.html#sub-ai-4)
+  - [向量检索与 RAG（2）](https://fuchen365.github.io/cat/ai.html#sub-ai-5)
+  - [语音与生成（1）](https://fuchen365.github.io/cat/ai.html#sub-ai-6)
 
-- [🛠️ 开发者工具与基础设施（20）](https://fuchen365.github.io/#dev)
-  - [GitHub 工具（3）](https://fuchen365.github.io/#sub-dev-0)
-  - [容器与构建（4）](https://fuchen365.github.io/#sub-dev-1)
-  - [监控与可观测（1）](https://fuchen365.github.io/#sub-dev-2)
-  - [安全与密钥（1）](https://fuchen365.github.io/#sub-dev-3)
-  - [开发工具链（4）](https://fuchen365.github.io/#sub-dev-4)
-  - [数据与分析（2）](https://fuchen365.github.io/#sub-dev-5)
-  - [网站与博客（1）](https://fuchen365.github.io/#sub-dev-6)
-  - [UI 组件与开发（1）](https://fuchen365.github.io/#sub-dev-7)
-  - [站点生成与文档框架（3）](https://fuchen365.github.io/#sub-dev-8)
+- [🛠️ 开发者工具与基础设施（22）](https://fuchen365.github.io/#dev)
+  - [GitHub 工具（3）](https://fuchen365.github.io/cat/dev.html#sub-dev-0)
+  - [容器与构建（4）](https://fuchen365.github.io/cat/dev.html#sub-dev-1)
+  - [监控与可观测（1）](https://fuchen365.github.io/cat/dev.html#sub-dev-2)
+  - [安全与密钥（1）](https://fuchen365.github.io/cat/dev.html#sub-dev-3)
+  - [开发工具链（4）](https://fuchen365.github.io/cat/dev.html#sub-dev-4)
+  - [数据与分析（2）](https://fuchen365.github.io/cat/dev.html#sub-dev-5)
+  - [网站与博客（1）](https://fuchen365.github.io/cat/dev.html#sub-dev-6)
+  - [UI 组件与开发（1）](https://fuchen365.github.io/cat/dev.html#sub-dev-7)
+  - [站点生成与文档框架（3）](https://fuchen365.github.io/cat/dev.html#sub-dev-8)
+  - [自托管服务（1）](https://fuchen365.github.io/cat/dev.html#sub-dev-9)
+  - [开源资源清单（1）](https://fuchen365.github.io/cat/dev.html#sub-dev-10)
 
-- [🧱 App 开发 · 建站 · 服务器（22）](https://fuchen365.github.io/#build)
-  - [跨平台 App 开发（2）](https://fuchen365.github.io/#sub-build-0)
-  - [Android 开发与基础组件（5）](https://fuchen365.github.io/#sub-build-1)
-  - [建站程序与 CMS（2）](https://fuchen365.github.io/#sub-build-2)
-  - [前端 UI 与后台框架（2）](https://fuchen365.github.io/#sub-build-3)
-  - [内容创作与知识库（2）](https://fuchen365.github.io/#sub-build-4)
-  - [服务器面板与运维（5）](https://fuchen365.github.io/#sub-build-5)
-  - [后端框架与微服务（3）](https://fuchen365.github.io/#sub-build-6)
-  - [国产数据库（1）](https://fuchen365.github.io/#sub-build-7)
+- [🧱 App 开发 · 建站 · 服务器（26）](https://fuchen365.github.io/#build)
+  - [跨平台 App 开发（2）](https://fuchen365.github.io/cat/build.html#sub-build-0)
+  - [Android 开发与基础组件（5）](https://fuchen365.github.io/cat/build.html#sub-build-1)
+  - [建站程序与 CMS（2）](https://fuchen365.github.io/cat/build.html#sub-build-2)
+  - [前端 UI 与后台框架（2）](https://fuchen365.github.io/cat/build.html#sub-build-3)
+  - [内容创作与知识库（2）](https://fuchen365.github.io/cat/build.html#sub-build-4)
+  - [服务器面板与运维（5）](https://fuchen365.github.io/cat/build.html#sub-build-5)
+  - [后端框架与微服务（3）](https://fuchen365.github.io/cat/build.html#sub-build-6)
+  - [国产数据库（1）](https://fuchen365.github.io/cat/build.html#sub-build-7)
+  - [UI 组件与开发（1）](https://fuchen365.github.io/cat/build.html#sub-build-8)
+  - [站点生成与文档框架（1）](https://fuchen365.github.io/cat/build.html#sub-build-9)
+  - [自托管服务（1）](https://fuchen365.github.io/cat/build.html#sub-build-10)
+  - [网络与组网（1）](https://fuchen365.github.io/cat/build.html#sub-build-11)
 
-- [🗄️ 自托管与组网（4）](https://fuchen365.github.io/#selfhost)
-  - [自托管服务（2）](https://fuchen365.github.io/#sub-selfhost-0)
-  - [网络与组网（2）](https://fuchen365.github.io/#sub-selfhost-1)
+- [🗄️ 自托管与组网（7）](https://fuchen365.github.io/#selfhost)
+  - [自托管服务（2）](https://fuchen365.github.io/cat/selfhost.html#sub-selfhost-0)
+  - [网络与组网（2）](https://fuchen365.github.io/cat/selfhost.html#sub-selfhost-1)
+  - [服务器面板与运维（3）](https://fuchen365.github.io/cat/selfhost.html#sub-selfhost-2)
 
 - [📱 日常应用（49）](https://fuchen365.github.io/#apps)
-  - [刷机与调试（3）](https://fuchen365.github.io/#sub-apps-0)
-  - [终端与 Linux（1）](https://fuchen365.github.io/#sub-apps-1)
-  - [应用管理与分析（3）](https://fuchen365.github.io/#sub-apps-2)
-  - [应用安装与更新（2）](https://fuchen365.github.io/#sub-apps-3)
-  - [备份与同步（3）](https://fuchen365.github.io/#sub-apps-4)
-  - [加密与隐写（2）](https://fuchen365.github.io/#sub-apps-5)
-  - [链接清理（1）](https://fuchen365.github.io/#sub-apps-6)
-  - [输入法（3）](https://fuchen365.github.io/#sub-apps-7)
-  - [通讯与短信（2）](https://fuchen365.github.io/#sub-apps-8)
-  - [日历（2）](https://fuchen365.github.io/#sub-apps-9)
-  - [时钟（3）](https://fuchen365.github.io/#sub-apps-10)
-  - [天气（1）](https://fuchen365.github.io/#sub-apps-11)
-  - [录音与语音（2）](https://fuchen365.github.io/#sub-apps-12)
-  - [图库与相册（2）](https://fuchen365.github.io/#sub-apps-13)
-  - [照片整理与智能相册（4）](https://fuchen365.github.io/#sub-apps-14)
-  - [音乐播放（3）](https://fuchen365.github.io/#sub-apps-15)
-  - [记账（1）](https://fuchen365.github.io/#sub-apps-16)
-  - [健康与睡眠（2）](https://fuchen365.github.io/#sub-apps-17)
-  - [游戏与游戏空间（2）](https://fuchen365.github.io/#sub-apps-18)
-  - [浏览器（2）](https://fuchen365.github.io/#sub-apps-19)
-  - [AI 助手与客户端（2）](https://fuchen365.github.io/#sub-apps-20)
-  - [锤子开源功能与移植（2）](https://fuchen365.github.io/#sub-apps-21)
-  - [开源资源清单（1）](https://fuchen365.github.io/#sub-apps-22)
+  - [刷机与调试（3）](https://fuchen365.github.io/cat/apps.html#sub-apps-0)
+  - [终端与 Linux（1）](https://fuchen365.github.io/cat/apps.html#sub-apps-1)
+  - [应用管理与分析（3）](https://fuchen365.github.io/cat/apps.html#sub-apps-2)
+  - [应用安装与更新（2）](https://fuchen365.github.io/cat/apps.html#sub-apps-3)
+  - [备份与同步（3）](https://fuchen365.github.io/cat/apps.html#sub-apps-4)
+  - [加密与隐写（2）](https://fuchen365.github.io/cat/apps.html#sub-apps-5)
+  - [链接清理（1）](https://fuchen365.github.io/cat/apps.html#sub-apps-6)
+  - [输入法（3）](https://fuchen365.github.io/cat/apps.html#sub-apps-7)
+  - [通讯与短信（2）](https://fuchen365.github.io/cat/apps.html#sub-apps-8)
+  - [日历（2）](https://fuchen365.github.io/cat/apps.html#sub-apps-9)
+  - [时钟（3）](https://fuchen365.github.io/cat/apps.html#sub-apps-10)
+  - [天气（1）](https://fuchen365.github.io/cat/apps.html#sub-apps-11)
+  - [录音与语音（2）](https://fuchen365.github.io/cat/apps.html#sub-apps-12)
+  - [图库与相册（2）](https://fuchen365.github.io/cat/apps.html#sub-apps-13)
+  - [照片整理与智能相册（4）](https://fuchen365.github.io/cat/apps.html#sub-apps-14)
+  - [音乐播放（3）](https://fuchen365.github.io/cat/apps.html#sub-apps-15)
+  - [记账（1）](https://fuchen365.github.io/cat/apps.html#sub-apps-16)
+  - [健康与睡眠（2）](https://fuchen365.github.io/cat/apps.html#sub-apps-17)
+  - [游戏与游戏空间（2）](https://fuchen365.github.io/cat/apps.html#sub-apps-18)
+  - [浏览器（2）](https://fuchen365.github.io/cat/apps.html#sub-apps-19)
+  - [AI 助手与客户端（2）](https://fuchen365.github.io/cat/apps.html#sub-apps-20)
+  - [锤子开源功能与移植（2）](https://fuchen365.github.io/cat/apps.html#sub-apps-21)
+  - [开源资源清单（1）](https://fuchen365.github.io/cat/apps.html#sub-apps-22)
 
 - [🔒 闭源免费（3）](https://fuchen365.github.io/#closed)
-  - [闭源免费收录（3）](https://fuchen365.github.io/#sub-closed-0)
+  - [闭源免费收录（3）](https://fuchen365.github.io/cat/closed.html#sub-closed-0)
 
 - 设备专页明细：[🧪 Kernel](https://fuchen365.github.io/cat/kernel.html) · [📦 ROM](https://fuchen365.github.io/cat/roms.html) · [🧩 Module](https://fuchen365.github.io/cat/modules.html)
+- 专题明细：[🧩 类原生应用](https://fuchen365.github.io/cat/aosp.html) · [🪄 HyperOS 魔改](https://fuchen365.github.io/cat/mods.html)
 </details>
 <!-- NAV:END -->
 
@@ -161,7 +170,7 @@
 
 ---
 
-## 🛠️ 开发者工具与基础设施（20）
+## 🛠️ 开发者工具与基础设施（22）
 
 > 开发工具链、容器与构建、监控与可观测、安全与密钥、数据与分析，以及多页面站点生成与文档框架。
 
@@ -230,9 +239,21 @@
 | **[VitePress](https://github.com/vuejs/vitepress)**<br>👤 [vuejs](https://github.com/vuejs) | VitePress：Vue 团队基于 Vite 打造的静态站点生成器，Markdown 即页面、自动侧边栏与本地全文搜索、极快热更新与构建，默认主题克制，适合个人维护的技术文档与项目清单站。<br><sub>Vue / Vite · Markdown 即页面 · 本地搜索 · 极速构建 · 轻量 · 静态站</sub> | [Releases](https://github.com/vuejs/vitepress/releases)<br>🕒 2026-12-22 |
 | **[Pagefind](https://github.com/Pagefind/pagefind)**<br>👤 [Pagefind](https://github.com/Pagefind) | Pagefind：不绑定任何框架的静态全文搜索引擎，Rust 编写，在构建完成后扫描生成的 HTML 并输出分片索引，浏览器按需加载、低带宽，给任意多页面静态目录站补上搜索能力。<br><sub>Rust · 静态全文搜索 · 零后端 · 分片按需加载 · 框架无关 · 低带宽</sub> | [Releases](https://github.com/Pagefind/pagefind/releases)<br>🕒 2026-12-23 |
 
+### 自托管服务
+
+| 项目 | 介绍 · 特点 | 发行 · 更新 |
+|---|---|---|
+| **[Gitea](https://github.com/go-gitea/gitea)**<br>👤 [go-gitea](https://github.com/go-gitea) | Gitea：用 Go 编写的单二进制轻量自托管 Git 服务，一台低配机器就能自建代码托管平台，覆盖仓库、代码审查、Issue、Wiki、团队权限、包 registry 与内置 Actions CI/CD，是自建 GitHub/GitLab 替代的首选之一。<br><sub>自托管 · Go 单二进制 · Git 托管 · 代码审查 · 包仓库 · Actions CI/CD</sub> | [Releases](https://github.com/go-gitea/gitea/releases)<br>🕒 2026-12-30 |
+
+### 开源资源清单
+
+| 项目 | 介绍 · 特点 | 发行 · 更新 |
+|---|---|---|
+| **[HelloGitHub](https://github.com/521xueweihan/HelloGitHub)** <sup>国内</sup><br>👤 [521xueweihan](https://github.com/521xueweihan) | HelloGitHub：分享 GitHub 上有趣、入门级开源项目的月刊/清单，中文社区发现好项目的经典资源（star 极高）。属于资源合集，不是 App。<br><sub>资源合集 · 开源月刊 · 入门项目 · 中文社区</sub> | [Releases](https://github.com/521xueweihan/HelloGitHub/releases)<br>🕒 2026-12-28 |
+
 ---
 
-## 🧱 App 开发 · 建站 · 服务器（22）
+## 🧱 App 开发 · 建站 · 服务器（26）
 
 > 跨端与 Android 开发组件、建站程序与 CMS、前端与后台框架、服务器面板、运维与数据库。
 
@@ -298,9 +319,33 @@
 |---|---|---|
 | **[TiDB](https://github.com/pingcap/tidb)** <sup>国内</sup><br>👤 [pingcap](https://github.com/pingcap) | PingCAP 开源的分布式 SQL 数据库，兼容 MySQL 协议，支持弹性水平扩展、强一致事务与实时分析（HTAP）。<br><sub>PingCAP · 分布式 SQL · MySQL 兼容 · HTAP · Go</sub> | [Releases](https://github.com/pingcap/tidb/releases)<br>🕒 2026-12-30 |
 
+### UI 组件与开发
+
+| 项目 | 介绍 · 特点 | 发行 · 更新 |
+|---|---|---|
+| **[miuix](https://github.com/compose-miuix-ui/miuix)** <sup>国内</sup><br>👤 [YuKongA](https://github.com/YuKongA) | 小米 HyperOS（澎湃）风格的 Compose Multiplatform UI 组件库。开发者用它让 App 呈现出和澎湃系统一致的界面与「柔光/毛玻璃」质感：其中的 miuix-blur 模块能提供背景高斯模糊、40 多种颜色混合、渐进模糊和液态玻璃边缘高光。一套代码可跑 Android / iOS / 桌面 / Web，Apache-2.0 开源。<br><sub>HyperOS 风格 · 毛玻璃/柔光玻璃 · Compose 多平台 · miuix-blur · 液态玻璃高光 · Apache-2.0</sub> | [Releases](https://github.com/compose-miuix-ui/miuix/releases)<br>🕒 2026-12-29 |
+
+### 站点生成与文档框架
+
+| 项目 | 介绍 · 特点 | 发行 · 更新 |
+|---|---|---|
+| **[Astro](https://github.com/withastro/astro)**<br>👤 [withastro](https://github.com/withastro) | Astro：内容驱动型 Web 框架，主打「默认不向浏览器发 JS」的 Islands 架构，支持 Markdown / MDX、Content Collections 与静态多页面输出，天然适配 GitHub Pages，是搭建大型多页面索引与内容站的首选。<br><sub>静态多页面 · 零 JS 默认 · Islands 架构 · Markdown / MDX · Content Collections · TypeScript</sub> | [Releases](https://github.com/withastro/astro/releases)<br>🕒 2026-12-29 |
+
+### 自托管服务
+
+| 项目 | 介绍 · 特点 | 发行 · 更新 |
+|---|---|---|
+| **[Caddy](https://github.com/caddyserver/caddy)**<br>👤 [caddyserver](https://github.com/caddyserver) | Caddy 2：用 Go 编写的单二进制 HTTP/1-2-3 Web 服务器与反向代理，默认自动 HTTPS（ACME 证书自动签发续期），Caddyfile 配置几行就能起站，零依赖部署，是自建服务与内网反代的首选。<br><sub>单二进制 · 自动 HTTPS · 反向代理 · Caddyfile · 零依赖 · Go</sub> | [Releases](https://github.com/caddyserver/caddy/releases)<br>🕒 2026-12-30 |
+
+### 网络与组网
+
+| 项目 | 介绍 · 特点 | 发行 · 更新 |
+|---|---|---|
+| **[cloudflared](https://github.com/cloudflare/cloudflared)**<br>👤 [cloudflare](https://github.com/cloudflare) | cloudflared：Cloudflare 官方开源的隧道守护进程，Go 单二进制，从内网主动连出建立加密隧道，把本地/自托管服务安全暴露到公网，无需开放端口、无需公网 IP，自带 Zero Trust 访问策略集成。<br><sub>Cloudflare 官方 · 单二进制 · 内网穿透 · 免公网 IP · Zero Trust · Go</sub> | [Releases](https://github.com/cloudflare/cloudflared/releases)<br>🕒 2026-12-28 |
+
 ---
 
-## 🗄️ 自托管与组网（4）
+## 🗄️ 自托管与组网（7）
 
 > 自建 Web 服务、私有 Registry、证书、消息队列与零配置内网组网。
 
@@ -317,6 +362,14 @@
 |---|---|---|
 | **[cloudflared](https://github.com/cloudflare/cloudflared)**<br>👤 [cloudflare](https://github.com/cloudflare) | cloudflared：Cloudflare 官方开源的隧道守护进程，Go 单二进制，从内网主动连出建立加密隧道，把本地/自托管服务安全暴露到公网，无需开放端口、无需公网 IP，自带 Zero Trust 访问策略集成。<br><sub>Cloudflare 官方 · 单二进制 · 内网穿透 · 免公网 IP · Zero Trust · Go</sub> | [Releases](https://github.com/cloudflare/cloudflared/releases)<br>🕒 2026-12-28 |
 | **[Tailscale](https://github.com/tailscale/tailscale)**<br>👤 [tailscale](https://github.com/tailscale) | Tailscale：Tailscale 公司开源（客户端与部分组件 BSD 许可）的Mesh VPN，基于 WireGuard 与 NAT 穿透，登录即把多台设备组成私有网络，无需开端口、无需公网服务器，自托管控制面可用 Headscale。<br><sub>Tailscale 公司 · WireGuard · NAT 穿透 · 零配置组网 · 端到端加密 · Go</sub> | [Releases](https://github.com/tailscale/tailscale/releases)<br>🕒 2026-12-28 |
+
+### 服务器面板与运维
+
+| 项目 | 介绍 · 特点 | 发行 · 更新 |
+|---|---|---|
+| **[1Panel](https://github.com/1Panel-dev/1Panel)** <sup>国内</sup><br>👤 [1Panel-dev](https://github.com/1Panel-dev) | 现代 Linux 服务器管理面板，Go 编写、容器化部署，提供建站、SSL、数据库、容器、文件与备份的一站式管理。<br><sub>服务器面板 · 建站 · Docker · SSL · Go</sub> | [Releases](https://github.com/1Panel-dev/1Panel/releases)<br>🕒 2026-12-29 |
+| **[frp](https://github.com/fatedier/frp)** <sup>国内</sup><br>👤 [fatedier](https://github.com/fatedier) | 国内作者 fatedier 开源的高性能内网穿透反向代理，支持 TCP / UDP / HTTP / HTTPS 与 P2P，常用于把内网服务暴露到公网。<br><sub>内网穿透 · 反向代理 · TCP / UDP · P2P · Go</sub> | [Releases](https://github.com/fatedier/frp/releases)<br>🕒 2026-12-30 |
+| **[AList](https://github.com/AlistGo/alist)** <sup>国内</sup><br>👤 [AlistGo](https://github.com/AlistGo) | 国内开源的多存储文件列表与 WebDAV 程序，把阿里云盘、OneDrive、S3、本地盘等聚合为统一目录并支持直链分享。<br><sub>文件聚合 · WebDAV · 多网盘 · 直链 · Go</sub> | [Releases](https://github.com/AlistGo/alist/releases)<br>🕒 2026-12-29 |
 
 ---
 
@@ -501,6 +554,100 @@
 | **[ChenAxic](https://github.com/TGRAsa7/ChenAxic)**<br>👤 [TGRAsa7](https://github.com/TGRAsa7) | ChenAxic：基于 Compose + MIUIX 风格的 Android 线刷/刷机工具 App，支持小米线刷、Fastboot/FastbootD、ADB Sideload、OPPO/Realme/OnePlus 线刷、高通 9008 EDL、刷入 KernelSU。需 root，作者声明为闭源软件。<br><sub>线刷工具 · 9008 EDL · Fastboot · 小米/OPPO · 刷 KernelSU · 闭源软件</sub> | [Releases](https://github.com/TGRAsa7/ChenAxic/releases)<br>🕒 2026-12-29 |
 | **[atlas-maps](https://github.com/cndichengyu/atlas-maps)**<br>👤 [cndichengyu](https://github.com/cndichengyu) | Atlas Maps（山河地图）：iOS 26 风格的安卓原生苹果地图客户端，采用液态玻璃设计、Android 16 实时活动与 GPU 多线程渲染引擎，主打流畅的路网与地图浏览体验，闭源免费发布，在 GitHub Releases 提供 apk 安装包。<br><sub>iOS 26 风格 · 液态玻璃 · 苹果地图 · Android 16 实时活动 · GPU 多线程 · 闭源免费</sub> | [Releases](https://github.com/cndichengyu/atlas-maps/releases)<br>🕒 2026-12-25 |
 | **[Turrit](https://iturrit.com)**<br>👤 [SEASTAR FUTURE](https://iturrit.com) | Turrit：SEASTAR FUTURE 出品的第三方 Telegram 客户端，内置收发消息自动翻译、最多 10 个账号、频道流与视频流、关键词屏蔽和群管理增强；闭源免费发布，重要账号建议仍使用官方客户端。<br><sub>第三方 Telegram · 内置翻译 · 多账号 · 频道流 / 视频流 · 屏蔽过滤 · 闭源免费</sub> | [项目主页](https://iturrit.com)<br>🕒 2026-12-30 |
+
+---
+
+## 🧩 类原生应用 · 移植与复刻（9）
+
+> GKUI 系列与锤子 Smartisan 复刻 / 移植：把厂商系统里的日历、时钟、图库、游戏空间、音乐与天气做成类原生系统上可用的开源实现。
+
+> 🔗 [查看独立专题页](https://fuchen365.github.io/aosp.html)
+
+### 日历
+
+| 项目 | 介绍 · 特点 | 发行 · 更新 |
+|---|---|---|
+| **[GKUICalendar](https://github.com/gx-bangsong/GKUICalendar)**<br>👤 [gx-bangsong](https://github.com/gx-bangsong) | 基于 Etar 日历改造的 GKUI 日历，加入轮班排班、农历显示、生理期、限行订阅、日期跳转和推算等本土化功能。<br><sub>GKUI 移植 · 日历 · 农历 · 轮班排班 · 本土化</sub> | [Releases](https://github.com/gx-bangsong/GKUICalendar/releases)<br>🕒 2026-12-26 |
+
+### 时钟
+
+| 项目 | 介绍 · 特点 | 发行 · 更新 |
+|---|---|---|
+| **[SmartisanClock-Revived](https://github.com/Mangi-11/SmartisanClock-Revived)**<br>👤 [Mangi-11](https://github.com/Mangi-11) | 用现代 Android 技术栈逆向复刻锤子时钟：保留经典拉环和新版滑尺两套计时器、秒针微回弹等机械手感细节，同时重写时间基准与系统调度，适配高刷高分屏。<br><sub>锤子复刻 · 时钟 · 拟物机械感 · 拉环计时 · 现代重写</sub> | [Releases](https://github.com/Mangi-11/SmartisanClock-Revived/releases)<br>🕒 2026-07-13 |
+| **[android_packages_apps_DeskClock](https://github.com/gx-bangsong/android_packages_apps_DeskClock)**<br>👤 [gx-bangsong](https://github.com/gx-bangsong) | 基于 LineageOS 时钟改造的 GKUI 时钟，加入跳过节假日、大小周、轮班和快捷计时器等本土化功能。<br><sub>GKUI 移植 · 时钟 · 轮班大小周 · 本土化</sub> | [Releases](https://github.com/gx-bangsong/android_packages_apps_DeskClock/releases)<br>🕒 2026-12-09 |
+
+### 天气
+
+| 项目 | 介绍 · 特点 | 发行 · 更新 |
+|---|---|---|
+| **[SmartisanWeather-Revived](https://github.com/Mangi-11/SmartisanWeather-Revived)**<br>👤 [Mangi-11](https://github.com/Mangi-11) | 用现代技术栈逆向复刻锤子天气：保留白灰黑拟物质感、随天气变化的背景和细腻动画，并把天气源换成更准的小米天气（国内）/ AccuWeather（全球）。<br><sub>锤子复刻 · 天气 · 小米天气数据源 · 拟物设计 · Jetpack Compose</sub> | [Releases](https://github.com/Mangi-11/SmartisanWeather-Revived/releases)<br>🕒 2026-12-10 |
+
+### 图库与相册
+
+| 项目 | 介绍 · 特点 | 发行 · 更新 |
+|---|---|---|
+| **[GKUIPhotos](https://github.com/gx-bangsong/GKUIPhotos)**<br>👤 [gx-bangsong](https://github.com/gx-bangsong) | 基于 LineageOS Glimpse 改造的 GKUI 图库：在浏览播放之外加了照片编辑、证件照制作、图像工具箱、视频转 GIF、拼图、私密相册和证件夹。<br><sub>GKUI 移植 · 图库相册 · 证件照 · 私密相册 · GIF 编辑</sub> | [Releases](https://github.com/gx-bangsong/GKUIPhotos/releases)<br>🕒 2026-12-10 |
+
+### 音乐播放
+
+| 项目 | 介绍 · 特点 | 发行 · 更新 |
+|---|---|---|
+| **[SmartisanMusic-Revived](https://github.com/Mangi-11/SmartisanMusic-Revived)**<br>👤 [Mangi-11](https://github.com/Mangi-11) | 用现代 Android 技术栈（Jetpack Compose）逆向复刻锤子音乐 8.1.0：黑胶唱盘、唱针、搓碟、爆豆音等拟物交互全部保留，媒体扫描/播放/队列/收藏基于公开 API 重写，只读播放本地音乐。<br><sub>锤子复刻 · 拟物设计 · Jetpack Compose · 本地播放 · 开源重写</sub> | [Releases](https://github.com/Mangi-11/SmartisanMusic-Revived/releases)<br>🕒 2026-09-10 |
+
+### 游戏与游戏空间
+
+| 项目 | 介绍 · 特点 | 发行 · 更新 |
+|---|---|---|
+| **[GKUIGameSpace](https://github.com/gx-bangsong/GKUIGameSpace)**<br>👤 [gx-bangsong](https://github.com/gx-bangsong) | 基于 crDroid 游戏空间改造，加入计时器等功能，并像澎湃 OS 那样整合了视频工具箱的游戏空间 App。<br><sub>游戏空间 · GKUI 移植 · 计时器 · 视频工具箱</sub> | [项目主页](https://github.com/gx-bangsong/GKUIGameSpace)<br>🕒 2026-10-15 |
+
+### 锤子开源功能与移植
+
+| 项目 | 介绍 · 特点 | 发行 · 更新 |
+|---|---|---|
+| **[android](https://github.com/SmartisanTech/android)**<br>👤 [zhangjizxc](https://github.com/zhangjizxc) | 锤子科技开源的一步（One Step）与大爆炸（Big Bang）功能源码：拖拽跨应用分享、按压文字智能拆词。供其他厂商/ROM 集成，是系统级功能源码，不是可安装的 ROM。<br><sub>锤子开源 · 一步 OneStep · 大爆炸 BigBang · 系统功能源码</sub> | [项目主页](https://github.com/SmartisanTech/android)<br>🕒 2023-01-13 |
+| **[SmartisanOS_APP_Port](https://github.com/People-11/SmartisanOS_APP_Port)**<br>👤 [People-11](https://github.com/People-11) | Smartisan OS 应用移植计划：把锤子系统的经典应用移植到现代类原生系统上的项目集合与 Wiki，并推荐更现代的复刻版本。<br><sub>锤子移植 · 应用合集 · Wiki · 类原生适配</sub> | [项目主页](https://github.com/People-11/SmartisanOS_APP_Port)<br>🕒 2026-12-26 |
+
+---
+
+## 🪄 HyperOS / MIUI 魔改模块（19）
+
+> Kakashi 的 HyperOS / MIUI 魔改模块合集与 HyperCeiler 等系统增强，统一收在一页方便检索。
+
+> 🔗 [查看独立专题页](https://fuchen365.github.io/mods.html)
+
+### HyperOS 系统增强
+
+| 项目 | 介绍 · 特点 | 发行 · 更新 |
+|---|---|---|
+| **[HyperCeiler](https://github.com/ReChronoRain/HyperCeiler)**<br>👤 [ReChronoRain](https://github.com/ReChronoRain) | 澎湃 OS 的功能增强模块：在 LSPosed 中启用后开关状态栏、控制中心、桌面文件夹、手势与系统应用的众多定制项；当前基于 HyperOS 3（Android 16）适配，旧版 MIUI 需用 1.3.130 分支。<br><sub>LSPosed 模块 · HyperOS 增强 · 状态栏 / 控制中心 · 桌面与手势 · 功能开关</sub> | [Releases](https://github.com/ReChronoRain/HyperCeiler/releases)<br>🕒 2026-12-29 |
+
+### Kakashi · HyperOS 魔改
+
+| 项目 | 介绍 · 特点 | 发行 · 更新 |
+|---|---|---|
+| **[HyperOS-Rust-Launcher-Mod](https://gitlab.com/mods-center/HyperOS-Rust-Launcher-Mod)** <sup>GitLab</sup><br>👤 [Kakashi](https://gitlab.com/kakashi1v1) | Kakashi 面向 HyperOS 4 的新版桌面魔改：针对 Rust/Flutter 版 com.miui.home 做二进制补丁，附带 HyperLauncherExt 设置应用，可实时调整 Dock 背景与材质、柔光玻璃、搜索胶囊、图标 / 小组件 / 最近任务等；需 HyperOS 4 与 arm64，支持 Magisk / KernelSU / APatch。<br><sub>HyperOS 4 · Rust/Flutter 桌面 · HyperLauncherExt · Dock / 柔光玻璃 · 模块</sub> | [下载页](https://modscenter.org/modules/hyperos-rust-launcher-mod)<br>🕒 2026-12-25 |
+| **[HyperOS-Package-Installer](https://gitlab.com/mods-center/HyperOS-Package-Installer)** <sup>GitLab</sup><br>👤 [Kakashi](https://gitlab.com/kakashi1v1) | HyperOS 自带包安装器的魔改版：新 UI 展示更完整的应用信息，允许安装系统应用，去掉广告与弹窗，适配 HyperOS 4（5.5.4.0.0 底包）。<br><sub>HyperOS 4 · 新 UI · 系统应用安装 · 去广告 · 模块</sub> | [下载页](https://modscenter.org/modules/hyperos-package-installer)<br>🕒 2026-11-25 |
+| **[HyperOS-Theme-Manager](https://gitlab.com/mods-center/HyperOS-Theme-Manager)** <sup>GitLab</sup><br>👤 [Kakashi](https://gitlab.com/kakashi1v1) | HyperOS 主题应用魔改：可切换多个主题服务器、解锁付费主题与 AI 壁纸、导入第三方主题、启用超级图标和超级小组件，并给低端机开放高端机特性。<br><sub>主题服务器 · 付费主题 · AI 壁纸 · 超级图标/组件 · 模块</sub> | [下载页](https://modscenter.org/modules/hyperos-theme-manager)<br>🕒 2026-12-25 |
+| **[HyperOS-AOD](https://gitlab.com/mods-center/HyperOS-AOD)** <sup>GitLab</sup><br>👤 [Kakashi](https://gitlab.com/kakashi1v1) | HyperOS 息屏显示与锁屏编辑器魔改：全设备解锁杂志（景深）与动物风格、AI 动态壁纸、更多大号时钟、常亮 / 智能 AOD，并支持 IPS 屏幕。<br><sub>息屏显示 · 景深/动物样式 · AI 动态壁纸 · 大时钟 · 模块</sub> | [下载页](https://modscenter.org/modules/hyperos-aod)<br>🕒 2026-12-25 |
+| **[HyperOS-App-Vault](https://gitlab.com/mods-center/HyperOS-App-Vault)** <sup>GitLab</sup><br>👤 [Kakashi](https://gitlab.com/kakashi1v1) | HyperOS 负一屏（App Vault）魔改：解锁高端机小组件与功能，支持在线小组件实时翻译、小组件毛玻璃模糊与模糊强度调节，并扩展主屏小组件。<br><sub>负一屏 · 解锁高端组件 · 实时翻译 · 毛玻璃 · 模块</sub> | [下载页](https://modscenter.org/modules/hyperos-app-vault)<br>🕒 2026-12-25 |
+| **[HyperOS-Security-Center](https://gitlab.com/mods-center/HyperOS-Security-Center)** <sup>GitLab</sup><br>👤 [Kakashi](https://gitlab.com/kakashi1v1) | HyperOS 安全中心魔改：侧边栏加入剪贴板与 Circle to Search 快捷入口、保存短语、两栏布局；视频工具箱加睡眠定时 / 屏蔽通知 / 触摸锁定，支持自定义充电上限、游戏加速额外功能、按应用流量限制与系统应用 Wi-Fi 控制，并去除 root 与账号限制。<br><sub>安全中心 · 侧边栏/视频工具箱 · 充电上限 · Game Turbo · 模块</sub> | [下载页](https://modscenter.org/modules/hyperos-security-center)<br>🕒 2026-12-25 |
+| **[HyperOS-Screen-Recorder](https://gitlab.com/mods-center/HyperOS-Screen-Recorder)** <sup>GitLab</sup><br>👤 [Kakashi](https://gitlab.com/kakashi1v1) | HyperOS 录屏增强：解锁 120fps（原厂限制 90）、录制中暂停 / 继续，支持超级岛（增强 / 原版）与悬浮窗指示，录制时隐藏状态栏 / 通知 / 岛屿等元素、给视频套设备边框，还能在屏幕上涂鸦；提供 root 模块与 LSPosed（Recorder Plus）两种版本。<br><sub>120fps · 暂停/继续 · 超级岛控制 · 录制隐藏 · 模块 + LSPosed</sub> | [下载页](https://modscenter.org/modules/hyperos-screen-recorder)<br>🕒 2026-12-25 |
+| **[HyperOS-Screenshot-mod](https://gitlab.com/mods-center/HyperOS-Screenshot-mod)** <sup>GitLab</sup><br>👤 [Kakashi](https://gitlab.com/kakashi1v1) | HyperOS 截屏 / 截图编辑器魔改：给截图套任意机型边框、显示应用名胶囊、保存预设并在截屏时自动套用上次选项，不用每次手动进编辑器。<br><sub>截图编辑 · 设备边框 · 应用名胶囊 · 预设自动应用 · 模块</sub> | [下载页](https://modscenter.org/modules/hyperos-screenshot-mod)<br>🕒 2026-11-25 |
+| **[HyperOS-Launcher](https://gitlab.com/mods-center/HyperOS-Launcher)** <sup>GitLab</sup><br>👤 [Kakashi](https://gitlab.com/kakashi1v1) | HyperOS 2/3 桌面魔改（V7.5 为最终版）：小组件堆叠、任意应用超级图标、iOS 风格应用打开动画、图标形状、自适应 Dock 背景、自定义应用名、应用抽屉直接搜索、堆叠最近任务与更好模糊；HyperOS 4 请改用 Rust Launcher Mod。<br><sub>HyperOS 2/3 · 小组件堆叠 · 超级图标 · iOS 动画 · 模块</sub> | [下载页](https://modscenter.org/modules/hyperos-launcher)<br>🕒 2026-12-08 |
+| **[Apk-Protection-Patch](https://gitlab.com/mods-center/Apk-Protection-Patch)** <sup>GitLab</sup><br>👤 [Kakashi](https://gitlab.com/kakashi1v1) | APK 保护补丁：在 Android 13+ 上移除系统对修改版 / 未签名 APK 的签名校验，让它们能作为系统应用运行；AOSP、HyperOS、ColorOS 等 ROM 通用，安装时按本机文件就地修改，也可以自己放 framework.jar / services.jar 让模块打补丁。多数 Mods Center 模块依赖它。<br><sub>去签名校验 · 系统应用 · HyperOS / ColorOS · 离线补丁 · 模块</sub> | [下载页](https://modscenter.org/modules/apk-protection-patch)<br>🕒 2026-12-05 |
+| **[Apk-Signature-Verification-Patch](https://gitlab.com/mods-center/Apk-Signature-Verification-Patch)** <sup>GitLab</sup><br>👤 [Kakashi](https://gitlab.com/kakashi1v1) | 彻底关闭 APK 签名校验：在设备上修改 framework.jar、services.jar 和可选的 miui-services.jar，让修改版应用可以直接安装，不必再装其他模块；支持 Android 16 与 ColorOS，工具全部内置可离线运行。<br><sub>关闭签名校验 · 直接安装修改版 · Android 16 · 离线 · 模块</sub> | [下载页](https://modscenter.org/modules/apk-signature-verification-patch)<br>🕒 2026-12-05 |
+| **[FPS-Limitation-Patcher](https://gitlab.com/mods-center/FPS-Limitation-Patcher)** <sup>GitLab</sup><br>👤 [Kakashi](https://gitlab.com/kakashi1v1) | FPS 限制解除补丁：安装时直接修改设备上的 PowerKeeper，去掉 MIUI/HyperOS 的帧率上限，让游戏更流畅；支持最高 Android 16。<br><sub>解锁帧率 · PowerKeeper · HyperOS / MIUI · Android 16 · 模块</sub> | [下载页](https://modscenter.org/modules/fps-limitation-patcher)<br>🕒 2026-11-25 |
+| **[iOS-Control-Center-HyperOS](https://gitlab.com/mods-center/iOS-Control-Center-HyperOS)** <sup>GitLab</sup><br>👤 [Kakashi](https://gitlab.com/kakashi1v1) | 把 HyperOS 控制中心换成 iOS 风格：连接 / 媒体 / Smart Hub 模块原地展开，果冻动画与开关动画可切换回原版，iOS 音量面板（可关）、玻璃模糊与可调半径、媒体输出设备显示、磁贴分组与 iOS 图标，长按页面进入编辑。<br><sub>iOS 控制中心 · 果冻动画 · 玻璃模糊 · iOS 音量面板 · 模块</sub> | [下载页](https://modscenter.org/modules/ios-control-center)<br>🕒 2026-12-25 |
+| **[ColorOS_Control_Center](https://gitlab.com/mods-center/ColorOS_Control_Center)** <sup>GitLab</sup><br>👤 [Kakashi](https://gitlab.com/kakashi1v1) | ColorOS 风格控制中心：方形可调整大小的磁贴、自由拖拽布局，声音 / 耳机 / 咖啡因磁贴、可调模糊半径、iOS 风格音量面板与动态音乐岛设置；HyperOS 4 适配（HyperOS 3 用 Releases 里的 V4）。<br><sub>ColorOS 风格 · 方形磁贴 · 自由布局 · 模糊调节 · 模块</sub> | [下载页](https://modscenter.org/modules/coloros-control-center)<br>🕒 2026-12-25 |
+| **[FreeStyle-Control-Center](https://gitlab.com/mods-center/FreeStyle-Control-Center)** <sup>GitLab</sup><br>👤 [Kakashi](https://gitlab.com/kakashi1v1) | 解锁 HyperOS FreeStyle 控制中心：任意磁贴可换成不同样式，媒体播放器可展开，扩展电源菜单（Xiaomi.eu 也可用），新增 5G 与重启 SystemUI 磁贴，HyperOS 4 上为每种磁贴样式加毛玻璃；支持 HyperOS 3/4。<br><sub>FreeStyle 控制中心 · 磁贴样式 · 扩展电源菜单 · 5G/RestartUI · 模块</sub> | [下载页](https://modscenter.org/modules/freestyle-control-center)<br>🕒 2026-11-25 |
+| **[Enhanced-keyboard-unlocker](https://gitlab.com/mods-center/Enhanced-keyboard-unlocker)** <sup>GitLab</sup><br>👤 [Kakashi](https://gitlab.com/kakashi1v1) | 解锁 MIUI/HyperOS 增强输入法工具栏，让 Gboard 等第三方输入法也能用：常用栏加入助手与笔记快捷，短语面板颜色跟随键盘，修复 Gboard 底栏颜色并减少 Global ROM 键盘下方空白，可选移除下箭头。<br><sub>输入法工具栏 · Gboard 支持 · 短语面板 · 底栏配色 · 模块</sub> | [下载页](https://modscenter.org/modules/enhanced-keyboard-unlocker)<br>🕒 2026-11-25 |
+
+### Kakashi · MIUI 旧版 Mod
+
+| 项目 | 介绍 · 特点 | 发行 · 更新 |
+|---|---|---|
+| **[Miui_Launcher_Mod](https://gitlab.com/mods-center/Miui_Launcher_Mod)** <sup>GitLab</sup><br>👤 [Kakashi](https://gitlab.com/kakashi1v1) | 旧版 MIUI 13–14 桌面魔改（基于 CN 版）：新 UI 与大量额外选项，测试覆盖 Global/CN/EU ROM；属于 Legacy 项目，Android 11+ 与 Magisk 使用。<br><sub>Legacy · MIUI · MIUI 13–14 · 新 UI · 多区域 ROM · 模块</sub> | [下载页](https://modscenter.org/modules/miui-launcher-mod)<br>🕒 2026-11-25 |
+| **[Lawnchair_Mod](https://gitlab.com/mods-center/Lawnchair_Mod)** <sup>GitLab</sup><br>👤 [Kakashi](https://gitlab.com/kakashi1v1) | 给 MIUI 12–13 或 AOSP（Android 11/12）用的 Lawnchair 系统桌面魔改：附带 LawnExtension 设置应用控制更多偏好，可切换主题图标包，安装时选择 MIUI 或 AOSP。<br><sub>Legacy · MIUI · Lawnchair · LawnExtension · 主题图标包 · 模块</sub> | [下载页](https://modscenter.org/modules/lawnchair-mod)<br>🕒 2026-11-25 |
 
 ---
 
