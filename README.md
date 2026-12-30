@@ -9,10 +9,10 @@
 <p><sub>pissarro · MT6877 · Kernel 4.14/4.19/6.x · HyperOS Port · FOSS</sub></p>
 
 <!-- BADGES:START -->
-[![All](https://img.shields.io/badge/Total-352-24292f?style=for-the-badge)](https://fuchen365.github.io/)
+[![All](https://img.shields.io/badge/Total-361-24292f?style=for-the-badge)](https://fuchen365.github.io/)
 [![AI](https://img.shields.io/badge/AI-16-d2a8ff?style=for-the-badge)](https://fuchen365.github.io/cat/ai.html)
 [![Dev Tools](https://img.shields.io/badge/Dev%20Tools-16-58a6ff?style=for-the-badge)](https://fuchen365.github.io/cat/dev.html)
-[![Dev & Build](https://img.shields.io/badge/Dev%20%26%20Build-23-79c0ff?style=for-the-badge)](https://fuchen365.github.io/cat/build.html)
+[![Dev & Build](https://img.shields.io/badge/Dev%20%26%20Build-32-79c0ff?style=for-the-badge)](https://fuchen365.github.io/cat/build.html)
 [![Self Host](https://img.shields.io/badge/Self%20Host-10-f0883e?style=for-the-badge)](https://fuchen365.github.io/cat/selfhost.html)
 [![Flash Tools](https://img.shields.io/badge/Flash%20Tools-36-39c5cf?style=for-the-badge)](https://fuchen365.github.io/cat/tools.html)
 [![APP](https://img.shields.io/badge/APP-65-3fb950?style=for-the-badge)](https://fuchen365.github.io/cat/apps.html)
@@ -37,7 +37,7 @@
 > [F-Droid 官网](https://f-droid.org/) · [文档](https://f-droid.org/docs/)
 
 <!-- NAV:START -->
-### 站点导航 · 7 大类 / 169 项 + 5 个专题
+### 站点导航 · 7 大类 / 178 项 + 5 个专题
 
 - [Redmi Note 11 Pro 设备专题（29）](https://fuchen365.github.io/device.html)
 - [AOSP 与类原生（77）](https://fuchen365.github.io/aosp.html)
@@ -46,7 +46,7 @@
 - [跨系统运行 · iOS / Android / HarmonyOS（12）](https://fuchen365.github.io/crossos.html)
 - [AI 与大模型（16）](https://fuchen365.github.io/cat/ai.html)
 - [开发者工具与基础设施（16）](https://fuchen365.github.io/cat/dev.html)
-- [App 开发 · 建站 · 服务器（23）](https://fuchen365.github.io/cat/build.html)
+- [App 开发 · 建站 · 服务器（32）](https://fuchen365.github.io/cat/build.html)
 - [自托管与组网（10）](https://fuchen365.github.io/cat/selfhost.html)
 - [刷机与系统工具（36）](https://fuchen365.github.io/cat/tools.html)
 - [日常应用（65）](https://fuchen365.github.io/cat/apps.html)
