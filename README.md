@@ -4,24 +4,25 @@
 
 **ROM 与开源项目收录**
 
-以 Android ROM、类原生系统与设备开发为主线：Redmi Note 11 Pro 类原生 ROM、内核、Recovery 与模块，兼收刷机与系统工具、AI、开发工具、建站、自托管、日常应用、跨系统运行与移植复刻项目。
+以 Android ROM、类原生系统与设备开发为主线：Redmi Note 11 Pro 类原生 ROM、内核、Recovery 与模块，兼收 F-Droid 应用、刷机与系统工具、AI、开发工具、建站、自托管、日常应用、跨系统运行与移植复刻项目。
 
 <p><sub>pissarro · MT6877 · Kernel 4.14/4.19/6.x · HyperOS Port · FOSS</sub></p>
 
 <!-- BADGES:START -->
-[![All](https://img.shields.io/badge/Total-361-24292f?style=for-the-badge)](https://fuchen365.github.io/)
+[![All](https://img.shields.io/badge/Total-375-24292f?style=for-the-badge)](https://fuchen365.github.io/)
 [![AI](https://img.shields.io/badge/AI-16-d2a8ff?style=for-the-badge)](https://fuchen365.github.io/cat/ai.html)
 [![Dev Tools](https://img.shields.io/badge/Dev%20Tools-16-58a6ff?style=for-the-badge)](https://fuchen365.github.io/cat/dev.html)
 [![Dev & Build](https://img.shields.io/badge/Dev%20%26%20Build-32-79c0ff?style=for-the-badge)](https://fuchen365.github.io/cat/build.html)
 [![Self Host](https://img.shields.io/badge/Self%20Host-10-f0883e?style=for-the-badge)](https://fuchen365.github.io/cat/selfhost.html)
 [![Flash Tools](https://img.shields.io/badge/Flash%20Tools-36-39c5cf?style=for-the-badge)](https://fuchen365.github.io/cat/tools.html)
-[![APP](https://img.shields.io/badge/APP-65-3fb950?style=for-the-badge)](https://fuchen365.github.io/cat/apps.html)
+[![APP](https://img.shields.io/badge/APP-79-3fb950?style=for-the-badge)](https://fuchen365.github.io/cat/apps.html)
 [![Closed Free](https://img.shields.io/badge/Closed%20Free-3-80868b?style=for-the-badge)](https://fuchen365.github.io/cat/closed.html)
 [![Device](https://img.shields.io/badge/Redmi%20Note%2011%20Pro-29-1f6feb?style=for-the-badge)](https://fuchen365.github.io/device.html)
 [![AOSP](https://img.shields.io/badge/AOSP-77-d29922?style=for-the-badge)](https://fuchen365.github.io/aosp.html)
 [![Port](https://img.shields.io/badge/Port-23-f0883e?style=for-the-badge)](https://fuchen365.github.io/port.html)
 [![HyperOS Mods](https://img.shields.io/badge/HyperOS%20Mods-19-db61a2?style=for-the-badge)](https://fuchen365.github.io/mods.html)
 [![Cross OS](https://img.shields.io/badge/Cross%20OS-12-6cb6ff?style=for-the-badge)](https://fuchen365.github.io/crossos.html)
+[![F-Droid](https://img.shields.io/badge/F-Droid-41-3fb950?style=for-the-badge)](https://fuchen365.github.io/fdroid.html)
 <!-- BADGES:END -->
 
 [fuchen365.github.io](https://fuchen365.github.io/)
@@ -37,19 +38,20 @@
 > [F-Droid 官网](https://f-droid.org/) · [文档](https://f-droid.org/docs/)
 
 <!-- NAV:START -->
-### 站点导航 · 7 大类 / 178 项 + 5 个专题
+### 站点导航 · 7 大类 / 192 项 + 6 个专题
 
 - [Redmi Note 11 Pro 设备专题（29）](https://fuchen365.github.io/device.html)
 - [AOSP 与类原生（77）](https://fuchen365.github.io/aosp.html)
 - [移植与复刻（23）](https://fuchen365.github.io/port.html)
 - [HyperOS / MIUI 魔改模块（19）](https://fuchen365.github.io/mods.html)
 - [跨系统运行 · iOS / Android / HarmonyOS（12）](https://fuchen365.github.io/crossos.html)
+- [F-Droid（41）](https://fuchen365.github.io/fdroid.html)
 - [AI 与大模型（16）](https://fuchen365.github.io/cat/ai.html)
 - [开发者工具与基础设施（16）](https://fuchen365.github.io/cat/dev.html)
 - [App 开发 · 建站 · 服务器（32）](https://fuchen365.github.io/cat/build.html)
 - [自托管与组网（10）](https://fuchen365.github.io/cat/selfhost.html)
 - [刷机与系统工具（36）](https://fuchen365.github.io/cat/tools.html)
-- [日常应用（65）](https://fuchen365.github.io/cat/apps.html)
+- [日常应用（79）](https://fuchen365.github.io/cat/apps.html)
 - [闭源免费（3）](https://fuchen365.github.io/cat/closed.html)
 
 - [最近更新](https://fuchen365.github.io/updates.html) · [完整清单](https://fuchen365.github.io/projects.html) · [RSS 订阅](https://fuchen365.github.io/feed.xml)
