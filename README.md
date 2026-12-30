@@ -2,9 +2,9 @@
 
 <h1><a href="https://fuchen365.github.io" style="color:inherit;text-decoration:none">fuchen365</a></h1>
 
-**ROM 与开源项目收录**
+**Android ROM 与设备开发资料库**
 
-以 Android ROM、类原生系统与设备开发为主线：Redmi Note 11 Pro 类原生 ROM、内核、Recovery 与模块，MT6877 同平台机型与内核参考，兼收 F-Droid 应用、刷机与系统工具、AI、开发工具、建站、自托管、日常应用、跨系统运行与移植复刻项目。
+Redmi Note 11 Pro（pissarro / MT6877）的类原生内核与 ROM 是这里的主线，顺带整理 MT6877 同平台机型的源码、设备树与固件；其余按 F-Droid、刷机与系统工具、AOSP、移植复刻、跨系统运行及开发建站分列，分类、专题与标签可交叉查找。
 
 <p><sub>pissarro · MT6877 · Kernel 4.14/4.19/6.x · HyperOS Port · FOSS</sub></p>
 
@@ -56,7 +56,7 @@
 - [日常应用（79）](https://fuchen365.github.io/cat/apps.html)
 - [闭源免费（3）](https://fuchen365.github.io/cat/closed.html)
 
-- [最近更新](https://fuchen365.github.io/updates.html) · [完整清单](https://fuchen365.github.io/projects.html) · [RSS 订阅](https://fuchen365.github.io/feed.xml)
+- [标签索引 · 交叉浏览](https://fuchen365.github.io/tags.html) · [最近更新](https://fuchen365.github.io/updates.html) · [完整清单](https://fuchen365.github.io/projects.html) · [RSS 订阅](https://fuchen365.github.io/feed.xml)
 <!-- NAV:END -->
 
 ---
