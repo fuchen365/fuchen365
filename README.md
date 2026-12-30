@@ -429,7 +429,7 @@
 
 ---
 
-## 🤖 AI 与大模型（22）
+## 🤖 AI 与大模型（59）
 
 > 本地推理、模型微调、Agent 框架、向量检索与自托管 AI 界面，覆盖从端侧到服务端的主流开源项目。
 
@@ -443,6 +443,78 @@
 | **[MLX](https://github.com/ml-explore/mlx)**<br>👤 [ml-explore](https://github.com/ml-explore) | MLX：Apple 机器学习研究团队开源的数组框架与大模型推理/微调工具，针对 M 系列芯片的统一内存与 GPU 做了深度优化，Python / Swift / C++ 接口齐全，在 Mac 上本地跑与微调模型效率突出。<br><sub>Apple 开源 · Apple Silicon · 统一内存 · Python/Swift · 本地微调 · 端侧 LLM</sub> | [Releases](https://github.com/ml-explore/mlx/releases)<br>🕒 2026-12-29 |
 | **[ExecuTorch](https://github.com/pytorch/executorch)**<br>👤 [pytorch](https://github.com/pytorch) | ExecuTorch：PyTorch 官方的移动端与边缘设备推理栈，把 PyTorch 模型编译为轻量 .pte 格式运行，支持 Android / iOS / 微控制器与硬件加速后端，是 PyTorch 生态里真正能落地上机的端侧方案。<br><sub>Meta / PyTorch · 端侧推理 · .pte 格式 · Android / iOS · 硬件加速 · 轻量运行时</sub> | [Releases](https://github.com/pytorch/executorch/releases)<br>🕒 2026-12-30 |
 
+### 模型框架与微调
+
+| 项目 | 介绍 · 特点 | 发行 · 更新 |
+|---|---|---|
+| **[Transformers](https://github.com/huggingface/transformers)**<br>👤 [huggingface](https://github.com/huggingface) | Transformers：Hugging Face 维护的预训练模型库，统一封装 Llama、Qwen、Gemma、Whisper、Stable Diffusion 等数百种架构的加载、推理与训练，一行 pipeline 即可调用，是开源 AI 生态的基础设施。<br><sub>Hugging Face · 模型标准库 · 一行推理 · 多模态 · PyTorch / JAX / TF · 生态基石</sub> | [Releases](https://github.com/huggingface/transformers/releases)<br>🕒 2026-12-29 |
+| **[Unsloth](https://github.com/unslothai/unsloth)**<br>👤 [unslothai](https://github.com/unslothai) | Unsloth：用手工编写 Triton 内核优化训练路径的开源微调工具，在单卡上微调 Llama / Qwen / DeepSeek / Gemma 等模型比常规方案快约 2 倍、显存减半，支持 LoRA / QLoRA 并可直接导出 GGUF。<br><sub>Triton 内核 · 微调加速 · 省显存 · LoRA / QLoRA · 导出 GGUF · 单卡可跑</sub> | [Releases](https://github.com/unslothai/unsloth/releases)<br>🕒 2026-12-30 |
+| **[Diffusers](https://github.com/huggingface/diffusers)**<br>👤 [huggingface](https://github.com/huggingface) | Diffusers：Hugging Face 维护的扩散模型库，把 Stable Diffusion、Flux、视频与音频生成模型拆成可组合的 UNet / Transformer / Scheduler 组件，几行代码即可推理、微调或定制采样器。<br><sub>Hugging Face · 扩散模型 · 图像 / 视频生成 · 模块化管线 · LoRA 微调 · Python</sub> | [Releases](https://github.com/huggingface/diffusers/releases)<br>🕒 2026-12-29 |
+| **[PEFT](https://github.com/huggingface/peft)**<br>👤 [huggingface](https://github.com/huggingface) | PEFT：Hugging Face 的参数高效微调库，集成 LoRA、QLoRA、Prefix Tuning、IA3 等方法，只训练极小比例参数就能把大模型适配到特定任务，显存占用大幅下降，消费级显卡也能做微调。<br><sub>Hugging Face · LoRA / QLoRA · 参数高效微调 · 省显存 · 消费级显卡 · Python</sub> | [Releases](https://github.com/huggingface/peft/releases)<br>🕒 2026-12-23 |
+
+### AI 工作台与客户端
+
+| 项目 | 介绍 · 特点 | 发行 · 更新 |
+|---|---|---|
+| **[Open WebUI](https://github.com/open-webui/open-webui)**<br>👤 [open-webui](https://github.com/open-webui) | Open WebUI：开源自托管的本地 AI 聊天 Web 界面，一键对接 Ollama / OpenAI 兼容 API，内置 RAG 文档上传、Web 搜索、prompt 模板、用户与权限管理，单 Docker 容器即可给家里或团队搭出私有 ChatGPT。<br><sub>自托管 · Ollama / OpenAI API · RAG 文档对话 · Svelte · 私有部署 · Docker</sub> | [Releases](https://github.com/open-webui/open-webui/releases)<br>🕒 2026-12-29 |
+| **[RAGFlow](https://github.com/infiniflow/ragflow)**<br>👤 [infiniflow](https://github.com/infiniflow) | RAGFlow：Infiniflow 开源的 Agent 原生检索增强数据库，主打复杂 PDF / 表格 / 扫描件深度解析、模板化分块与引用溯源，提供完整 RAG 与 Agent 工作流能力，适合企业知识库自建。<br><sub>Agent 原生 RAG · 深度文档解析 · 引用溯源 · 知识库 · 自托管 · Go / Python</sub> | [Releases](https://github.com/infiniflow/ragflow/releases)<br>🕒 2026-12-29 |
+| **[LobeHub](https://github.com/lobehub/lobehub)**<br>👤 [lobehub](https://github.com/lobehub) | LobeHub（原 LobeChat）：面向个人与团队的开源 AI Agent 工作台，提供多模型对话、Agent 市场、插件与 MCP 扩展、知识库、文件解析与团队协作空间，可自托管部署，社区生态活跃。<br><sub>Agent 工作台 · 插件 / MCP · 知识库 · 团队协作 · 自托管 · TypeScript</sub> | [Releases](https://github.com/lobehub/lobehub/releases)<br>🕒 2026-12-30 |
+| **[AnythingLLM](https://github.com/Mintplex-Labs/anything-llm)**<br>👤 [Mintplex-Labs](https://github.com/Mintplex-Labs) | AnythingLLM：开源自托管的私有 AI 工作台，把多模型接入、文档知识库（RAG）、工作区与 Agent 工具调用整合在一起，桌面端与 Docker 一键部署，主打「Own your intelligence」的数据自有。<br><sub>自托管 · 私有知识库 · 多模型 · 工作区 · Agent 工具 · 桌面 / Docker</sub> | [Releases](https://github.com/Mintplex-Labs/anything-llm/releases)<br>🕒 2026-12-24 |
+| **[Cherry Studio](https://github.com/CherryHQ/cherry-studio)**<br>👤 [CherryHQ](https://github.com/CherryHQ) | Cherry Studio：最贴近通用 AI 工作台定位的开源桌面客户端，统一接入 OpenAI、Claude、Gemini、DeepSeek、Ollama 等模型，内置知识库、MCP 工具、AI 搜索与自动化工作流，AGPL-3.0 开源，Windows / macOS / Linux 全平台。<br><sub>多模型聚合 · MCP 工具 · 知识库 · 工作流自动化 · 桌面客户端 · AGPL-3.0</sub> | [Releases](https://github.com/CherryHQ/cherry-studio/releases)<br>🕒 2026-12-30 |
+| **[LibreChat](https://github.com/LibreChat-AI/LibreChat)**<br>👤 [LibreChat-AI](https://github.com/LibreChat-AI) | LibreChat：开源自托管的通用 AI 聊天平台，一个界面统一访问 OpenAI、Anthropic、Google、Ollama 等模型，支持多用户权限、Artifacts、Agent 工作流、MCP 与插件，适合团队私有化部署。<br><sub>自托管 · 多模型统一入口 · Agent / MCP · 多用户权限 · Artifacts · TypeScript</sub> | [Releases](https://github.com/LibreChat-AI/LibreChat/releases)<br>🕒 2026-12-30 |
+| **[Chatbox](https://github.com/chatboxai/chatbox)**<br>👤 [chatboxai](https://github.com/chatboxai) | Chatbox：轻量的开源 AI 桌面客户端，Windows / macOS / Linux / 移动端可用，支持 OpenAI 兼容 API、Ollama 本地模型、知识库与绘图插件，界面简洁、上手门槛低。<br><sub>桌面客户端 · 多平台 · 本地模型 · OpenAI 兼容 · 插件 · TypeScript</sub> | [Releases](https://github.com/chatboxai/chatbox/releases)<br>🕒 2026-12-26 |
+| **[FastGPT](https://github.com/labring/FastGPT)**<br>👤 [labring](https://github.com/labring) | FastGPT：Sealos（labring）开源的知识库问答与 AI 工作流平台，可视化编排数据处理、RAG 检索、Agent 与 API 发布，中文生态完善，支持 Docker Compose 一键自托管。<br><sub>知识库问答 · 可视化工作流 · RAG · API 发布 · 中文生态 · 自托管</sub> | [Releases](https://github.com/labring/FastGPT/releases)<br>🕒 2026-12-29 |
+| **[Coze Studio](https://github.com/coze-dev/coze-studio)**<br>👤 [coze-dev](https://github.com/coze-dev) | Coze Studio：字节跳动 Coze 团队以 Apache-2.0 开源的 AI Agent 一站式开发平台，可视化编排 Bot、工作流、插件与知识库，支持多模型接入与一键发布，适合自建类似智能助手的工作台。<br><sub>字节跳动开源 · Apache-2.0 · 可视化 Bot · 工作流 · 插件 / 知识库 · 自托管</sub> | [Releases](https://github.com/coze-dev/coze-studio/releases)<br>🕒 2026-07-29 |
+
+### AI 编码 Agent
+
+| 项目 | 介绍 · 特点 | 发行 · 更新 |
+|---|---|---|
+| **[Codex CLI](https://github.com/openai/codex)**<br>👤 [openai](https://github.com/openai) | Codex CLI：OpenAI 开源并维护的终端 coding agent，Rust 编写，可在本地仓库读代码、改文件、跑命令与执行测试，支持沙箱权限控制与 OpenAI 兼容模型接入，Apache-2.0 许可。<br><sub>OpenAI 开源 · Rust · 终端 Agent · 沙箱执行 · 代码修改 · Apache-2.0</sub> | [Releases](https://github.com/openai/codex/releases)<br>🕒 2026-12-28 |
+| **[Gemini CLI](https://github.com/google-gemini/gemini-cli)**<br>👤 [google-gemini](https://github.com/google-gemini) | Gemini CLI：Google 开源的命令行 AI Agent，把 Gemini 模型接入终端工作流，支持读写文件、执行命令、MCP 工具扩展与代码库理解，TypeScript 编写，可登录账号或接 API Key 使用。<br><sub>Google 开源 · 终端 AI Agent · 编码助手 · MCP 扩展 · TypeScript · 命令行</sub> | [Releases](https://github.com/google-gemini/gemini-cli/releases)<br>🕒 2026-12-30 |
+| **[OpenHands](https://github.com/OpenHands/OpenHands)**<br>👤 [OpenHands](https://github.com/OpenHands) | OpenHands（原 OpenDevin）：开源 AI 驱动开发平台，给 Agent 提供带终端、浏览器与编辑器的隔离沙箱，能自主读仓库、写代码、跑测试与提交 PR，支持本地或 Docker 部署与多模型接入。<br><sub>端到端开发 Agent · 隔离沙箱 · 浏览器 / 终端 · 多模型 · 自托管 · TypeScript</sub> | [Releases](https://github.com/OpenHands/OpenHands/releases)<br>🕒 2026-12-29 |
+| **[Cline](https://github.com/cline/cline)**<br>👤 [cline](https://github.com/cline) | Cline：VS Code 扩展形态的自主编码 Agent，能把文件编辑、终端命令、浏览器与 MCP 工具串成任务链，每步操作可人工审批，支持任意 OpenAI 兼容模型与本地模型，也可作为 SDK / CLI 使用。<br><sub>VS Code 扩展 · 自主编码 · MCP 工具 · 人工确认 · 多模型 · TypeScript</sub> | [Releases](https://github.com/cline/cline/releases)<br>🕒 2026-12-23 |
+| **[Aider](https://github.com/Aider-AI/aider)**<br>👤 [Aider-AI](https://github.com/Aider-AI) | Aider：终端里的 AI pair programming 工具，把仓库上下文送入模型后直接编辑多个文件、自动运行测试并生成规范的 Git commit，支持几乎全部主流模型与本地模型，是终端编码 Agent 的早期代表。<br><sub>终端结对编程 · Git 自动提交 · 多文件编辑 · 多模型 · 经典项目 · Python</sub> | [Releases](https://github.com/Aider-AI/aider/releases)<br>🕒 2026-05-22 |
+| **[Continue](https://github.com/continuedev/continue)**<br>👤 [continuedev](https://github.com/continuedev) | Continue：开源的代码助手与 coding agent，支持 VS Code / JetBrains，可接入 Ollama 本地模型或云端模型，配置与 prompt 全部本地可定制，支持 @ 文件引用、工具调用与自动化代理模式。<br><sub>IDE 扩展 · 本地模型 · 高度可定制 · 工具调用 · 代码补全 · TypeScript</sub> | [Releases](https://github.com/continuedev/continue/releases)<br>🕒 2026-12-28 |
+| **[Qwen Code](https://github.com/QwenLM/qwen-code)**<br>👤 [QwenLM](https://github.com/QwenLM) | Qwen Code：阿里云 Qwen 团队开源的 AI coding agent，覆盖终端、IDE、桌面与浏览器，围绕 Qwen3-Coder 优化仓库理解与长上下文编辑，支持 MCP 工具与自定义工作流。<br><sub>阿里通义开源 · 全平台 · Qwen3-Coder · MCP 扩展 · 终端 / IDE · TypeScript</sub> | [Releases](https://github.com/QwenLM/qwen-code/releases)<br>🕒 2026-12-30 |
+| **[Void](https://github.com/voideditor/void)**<br>👤 [voideditor](https://github.com/voideditor) | Void：基于 VS Code 分叉的开源 AI 代码编辑器，主打本地优先与模型自由，支持内联编辑、聊天、代码库索引与自定义模型 / API，是闭源 AI IDE 的开源替代方案之一。<br><sub>AI 原生 IDE · VS Code 分叉 · 模型自由 · 本地优先 · 代码库索引 · 开源替代</sub> | [Releases](https://github.com/voideditor/void/releases)<br>🕒 2026-12-29 |
+
+### 自主 Agent 与浏览器执行
+
+| 项目 | 介绍 · 特点 | 发行 · 更新 |
+|---|---|---|
+| **[Browser Use](https://github.com/browser-use/browser-use)**<br>👤 [browser-use](https://github.com/browser-use) | Browser Use：为 AI Agent 提供浏览器操控能力的开源库，把 DOM 结构化提取与动作执行交给 LLM 决策，支持登录、填表、点击与抓取，常与 LangChain / LangGraph 配合做网页自动化。<br><sub>浏览器操控 · DOM 提取 · 网页自动化 · Agent 工具 · Python · MCP 生态</sub> | [Releases](https://github.com/browser-use/browser-use/releases)<br>🕒 2026-12-28 |
+| **[OpenManus](https://github.com/FoundationAgents/OpenManus)**<br>👤 [FoundationAgents](https://github.com/FoundationAgents) | OpenManus：社区发起的开源通用 AI Agent，复刻 Manus 式的任务分解与工具执行能力，内置浏览器、代码执行与文件操作，可接入多种 LLM，强调「No fortress, purely open ground」。<br><sub>通用自主 Agent · 任务规划 · 浏览器 / 代码执行 · 开源替代 · 多模型 · Python</sub> | [Releases](https://github.com/FoundationAgents/OpenManus/releases)<br>🕒 2026-11-02 |
+| **[Playwright MCP](https://github.com/microsoft/playwright-mcp)**<br>👤 [microsoft](https://github.com/microsoft) | Playwright MCP：Microsoft 开源的 Model Context Protocol 服务器，基于 Playwright 以结构化无障碍树暴露浏览器能力，Claude、Gemini CLI、Cherry Studio 等 MCP 客户端接上后即可让 AI 操作网页。<br><sub>Microsoft 开源 · MCP 协议 · Playwright · 浏览器操控 · 结构化无障碍树 · Apache-2.0</sub> | [Releases](https://github.com/microsoft/playwright-mcp/releases)<br>🕒 2026-12-28 |
+| **[smolagents](https://github.com/huggingface/smolagents)**<br>👤 [huggingface](https://github.com/huggingface) | smolagents：Hugging Face 出品的轻量 Agent 库，核心思想是「让 Agent 用写代码来调用工具」，整个框架代码量小、易读易改，支持本地模型、工具装饰器与沙箱执行，适合学习与快速原型。<br><sub>Hugging Face · 极简实现 · Code Agent · 轻量 · 易定制 · Python</sub> | [Releases](https://github.com/huggingface/smolagents/releases)<br>🕒 2026-12-29 |
+| **[Browser Use WebUI](https://github.com/browser-use/web-ui)**<br>👤 [browser-use](https://github.com/browser-use) | Browser Use WebUI：给 browser-use 配的本地 Web 控制台，在浏览器里选择模型、输入任务、实时查看 Agent 的浏览步骤与截图，不用写代码即可体验网页 AI Agent。<br><sub>Web UI · 可视化 Agent · 浏览器自动化 · 本地运行 · browser-use · Python</sub> | [Releases](https://github.com/browser-use/web-ui/releases)<br>🕒 2026-12-11 |
+| **[E2B](https://github.com/e2b-dev/E2B)**<br>👤 [e2b-dev](https://github.com/e2b-dev) | E2B：给 AI Agent 提供隔离云端沙箱的开源基础设施，毫秒级启动带文件系统、终端、浏览器与代码解释器的环境，让 Agent 安全执行不可信代码，是编码与通用 Agent 的常用执行底座。<br><sub>Agent 沙箱 · 安全隔离 · 代码解释器 · 浏览器环境 · 快速启动 · Python / JS</sub> | [Releases](https://github.com/e2b-dev/E2B/releases)<br>🕒 2026-12-29 |
+
+### Agent 编排与自动化
+
+| 项目 | 介绍 · 特点 | 发行 · 更新 |
+|---|---|---|
+| **[n8n](https://github.com/n8n-io/n8n)**<br>👤 [n8n-io](https://github.com/n8n-io) | n8n：热门的公平许可（Fair-code）工作流自动化平台，用可视化节点串联应用、API、数据库与 AI Agent，内置 LangChain 节点、MCP 与自托管部署，是自动化 + AI 编排的轻量首选。<br><sub>Fair-code · 工作流自动化 · AI Agent 节点 · 400+ 集成 · 自托管 · TypeScript</sub> | [Releases](https://github.com/n8n-io/n8n/releases)<br>🕒 2026-12-30 |
+| **[Dify](https://github.com/langgenius/dify)**<br>👤 [langgenius](https://github.com/langgenius) | Dify：开源的自托管 LLM 应用开发平台，可视化编排 Agent 工作流、Prompt、RAG 知识库与工具插件，兼容 OpenAI / Ollama / 主流国产模型，自带 API 与 Web App，团队搭建 AI 应用省去大量胶水代码。<br><sub>可视化编排 · Agent 工作流 · RAG 知识库 · 多模型接入 · 自托管 · API 发布</sub> | [Releases](https://github.com/langgenius/dify/releases)<br>🕒 2026-12-30 |
+| **[Langflow](https://github.com/langflow-ai/langflow)**<br>👤 [langflow-ai](https://github.com/langflow-ai) | Langflow：开源的可视化 AI 应用构建器，把模型、提示词、工具、向量库与 Agent 做成可连线组件，拖一拖就能搭出 RAG / 多 Agent 流程，并支持导出 API 与 Python 代码。<br><sub>可视化编排 · 拖拽式 · RAG / Agent · API 导出 · Python · 自托管</sub> | [Releases](https://github.com/langflow-ai/langflow/releases)<br>🕒 2026-12-30 |
+| **[MCP Servers](https://github.com/modelcontextprotocol/servers)**<br>👤 [modelcontextprotocol](https://github.com/modelcontextprotocol) | MCP Servers：Anthropic 主导的 Model Context Protocol 官方参考实现，提供文件系统、Git、SQLite、Fetch、Everything 等标准工具服务，让 Claude、Gemini CLI 等 AI 客户端以统一协议接入外部数据与工具。<br><sub>Anthropic · MCP 协议 · 官方参考实现 · 工具调用 · TypeScript / Python · AI 互操作</sub> | [Releases](https://github.com/modelcontextprotocol/servers/releases)<br>🕒 2026-12-26 |
+| **[LiteLLM](https://github.com/BerriAI/litellm)**<br>👤 [BerriAI](https://github.com/BerriAI) | LiteLLM：轻量开源 AI 网关，把 OpenAI、Anthropic、Gemini、Bedrock、Ollama 等上百种模型统一成 OpenAI 格式调用，内置负载均衡、重试、限流、预算与可观测，是 Agent 应用统一接模型的常用层。<br><sub>AI Gateway · 100+ 模型统一 · OpenAI 兼容 · 负载均衡 · 预算控制 · Rust / Python</sub> | [Releases](https://github.com/BerriAI/litellm/releases)<br>🕒 2026-12-30 |
+| **[CrewAI](https://github.com/crewAIInc/crewAI)**<br>👤 [crewAIInc](https://github.com/crewAIInc) | CrewAI：开源的多 Agent 协作框架，把多个 Agent 定义成带角色、目标与工具团队成员，按顺序或层级协同完成研究、写作、分析等流程，API 简洁，是 Python 多 Agent 的常见选择。<br><sub>多 Agent 协作 · 角色分工 · 任务编排 · 工具调用 · Python · 轻量 API</sub> | [Releases](https://github.com/crewAIInc/crewAI/releases)<br>🕒 2026-12-30 |
+| **[LangGraph](https://github.com/langchain-ai/langgraph)**<br>👤 [langchain-ai](https://github.com/langchain-ai) | LangGraph：LangChain 团队开源的 Agent 编排库，用有向图显式描述状态、分支、循环与检查点，支持持久化记忆、断点恢复与人工审核（human-in-the-loop），适合构建可靠的复杂 AI 工作流。<br><sub>LangChain · 图状态机 · 持久化检查点 · 人工介入 · Agent 编排 · Python</sub> | [Releases](https://github.com/langchain-ai/langgraph/releases)<br>🕒 2026-12-30 |
+| **[AgentScope](https://github.com/agentscope-ai/agentscope)**<br>👤 [agentscope-ai](https://github.com/agentscope-ai) | AgentScope：阿里通义实验室发起并开源的多 Agent 框架，强调「看得见、管得住」——内置消息追踪、可视化调试、沙箱工具与分布式部署，适合研究与生产级 Agent 应用。<br><sub>阿里开源 · 多 Agent · 可观测 · 可视化调试 · 沙箱工具 · Python</sub> | [Releases](https://github.com/agentscope-ai/agentscope/releases)<br>🕒 2026-12-29 |
+| **[OpenAI Agents SDK](https://github.com/openai/openai-agents-python)**<br>👤 [openai](https://github.com/openai) | OpenAI Agents SDK：OpenAI 官方开源的多 Agent 工作流框架，核心概念只有 Agent、Handoffs、Guardrails 与 Tracing，代码量小、抽象少，可接入任意兼容 Chat Completions 的模型。<br><sub>OpenAI 官方 · 轻量 SDK · Handoffs · Guardrails · Tracing · Python</sub> | [Releases](https://github.com/openai/openai-agents-python/releases)<br>🕒 2026-12-30 |
+| **[Mastra](https://github.com/mastra-ai/mastra)**<br>👤 [mastra-ai](https://github.com/mastra-ai) | Mastra：面向 TypeScript / Node.js 的开源 AI 框架，提供 Agent、工作流图、记忆、RAG、评测与可观测性，工程化结构清晰，适合把 AI 能力集成进现有 Web 服务。<br><sub>TypeScript · Agent / 工作流 · 记忆与 RAG · 评测 · Node.js · 工程化</sub> | [Releases](https://github.com/mastra-ai/mastra/releases)<br>🕒 2026-12-29 |
+| **[Semantic Kernel](https://github.com/microsoft/semantic-kernel)**<br>👤 [microsoft](https://github.com/microsoft) | Semantic Kernel：Microsoft 开源的企业级 AI 编排 SDK，支持 C# / Python / Java，把提示词、函数、插件与规划器组合成工作流，深度衔接 Azure OpenAI 与微软生态，也支持本地与第三方模型。<br><sub>Microsoft 开源 · 多语言 SDK · 插件 / 规划器 · 企业级 · Azure 生态 · C# / Python</sub> | [Releases](https://github.com/microsoft/semantic-kernel/releases)<br>🕒 2026-12-25 |
+| **[Activepieces](https://github.com/activepieces/activepieces)**<br>👤 [activepieces](https://github.com/activepieces) | Activepieces：开源的工作流与 AI Agent 自动化平台，主打开箱即用的海量连接器与 MCP 支持，可自托管，把企业应用、AI 模型与 Agent 工具串成无人值守流程。<br><sub>工作流自动化 · MCP 生态 · 400+ 连接器 · 自托管 · AI Agent · TypeScript</sub> | [Releases](https://github.com/activepieces/activepieces/releases)<br>🕒 2026-12-29 |
+| **[MCP Python SDK](https://github.com/modelcontextprotocol/python-sdk)**<br>👤 [modelcontextprotocol](https://github.com/modelcontextprotocol) | MCP Python SDK：Model Context Protocol 官方 Python 实现，几行代码就能把本地数据、工具与资源暴露成标准 MCP 服务器或客户端，是给 AI 工作台扩展工具能力的标准入口。<br><sub>Anthropic 官方 · MCP 协议 · Python SDK · 工具暴露 · 客户端 / 服务端 · 标准协议</sub> | [Releases](https://github.com/modelcontextprotocol/python-sdk/releases)<br>🕒 2026-12-23 |
+| **[Google ADK](https://github.com/google/adk-python)**<br>👤 [google](https://github.com/google) | ADK（Agent Development Kit）：Google 开源的代码优先 Agent 框架，用 Python 定义工具、子 Agent、工作流与评估集，内置本地调试 UI，并可一键部署到 Vertex AI，强调可控与可测试。<br><sub>Google 开源 · Agent 框架 · 代码优先 · 多 Agent 编排 · 内置评估 · Python</sub> | [Releases](https://github.com/google/adk-python/releases)<br>🕒 2026-12-29 |
+| **[PydanticAI](https://github.com/pydantic/pydantic-ai)**<br>👤 [pydantic](https://github.com/pydantic) | PydanticAI：Pydantic 官方维护的 Agent 框架，用类型注解定义工具与结构化输出，内置依赖注入、模型无关接口与测试工具，把工程化的确定性带进 LLM 应用开发。<br><sub>Pydantic 团队 · 类型安全 · 结构化输出 · 依赖注入 · 模型无关 · Python</sub> | [Releases](https://github.com/pydantic/pydantic-ai/releases)<br>🕒 2026-12-30 |
+| **[Windmill](https://github.com/windmill-labs/windmill)**<br>👤 [windmill-labs](https://github.com/windmill-labs) | Windmill：Rust 后端的代码优先自动化平台，用 Python / TypeScript / Bash 写脚本即可生成工作流、内部 App 与定时作业，支持 AI Agent 步骤与自托管，性能与资源占用都较轻。<br><sub>Rust · 代码优先 · 工作流 / 内部 App · AI Agent · 自托管 · 脚本即服务</sub> | [Releases](https://github.com/windmill-labs/windmill/releases)<br>🕒 2026-12-29 |
+| **[VoltAgent](https://github.com/VoltAgent/voltagent)**<br>👤 [VoltAgent](https://github.com/VoltAgent) | VoltAgent：面向 TypeScript 生态的开源 Agent 工程平台，提供 Agent 定义、工具与子 Agent 编排、记忆、工作流、评估与调试控制台，方便把 Agent 推向生产。<br><sub>TypeScript · Agent 工程平台 · 子 Agent 编排 · 记忆 / 评估 · 调试控制台 · 开源</sub> | [Releases](https://github.com/VoltAgent/voltagent/releases)<br>🕒 2026-12-21 |
+| **[Strands Agents](https://github.com/strands-agents/harness-sdk)**<br>👤 [strands-agents](https://github.com/strands-agents) | Strands Agents：AWS 开源的 Agent 开发套件，用「模型 + 工具 + 轻量循环」的极简范式构建 Agent，支持多模型、MCP 工具、可观测与端到端控制，TypeScript / Python 双栈。<br><sub>AWS 开源 · 极简 Agent 循环 · MCP 工具 · 多模型 · 可观测 · TypeScript</sub> | [Releases](https://github.com/strands-agents/harness-sdk/releases)<br>🕒 2026-12-29 |
+| **[YouTu Agent](https://github.com/TencentCloudADP/youtu-agent)**<br>👤 [TencentCloudADP](https://github.com/TencentCloudADP) | YouTu Agent（优图 Agent）：腾讯云 ADP 团队开源的 Agent 框架，强调简洁实用与开箱即用，支持规划、工具调用、记忆与多 Agent 协作，可对接多种大模型与业务系统。<br><sub>腾讯开源 · Agent 框架 · 工具调用 · 多 Agent · 规划与记忆 · Python</sub> | [Releases](https://github.com/TencentCloudADP/youtu-agent/releases)<br>🕒 2026-12-09 |
+| **[AutoGen](https://github.com/microsoft/autogen)** <sup>🗄️ 已归档</sup><br>👤 [microsoft](https://github.com/microsoft) | AutoGen：Microsoft Research 发起的对话式多 Agent 编排框架，以可对话 Agent 与群聊式协作见长，曾是多 Agent 研究与应用的重要基座；仓库现已归档停更，仅作历史参考。<br><sub>Microsoft Research · 多 Agent 对话 · 已归档 · 历史参考 · Python · 只读</sub> | [Releases](https://github.com/microsoft/autogen/releases)<br>🕒 2026-11-12 |
+
 ### 推理服务与加速
 
 | 项目 | 介绍 · 特点 | 发行 · 更新 |
@@ -450,25 +522,6 @@
 | **[vLLM](https://github.com/vllm-project/vllm)**<br>👤 [vllm-project](https://github.com/vllm-project) | vLLM：由 UC Berkeley 发起、现由 vLLM 基金会维护的高吞吐推理引擎，核心 PagedAttention 大幅降低 KV Cache 显存浪费，提供 OpenAI 兼容 API，连续批处理让自建模型服务的并发吞吐显著提升。<br><sub>PagedAttention · 高吞吐 · OpenAI 兼容 API · 连续批处理 · 自建推理服务 · Python</sub> | [Releases](https://github.com/vllm-project/vllm/releases)<br>🕒 2026-12-30 |
 | **[SGLang](https://github.com/sgl-project/sglang)**<br>👤 [sgl-project](https://github.com/sgl-project) | SGLang：面向 LLM / VLM / Agent 的高性能服务框架，RadixAttention 自动复用多轮对话与 Agent 的公共前缀 KV 缓存，配合结构化输出与推测解码，高并发场景下吞吐表现突出。<br><sub>RadixAttention · 前缀缓存 · Agent 服务 · 结构化输出 · 高吞吐 · Python</sub> | [Releases](https://github.com/sgl-project/sglang/releases)<br>🕒 2026-12-30 |
 | **[Triton](https://github.com/triton-lang/triton)**<br>👤 [triton-lang](https://github.com/triton-lang) | Triton：OpenAI 开源的 GPU kernel 编译器，让开发者用接近 Python 的语法写出接近手写 CUDA 性能的矩阵乘与注意力算子，被 PyTorch、vLLM、FlashAttention 等广泛用作底层加速基石。<br><sub>OpenAI 开源 · GPU 内核 · Python 语法 · 算子优化 · 编译器 · MLIR</sub> | [Releases](https://github.com/triton-lang/triton/releases)<br>🕒 2026-12-26 |
-
-### 模型框架与微调
-
-| 项目 | 介绍 · 特点 | 发行 · 更新 |
-|---|---|---|
-| **[Transformers](https://github.com/huggingface/transformers)**<br>👤 [huggingface](https://github.com/huggingface) | Transformers：Hugging Face 维护的预训练模型库，统一封装 Llama、Qwen、Gemma、Whisper、Stable Diffusion 等数百种架构的加载、推理与训练，一行 pipeline 即可调用，是开源 AI 生态的基础设施。<br><sub>Hugging Face · 模型标准库 · 一行推理 · 多模态 · PyTorch / JAX / TF · 生态基石</sub> | [Releases](https://github.com/huggingface/transformers/releases)<br>🕒 2026-12-29 |
-| **[PEFT](https://github.com/huggingface/peft)**<br>👤 [huggingface](https://github.com/huggingface) | PEFT：Hugging Face 的参数高效微调库，集成 LoRA、QLoRA、Prefix Tuning、IA3 等方法，只训练极小比例参数就能把大模型适配到特定任务，显存占用大幅下降，消费级显卡也能做微调。<br><sub>Hugging Face · LoRA / QLoRA · 参数高效微调 · 省显存 · 消费级显卡 · Python</sub> | [Releases](https://github.com/huggingface/peft/releases)<br>🕒 2026-12-23 |
-| **[Unsloth](https://github.com/unslothai/unsloth)**<br>👤 [unslothai](https://github.com/unslothai) | Unsloth：用手工编写 Triton 内核优化训练路径的开源微调工具，在单卡上微调 Llama / Qwen / DeepSeek / Gemma 等模型比常规方案快约 2 倍、显存减半，支持 LoRA / QLoRA 并可直接导出 GGUF。<br><sub>Triton 内核 · 微调加速 · 省显存 · LoRA / QLoRA · 导出 GGUF · 单卡可跑</sub> | [Releases](https://github.com/unslothai/unsloth/releases)<br>🕒 2026-12-30 |
-| **[Diffusers](https://github.com/huggingface/diffusers)**<br>👤 [huggingface](https://github.com/huggingface) | Diffusers：Hugging Face 维护的扩散模型库，把 Stable Diffusion、Flux、视频与音频生成模型拆成可组合的 UNet / Transformer / Scheduler 组件，几行代码即可推理、微调或定制采样器。<br><sub>Hugging Face · 扩散模型 · 图像 / 视频生成 · 模块化管线 · LoRA 微调 · Python</sub> | [Releases](https://github.com/huggingface/diffusers/releases)<br>🕒 2026-12-29 |
-
-### Agent 与开发框架
-
-| 项目 | 介绍 · 特点 | 发行 · 更新 |
-|---|---|---|
-| **[MCP Servers](https://github.com/modelcontextprotocol/servers)**<br>👤 [modelcontextprotocol](https://github.com/modelcontextprotocol) | MCP Servers：Anthropic 主导的 Model Context Protocol 官方参考实现，提供文件系统、Git、SQLite、Fetch、Everything 等标准工具服务，让 Claude、Gemini CLI 等 AI 客户端以统一协议接入外部数据与工具。<br><sub>Anthropic · MCP 协议 · 官方参考实现 · 工具调用 · TypeScript / Python · AI 互操作</sub> | [Releases](https://github.com/modelcontextprotocol/servers/releases)<br>🕒 2026-12-26 |
-| **[Gemini CLI](https://github.com/google-gemini/gemini-cli)**<br>👤 [google-gemini](https://github.com/google-gemini) | Gemini CLI：Google 开源的命令行 AI Agent，把 Gemini 模型接入终端工作流，支持读写文件、执行命令、MCP 工具扩展与代码库理解，TypeScript 编写，可登录账号或接 API Key 使用。<br><sub>Google 开源 · 终端 AI Agent · 编码助手 · MCP 扩展 · TypeScript · 命令行</sub> | [Releases](https://github.com/google-gemini/gemini-cli/releases)<br>🕒 2026-12-30 |
-| **[Google ADK](https://github.com/google/adk-python)**<br>👤 [google](https://github.com/google) | ADK（Agent Development Kit）：Google 开源的代码优先 Agent 框架，用 Python 定义工具、子 Agent、工作流与评估集，内置本地调试 UI，并可一键部署到 Vertex AI，强调可控与可测试。<br><sub>Google 开源 · Agent 框架 · 代码优先 · 多 Agent 编排 · 内置评估 · Python</sub> | [Releases](https://github.com/google/adk-python/releases)<br>🕒 2026-12-29 |
-| **[LangGraph](https://github.com/langchain-ai/langgraph)**<br>👤 [langchain-ai](https://github.com/langchain-ai) | LangGraph：LangChain 团队开源的 Agent 编排库，用有向图显式描述状态、分支、循环与检查点，支持持久化记忆、断点恢复与人工审核（human-in-the-loop），适合构建可靠的复杂 AI 工作流。<br><sub>LangChain · 图状态机 · 持久化检查点 · 人工介入 · Agent 编排 · Python</sub> | [Releases](https://github.com/langchain-ai/langgraph/releases)<br>🕒 2026-12-30 |
-| **[Dify](https://github.com/langgenius/dify)**<br>👤 [langgenius](https://github.com/langgenius) | Dify：开源的自托管 LLM 应用开发平台，可视化编排 Agent 工作流、Prompt、RAG 知识库与工具插件，兼容 OpenAI / Ollama / 主流国产模型，自带 API 与 Web App，团队搭建 AI 应用省去大量胶水代码。<br><sub>可视化编排 · Agent 工作流 · RAG 知识库 · 多模型接入 · 自托管 · API 发布</sub> | [Releases](https://github.com/langgenius/dify/releases)<br>🕒 2026-12-30 |
 
 ### 向量检索与 RAG
 
@@ -481,14 +534,8 @@
 
 | 项目 | 介绍 · 特点 | 发行 · 更新 |
 |---|---|---|
-| **[Whisper](https://github.com/openai/whisper)**<br>👤 [openai](https://github.com/openai) | Whisper：OpenAI 开源的大规模弱监督语音识别模型与训练代码，支持 99 种语言转写、英译中与语音活动检测，准确率与鲁棒性高，是 whisper.cpp / faster-whisper 等轻量推理移植的上游源头。<br><sub>OpenAI 开源 · 语音识别 · 多语种 · 翻译 · 弱监督训练 · Python</sub> | [Releases](https://github.com/openai/whisper/releases)<br>🕒 2026-08-31 |
 | **[ComfyUI](https://github.com/Comfy-Org/ComfyUI)**<br>👤 [Comfy-Org](https://github.com/Comfy-Org) | ComfyUI：Comfy Org 维护的节点式生成式 AI 工作流工具，把模型加载、条件控制、LoRA、采样与后处理拆成可连线节点，工作流可保存复现与分享，显存控制精细，是 Stable Diffusion / Flux 社区最流行的界面之一。<br><sub>节点工作流 · 扩散模型 · Flux / SD · 显存友好 · 可复现分享 · Python</sub> | [Releases](https://github.com/Comfy-Org/ComfyUI/releases)<br>🕒 2026-12-29 |
-
-### 自托管 AI 界面
-
-| 项目 | 介绍 · 特点 | 发行 · 更新 |
-|---|---|---|
-| **[Open WebUI](https://github.com/open-webui/open-webui)**<br>👤 [open-webui](https://github.com/open-webui) | Open WebUI：开源自托管的本地 AI 聊天 Web 界面，一键对接 Ollama / OpenAI 兼容 API，内置 RAG 文档上传、Web 搜索、prompt 模板、用户与权限管理，单 Docker 容器即可给家里或团队搭出私有 ChatGPT。<br><sub>自托管 · Ollama / OpenAI API · RAG 文档对话 · Svelte · 私有部署 · Docker</sub> | [Releases](https://github.com/open-webui/open-webui/releases)<br>🕒 2026-12-29 |
+| **[Whisper](https://github.com/openai/whisper)**<br>👤 [openai](https://github.com/openai) | Whisper：OpenAI 开源的大规模弱监督语音识别模型与训练代码，支持 99 种语言转写、英译中与语音活动检测，准确率与鲁棒性高，是 whisper.cpp / faster-whisper 等轻量推理移植的上游源头。<br><sub>OpenAI 开源 · 语音识别 · 多语种 · 翻译 · 弱监督训练 · Python</sub> | [Releases](https://github.com/openai/whisper/releases)<br>🕒 2026-08-31 |
 
 ---
 
