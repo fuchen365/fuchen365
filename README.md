@@ -2,7 +2,7 @@
 
 <h1><a href="https://fuchen365.github.io" style="color:inherit;text-decoration:none">fuchen365</a></h1>
 
-**Android ROM 与设备开发资料库**
+**开发资源库**
 
 Redmi Note 11 Pro（pissarro / MT6877）的类原生内核与 ROM 是这里的主线，顺带整理 MT6877 同平台机型的源码、设备树与固件；其余按 F-Droid、刷机与系统工具、AOSP、移植复刻、跨系统运行及开发建站分列，分类、专题与标签可交叉查找。
 
