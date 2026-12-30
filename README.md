@@ -270,7 +270,7 @@
 
 ---
 
-## 📱 收集的 APPS（63）
+## 📱 收集的 APPS（64）
 
 > 输入法、工具、通讯、图库、音乐、天气等日常实用的开源 App。
 
@@ -450,6 +450,12 @@
 | **[GitHub520](https://github.com/521xueweihan/GitHub520)**<br>👤 [521xueweihan](https://github.com/521xueweihan) | GitHub520：无需安装软件，改本地 hosts 就能解决 GitHub 访问慢、图片加载不出来的问题，提供 hosts 文件和 JSON，方便配合各类 hosts 管理工具自动更新。<br><sub>GitHub 加速 · hosts · 图片修复 · 免安装 · 资源工具</sub> | [项目主页](https://github.com/521xueweihan/GitHub520)<br>🕒 2026-12-25 |
 | **[githup](https://github.com/Buwrt/githup)**<br>👤 [Buwrt](https://github.com/Buwrt) | githup：约 350KB 的超轻量第三方 GitHub 客户端。WebView 承载纯前端 SPA + 原生做网络/文件/上传下载，覆盖浏览仓库、Issue/PR、Actions、发 Release，甚至用 Actions 云端打包 APK。<br><sub>GitHub 客户端 · 350KB 轻量 · WebView · Issue/PR · Actions</sub> | [Releases](https://github.com/Buwrt/githup/releases)<br>🕒 2026-12-25 |
 | **[Qihang](https://github.com/xiangyang122485/Qihang)**<br>👤 [xiangyang122485](https://github.com/xiangyang122485) | 启航 GitHub 下载器：粘贴 GitHub 链接就能下载 Release 资产、拉取源码、克隆仓库并浏览仓库页。断点续传、SHA-256 校验、SSH 克隆私有库，加速默认全关、默认直连官方。<br><sub>GitHub 下载器 · Release 下载 · 断点续传 · SHA-256 · 源码克隆</sub> | [Releases](https://github.com/xiangyang122485/Qihang/releases)<br>🕒 2026-11-01 |
+
+### 自托管服务
+
+| 项目 | 介绍 · 特点 | 发行 · 更新 |
+|---|---|---|
+| **[Gitea](https://github.com/go-gitea/gitea)**<br>👤 [go-gitea](https://github.com/go-gitea) | Gitea：用 Go 编写的单二进制轻量自托管 Git 服务，一台低配机器就能自建代码托管平台，覆盖仓库、代码审查、Issue、Wiki、团队权限、包 registry 与内置 Actions CI/CD，是自建 GitHub/GitLab 替代的首选之一。<br><sub>自托管 · Go 单二进制 · Git 托管 · 代码审查 · 包仓库 · Actions CI/CD</sub> | [Releases](https://github.com/go-gitea/gitea/releases)<br>🕒 2026-12-30 |
 
 ### 网站与博客
 
