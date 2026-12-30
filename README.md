@@ -2,11 +2,11 @@
 
 <h1><a href="https://fuchen365.github.io" style="color:inherit;text-decoration:none">fuchen365</a></h1>
 
-**个人与开发实用开源收集**
+**红米Note11Pro·MT6877开源收集**
 
-面向个人使用与开发效率，收录 App 开发、建站、服务器运维与后端组件、AI 工具，以及红米 Note 11 Pro / MT6877 内核、ROM、Recovery、HyperOS 移植、日常应用与 Root 模块。
+内核、ROM、Recovery、HyperOS 移植与 MT6877 内核源码，并收录 App 开发、建站、服务器运维与后端组件，以及 AI 工具、日常应用与 Root 模块。
 
-<p><sub>Dev & Build · Self-Hosted · AI · Android / MT6877 · FOSS</sub></p>
+<p><sub>Android · Kernel 4.14/6.x · MT6877 · HyperOS Port · FOSS</sub></p>
 
 [![Kernel](https://img.shields.io/badge/Kernel-98-ffa657?style=for-the-badge)](https://fuchen365.github.io/#kernel)
 [![ROM](https://img.shields.io/badge/ROM-28-ff7b72?style=for-the-badge)](https://fuchen365.github.io/#roms)
