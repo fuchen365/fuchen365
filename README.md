@@ -13,6 +13,7 @@
 [![APP](https://img.shields.io/badge/APP-56-3fb950?style=for-the-badge)](https://fuchen365.github.io/#apps)
 [![Dev & Build](https://img.shields.io/badge/Dev%20%26%20Build-54-58a6ff?style=for-the-badge)](https://fuchen365.github.io/#build)
 [![Module](https://img.shields.io/badge/Module-53-bc8cff?style=for-the-badge)](https://fuchen365.github.io/#modules)
+[![Closed Free](https://img.shields.io/badge/Closed%20Free-3-80868b?style=for-the-badge)](https://fuchen365.github.io/#closed)
 
 <a href="https://fuchen365.github.io" target="_blank"><b>🌐 打开收藏主页（大卡片 + 搜索 + F-Droid 徽章）</b></a>
 
@@ -23,7 +24,7 @@
 </div>
 
 > ### 🟢 开源软件声明 · Open Source Notice
-> 本站收录以自由及开源软件（FOSS）为主，少量为闭源免费发布；其中 **20** 个可直接在 [F-Droid](https://f-droid.org/) 获取 —— 一个不依赖 Google Play、无需注册开发者账号即可分发的开源应用商店。
+> 本站收录以自由及开源软件（FOSS）为主；**3** 个闭源免费软件单独列示于「🔒 闭源免费」，其中 **20** 个可直接在 [F-Droid](https://f-droid.org/) 获取 —— 一个不依赖 Google Play、无需注册开发者账号即可分发的开源应用商店。
 > [访问 F-Droid](https://f-droid.org/) · [什么是 F-Droid？](https://f-droid.org/docs/)
 
 ---
@@ -546,7 +547,7 @@
 
 ---
 
-## 🛠️ 开发者工具与基础设施（36）
+## 🛠️ 开发者工具与基础设施（35）
 
 > 开发工具链、容器与构建、监控与可观测、安全与密钥、数据与分析，以及多页面站点生成与文档框架。
 
@@ -619,7 +620,6 @@
 | 项目 | 介绍 · 特点 | 发行 · 更新 |
 |---|---|---|
 | **[HelloGitHub](https://github.com/521xueweihan/HelloGitHub)**<br>👤 [521xueweihan](https://github.com/521xueweihan) | HelloGitHub：分享 GitHub 上有趣、入门级开源项目的月刊/清单，中文社区发现好项目的经典资源（star 极高）。属于资源合集，不是 App。<br><sub>资源合集 · 开源月刊 · 入门项目 · 中文社区</sub> | [Releases](https://github.com/521xueweihan/HelloGitHub/releases)<br>🕒 2026-12-28 |
-| **[LLUG-Guides](https://github.com/Linux-CN/LLUG-Guides)**<br>👤 [Linux-CN](https://github.com/Linux-CN) | Linux 中国（Linux-CN）维护的 LUG 本地用户组活动组织手册，涵盖活动策划、宣传、场地与执行流程，适合国内开源社区组织者参考。<br><sub>Linux 中国 · LUG · 活动策划 · 社区手册</sub> | [项目主页](https://github.com/Linux-CN/LLUG-Guides)<br>🕒 2023-06-21 |
 | **[degoogle](https://github.com/tycrek/degoogle)** <sup>🗂️ 空仓库</sup> <sup>🗄️ 已归档</sup><br>👤 [tycrek](https://github.com/tycrek) | 一份“去谷歌化”资源清单：列出 Google 产品的开源 / 隐私替代品、隐私技巧与链接。原仓库内容已迁移到作者自建归档站，GitHub 上只剩迁移说明，仓库已空，属于资料合集而非 App。<br><sub>去谷歌清单 · 资源合集 · 隐私指南 · 替代品索引</sub> | [项目主页](https://github.com/tycrek/degoogle)<br>🕒 2025-11-08 |
 
 ### 站点生成与文档框架
@@ -762,7 +762,7 @@
 
 ---
 
-## 📱 日常应用（57）
+## 📱 日常应用（54）
 
 > 输入法、工具、通讯、图库、音乐、天气等日常实用的开源 App。
 
@@ -770,7 +770,6 @@
 
 | 项目 | 介绍 · 特点 | 发行 · 更新 |
 |---|---|---|
-| **[ChenAxic](https://github.com/TGRAsa7/ChenAxic)**<br>👤 [TGRAsa7](https://github.com/TGRAsa7) | ChenAxic：基于 Compose + MIUIX 风格的 Android 线刷/刷机工具 App，支持小米线刷、Fastboot/FastbootD、ADB Sideload、OPPO/Realme/OnePlus 线刷、高通 9008 EDL、刷入 KernelSU。需 root，作者声明为闭源软件。<br><sub>线刷工具 · 9008 EDL · Fastboot · 小米/OPPO · 刷 KernelSU · 闭源软件</sub> | [Releases](https://github.com/TGRAsa7/ChenAxic/releases)<br>🕒 2026-12-29 |
 | **[Droidlog](https://github.com/starf233-2/Droidlog)**<br>👤 [starf233-2](https://github.com/starf233-2) | Android 日志采集与分析桌面应用（Windows/macOS/Linux）：一根数据线把 logcat、内核日志、崩溃现场、Recovery 日志收进一个可过滤、可标记、可导出的窗口。内置 adb，Tauri+Rust 开发，不是手机 App。<br><sub>桌面工具 · 日志分析 · 崩溃取证 · 内置 adb · Tauri+Rust · 跨平台</sub> | [Releases](https://github.com/starf233-2/Droidlog/releases)<br>🕒 2026-10-07 |
 | **[DNA-Android-CN](https://github.com/nidiyy45/DNA-Android-CN)**<br>👤 [nidiyy45](https://github.com/nidiyy45) | DNA-Android 简体中文汉化版 —— 一款手机上就能用的"ROM 工具箱 App"：直接在 Android 设备上解包/重新打包/修补/修改系统镜像（bin/dat/img/zstd/super 等格式），调整 ext4 分区大小，无需电脑，是玩机折腾分区的利器。<br><sub>ROM 工具箱 · 手机端解包打包 · 中文汉化 · 免电脑 · 分区镜像修改 · ext4 调整</sub> | [Releases](https://github.com/nidiyy45/DNA-Android-CN/releases)<br>🕒 2026-10-17 |
 | **[DNA-desktop](https://github.com/lanweikayu/DNA-desktop)**<br>👤 [lanweikayu](https://github.com/lanweikayu) | DNA-Android 的 Linux 桌面工作台，面向 ROM 开发者，基于 Avalonia UI（.NET 10）+ x86_64 原生工具链，装后终端输入 DNA 启动。图形化完成镜像解包/打包/编辑：支持 payload.bin、dat/br、img（sparse/ext4/erofs/f2fs/super/kernel）、super 智能分槽，导出权限配置，ext4/erofs/f2fs 合成与格式互转、boot/kernel 重打包，内置带安全沙箱的文件管理器与编辑预览工具。<br><sub>ROM 桌面工作台 · Linux x86_64 · Avalonia/.NET · 镜像解包打包 · super 分槽 · 文件管理器</sub> | [Releases](https://github.com/lanweikayu/DNA-desktop/releases)<br>🕒 2026-12-05 |
@@ -922,12 +921,6 @@
 | **[candy-browser](https://github.com/sk2andy/candy-browser)**<br>👤 [sk2andy](https://github.com/sk2andy) | Candy Browser：手势优先的安卓浏览器，默认用 GeckoView 引擎（可切换系统 WebView），支持在安卓上装 Firefox 扩展、本地隐私工具，还有 iOS WKWebView 版本。Material 3 Expressive 设计。<br><sub>Firefox 扩展 · GeckoView · 手势操作 · 隐私工具 · Material 3 · 可选引擎</sub> | [Releases](https://github.com/sk2andy/candy-browser/releases)<br>🕒 2026-12-29 |
 | **[Acid-Browser](https://github.com/AcidGr/Acid-Browser)**<br>👤 [AcidGr](https://github.com/AcidGr) | Acid Browser：基于系统 WebView 的轻量浏览器，无 AndroidX 和大型 SDK 依赖，内置自主 AI Agent（页内语义树 + 原生触摸操控）、用户脚本、ABP 广告拦截、WebDAV 备份和本地 MCP 网关。<br><sub>轻量浏览器 · AI Agent · 广告拦截 · 用户脚本 · WebDAV · MCP 网关</sub> | [Releases](https://github.com/AcidGr/Acid-Browser/releases)<br>🕒 2026-12-28 |
 
-### 地图与导航
-
-| 项目 | 介绍 · 特点 | 发行 · 更新 |
-|---|---|---|
-| **[atlas-maps](https://github.com/cndichengyu/atlas-maps)**<br>👤 [cndichengyu](https://github.com/cndichengyu) | Atlas Maps（山河地图）：iOS 26 风格的安卓原生苹果地图客户端，采用液态玻璃设计、Android 16 实时活动与 GPU 多线程渲染引擎，主打流畅的路网与地图浏览体验，闭源免费发布，在 GitHub Releases 提供 apk 安装包。<br><sub>iOS 26 风格 · 液态玻璃 · 苹果地图 · Android 16 实时活动 · GPU 多线程 · 闭源免费</sub> | [Releases](https://github.com/cndichengyu/atlas-maps/releases)<br>🕒 2026-12-25 |
-
 ### AI 助手与客户端
 
 | 项目 | 介绍 · 特点 | 发行 · 更新 |
@@ -942,10 +935,18 @@
 | **[android](https://github.com/SmartisanTech/android)**<br>👤 [zhangjizxc](https://github.com/zhangjizxc) | 锤子科技开源的一步（One Step）与大爆炸（Big Bang）功能源码：拖拽跨应用分享、按压文字智能拆词。供其他厂商/ROM 集成，是系统级功能源码，不是可安装的 ROM。<br><sub>锤子开源 · 一步 OneStep · 大爆炸 BigBang · 系统功能源码</sub> | [项目主页](https://github.com/SmartisanTech/android)<br>🕒 2023-01-13 |
 | **[SmartisanOS_APP_Port](https://github.com/People-11/SmartisanOS_APP_Port)**<br>👤 [People-11](https://github.com/People-11) | Smartisan OS 应用移植计划：把锤子系统的经典应用移植到现代类原生系统上的项目集合与 Wiki，并推荐更现代的复刻版本。<br><sub>锤子移植 · 应用合集 · Wiki · 类原生适配</sub> | [项目主页](https://github.com/People-11/SmartisanOS_APP_Port)<br>🕒 2026-12-26 |
 
-### Telegram 客户端
+---
+
+## 🔒 闭源免费（3）
+
+> 免费使用但不公开源码的软件单独列示，便于与自由及开源软件区分；第三方客户端涉及账号权限，请自行评估。
+
+### 闭源免费收录
 
 | 项目 | 介绍 · 特点 | 发行 · 更新 |
 |---|---|---|
+| **[ChenAxic](https://github.com/TGRAsa7/ChenAxic)**<br>👤 [TGRAsa7](https://github.com/TGRAsa7) | ChenAxic：基于 Compose + MIUIX 风格的 Android 线刷/刷机工具 App，支持小米线刷、Fastboot/FastbootD、ADB Sideload、OPPO/Realme/OnePlus 线刷、高通 9008 EDL、刷入 KernelSU。需 root，作者声明为闭源软件。<br><sub>线刷工具 · 9008 EDL · Fastboot · 小米/OPPO · 刷 KernelSU · 闭源软件</sub> | [Releases](https://github.com/TGRAsa7/ChenAxic/releases)<br>🕒 2026-12-29 |
+| **[atlas-maps](https://github.com/cndichengyu/atlas-maps)**<br>👤 [cndichengyu](https://github.com/cndichengyu) | Atlas Maps（山河地图）：iOS 26 风格的安卓原生苹果地图客户端，采用液态玻璃设计、Android 16 实时活动与 GPU 多线程渲染引擎，主打流畅的路网与地图浏览体验，闭源免费发布，在 GitHub Releases 提供 apk 安装包。<br><sub>iOS 26 风格 · 液态玻璃 · 苹果地图 · Android 16 实时活动 · GPU 多线程 · 闭源免费</sub> | [Releases](https://github.com/cndichengyu/atlas-maps/releases)<br>🕒 2026-12-25 |
 | **[Turrit](https://iturrit.com)**<br>👤 [SEASTAR FUTURE](https://iturrit.com) | Turrit：SEASTAR FUTURE 出品的第三方 Telegram 客户端，内置收发消息自动翻译、最多 10 个账号、频道流与视频流、关键词屏蔽和群管理增强；闭源免费发布，重要账号建议仍使用官方客户端。<br><sub>第三方 Telegram · 内置翻译 · 多账号 · 频道流 / 视频流 · 屏蔽过滤 · 闭源免费</sub> | [项目主页](https://iturrit.com)<br>🕒 2026-12-30 |
 
 
