@@ -17,7 +17,7 @@
 [![APP](https://img.shields.io/badge/APP-71-3fb950?style=for-the-badge)](https://fuchen365.github.io/cat/apps.html)
 [![Closed Free](https://img.shields.io/badge/Closed%20Free-3-80868b?style=for-the-badge)](https://fuchen365.github.io/cat/closed.html)
 [![Device](https://img.shields.io/badge/Redmi%20Note%2011%20Pro-167-1f6feb?style=for-the-badge)](https://fuchen365.github.io/device.html)
-[![AOSP](https://img.shields.io/badge/AOSP-66-d29922?style=for-the-badge)](https://fuchen365.github.io/aosp.html)
+[![AOSP](https://img.shields.io/badge/AOSP-77-d29922?style=for-the-badge)](https://fuchen365.github.io/aosp.html)
 [![Port](https://img.shields.io/badge/Port-22-f0883e?style=for-the-badge)](https://fuchen365.github.io/port.html)
 [![HyperOS Mods](https://img.shields.io/badge/HyperOS%20Mods-19-db61a2?style=for-the-badge)](https://fuchen365.github.io/mods.html)
 [![Cross OS](https://img.shields.io/badge/Cross%20OS-12-6cb6ff?style=for-the-badge)](https://fuchen365.github.io/crossos.html)
@@ -39,7 +39,7 @@
 ### 站点导航 · 6 大类 / 138 项 + 5 个专题
 
 - [Redmi Note 11 Pro 设备专题（167）](https://fuchen365.github.io/device.html)
-- [AOSP 与类原生（66）](https://fuchen365.github.io/aosp.html)
+- [AOSP 与类原生（77）](https://fuchen365.github.io/aosp.html)
 - [移植与复刻（22）](https://fuchen365.github.io/port.html)
 - [HyperOS / MIUI 魔改模块（19）](https://fuchen365.github.io/mods.html)
 - [跨系统运行 · iOS / Android / HarmonyOS（12）](https://fuchen365.github.io/crossos.html)
