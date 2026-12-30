@@ -270,7 +270,7 @@
 
 ---
 
-## 📱 收集的 APPS（64）
+## 📱 收集的 APPS（90）
 
 > 输入法、工具、通讯、图库、音乐、天气等日常实用的开源 App。
 
@@ -456,6 +456,62 @@
 | 项目 | 介绍 · 特点 | 发行 · 更新 |
 |---|---|---|
 | **[Gitea](https://github.com/go-gitea/gitea)**<br>👤 [go-gitea](https://github.com/go-gitea) | Gitea：用 Go 编写的单二进制轻量自托管 Git 服务，一台低配机器就能自建代码托管平台，覆盖仓库、代码审查、Issue、Wiki、团队权限、包 registry 与内置 Actions CI/CD，是自建 GitHub/GitLab 替代的首选之一。<br><sub>自托管 · Go 单二进制 · Git 托管 · 代码审查 · 包仓库 · Actions CI/CD</sub> | [Releases](https://github.com/go-gitea/gitea/releases)<br>🕒 2026-12-30 |
+| **[Caddy](https://github.com/caddyserver/caddy)**<br>👤 [caddyserver](https://github.com/caddyserver) | Caddy 2：用 Go 编写的单二进制 HTTP/1-2-3 Web 服务器与反向代理，默认自动 HTTPS（ACME 证书自动签发续期），Caddyfile 配置几行就能起站，零依赖部署，是自建服务与内网反代的首选。<br><sub>单二进制 · 自动 HTTPS · 反向代理 · Caddyfile · 零依赖 · Go</sub> | [Releases](https://github.com/caddyserver/caddy/releases)<br>🕒 2026-12-30 |
+| **[Traefik](https://github.com/traefik/traefik)**<br>👤 [traefik](https://github.com/traefik) | Traefik：Traefik Labs 主导的云原生应用代理，Go 单二进制，自动发现 Docker / Kubernetes 等后端并动态生成路由，内置 Let’s Encrypt、负载均衡与中间件，自托管场景下替代 Nginx 的轻量方案。<br><sub>Traefik Labs · 单二进制 · 自动服务发现 · 反向代理 · 自动 HTTPS · 云原生</sub> | [Releases](https://github.com/traefik/traefik/releases)<br>🕒 2026-12-24 |
+| **[Distribution](https://github.com/distribution/distribution)**<br>👤 [distribution](https://github.com/distribution) | Distribution（Docker Registry）：CNCF 托管、Docker 发起的 OCI 镜像仓库实现，单个 Go 二进制就能搭起私有镜像仓库，支持推送/拉取、缓存与存储后端扩展，是自建 registry 的基础组件。<br><sub>CNCF · Docker 发起 · 私有镜像仓库 · 单二进制 · OCI · 轻量</sub> | [Releases](https://github.com/distribution/distribution/releases)<br>🕒 2026-12-29 |
+| **[step-ca](https://github.com/smallstep/certificates)**<br>👤 [smallstep](https://github.com/smallstep) | step-ca：Smallstep 开源的私有 CA，Go 单二进制部署，可签发 X.509 与 SSH 证书、内置 ACME 协议自动签证书，配合 step CLI 给内网服务和设备做 mTLS 与短时效证书管理，比自建 OpenSSL CA 省事得多。<br><sub>Smallstep · 私有 CA · ACME · X.509 / SSH · mTLS · 单二进制</sub> | [Releases](https://github.com/smallstep/certificates/releases)<br>🕒 2026-12-28 |
+| **[NATS Server](https://github.com/nats-io/nats-server)**<br>👤 [nats-io](https://github.com/nats-io) | NATS Server：CNCF 毕业项目，Go 单二进制的云原生消息中间件，发布/订阅、请求/回复与 JetStream 持久化一应俱全，资源占用极低，适合微服务、边缘设备与 IoT 之间的轻量通信。<br><sub>CNCF · 单二进制 · 发布/订阅 · JetStream · 低资源占用 · Go</sub> | [Releases](https://github.com/nats-io/nats-server/releases)<br>🕒 2026-12-29 |
+
+### 容器与构建
+
+| 项目 | 介绍 · 特点 | 发行 · 更新 |
+|---|---|---|
+| **[Podman](https://github.com/podman-container-tools/podman)**<br>👤 [podman-container-tools](https://github.com/podman-container-tools) | Podman：Red Hat 发起并主导的容器引擎，无需常驻 daemon、原生支持 rootless 运行容器与 Pod，命令与 Docker 高度兼容，还可以直接生成 Kubernetes YAML，单二进制安装，服务器与本地开发都轻巧。<br><sub>Red Hat 主导 · 无守护进程 · Rootless · OCI 兼容 · Pod 管理 · Go</sub> | [Releases](https://github.com/podman-container-tools/podman/releases)<br>🕒 2026-12-26 |
+| **[Skopeo](https://github.com/podman-container-tools/skopeo)**<br>👤 [podman-container-tools](https://github.com/podman-container-tools) | Skopeo：Red Hat 容器工具套件成员，Go 单二进制，直接在远程 registry 之间复制、检查、删除与签名容器镜像，不必先 docker pull 落盘，做镜像同步与离线搬运时又快又省空间。<br><sub>Red Hat · 单二进制 · 远程镜像复制 · 镜像检查 · 签名传输 · 免本地落盘</sub> | [Releases](https://github.com/podman-container-tools/skopeo/releases)<br>🕒 2026-12-19 |
+| **[K3s](https://github.com/k3s-io/k3s)**<br>👤 [k3s-io](https://github.com/k3s-io) | K3s：SUSE（Rancher）开源并通过 CNCF 认证的轻量 Kubernetes 发行版，打包为单个小于 100MB 的二进制，默认替换 etcd 为 SQLite、精简依赖，一台小机器或边缘设备几分钟就能跑起完整 K8s 集群。<br><sub>SUSE / Rancher · 单二进制 · 轻量 K8s · 边缘友好 · SQLite 可选 · CNCF 认证</sub> | [Releases](https://github.com/k3s-io/k3s/releases)<br>🕒 2026-12-24 |
+| **[ko](https://github.com/ko-build/ko)**<br>👤 [ko-build](https://github.com/ko-build) | ko：Google 发起的 Go 容器化工具，单二进制，直接把 Go 源码编译成最小 distroless 镜像并推送到仓库，无需写 Dockerfile、无需本地 Docker daemon，配合 Kubernetes 部署尤其顺手。<br><sub>Google 发起 · 免 Dockerfile · 单二进制 · distroless · Go 容器化 · CI 友好</sub> | [Releases](https://github.com/ko-build/ko/releases)<br>🕒 2026-12-28 |
+| **[Helm](https://github.com/helm/helm)**<br>👤 [helm](https://github.com/helm) | Helm：CNCF 毕业项目，Kubernetes 的事实标准包管理器，用 Chart 模板描述和版本化应用部署，支持安装、升级、回滚与依赖管理，单个 Go 二进制即可使用。<br><sub>CNCF · K8s 包管理 · Chart 模板 · 版本回滚 · 单二进制 · Go</sub> | [Releases](https://github.com/helm/helm/releases)<br>🕒 2026-12-30 |
+| **[Turborepo](https://github.com/vercel/turborepo)**<br>👤 [vercel](https://github.com/vercel) | Turborepo：Vercel 开源并捐赠给 Turborepo 基金会的构建系统，Rust 核心，通过任务依赖图与本地/远程缓存大幅加速 monorepo 的编译、测试和 lint，配置简短，接入现有 npm/pnpm/yarn 工程很快。<br><sub>Vercel 开源 · Rust · Monorepo · 增量缓存 · 任务编排 · 构建加速</sub> | [Releases](https://github.com/vercel/turborepo/releases)<br>🕒 2026-12-29 |
+
+### 监控与可观测
+
+| 项目 | 介绍 · 特点 | 发行 · 更新 |
+|---|---|---|
+| **[Prometheus](https://github.com/prometheus/prometheus)**<br>👤 [prometheus](https://github.com/prometheus) | Prometheus：CNCF 第二个毕业项目， pull 模式采集指标的内置时序数据库与告警引擎，Go 单二进制开箱即用，PromQL 查询语言强大，配合 Grafana 是自建监控的事实标准。<br><sub>CNCF · 时序数据库 · Pull 采集 · PromQL · 告警规则 · 单二进制</sub> | [Releases](https://github.com/prometheus/prometheus/releases)<br>🕒 2026-12-29 |
+| **[Loki](https://github.com/grafana/loki)**<br>👤 [grafana](https://github.com/grafana) | Loki：Grafana Labs 出品的日志聚合系统，设计成「日志界的 Prometheus」——只给标签建索引、日志正文压缩存储，因此比全文索引方案省资源得多，LogQL 查询并与 Grafana 无缝联动，适合自建轻量日志中心。<br><sub>Grafana Labs · 日志聚合 · 标签索引 · 低存储成本 · LogQL · Grafana 集成</sub> | [Releases](https://github.com/grafana/loki/releases)<br>🕒 2026-12-29 |
+| **[Vector](https://github.com/vectordotdev/vector)**<br>👤 [vectordotdev](https://github.com/vectordotdev) | Vector：原 Timber.io 出品、现属 Datadog 的轻量可观测数据管道，Rust 单二进制，吞下指标/日志/追踪后做过滤、解析、转换再路由到 Prometheus、Loki、S3 等下游，内存占用低、吞吐高，可替代笨重的 Logstash/Fluentd。<br><sub>Datadog · Rust 单二进制 · 日志/指标管道 · 高吞吐低内存 · 可编程转换 · 轻量替代</sub> | [Releases](https://github.com/vectordotdev/vector/releases)<br>🕒 2026-12-29 |
+| **[Netdata](https://github.com/netdata/netdata)**<br>👤 [netdata](https://github.com/netdata) | Netdata：Netdata 公司开源的单 Agent 全栈可观测工具，安装后自动发现系统、容器与服务的数百项指标，秒级刷新、内置 Web 面板与异常检测，资源占用小，适合单机与小规模集群的快速排障。<br><sub>Netdata · 秒级实时 · 零配置自动发现 · 内置面板 · 异常检测 · 轻量 Agent</sub> | [Releases](https://github.com/netdata/netdata/releases)<br>🕒 2026-12-30 |
+
+### 安全与密钥
+
+| 项目 | 介绍 · 特点 | 发行 · 更新 |
+|---|---|---|
+| **[Trivy](https://github.com/aquasecurity/trivy)**<br>👤 [aquasecurity](https://github.com/aquasecurity) | Trivy：Aqua Security 开源的 Go 单二进制安全扫描工具，一条命令扫容器镜像、文件系统、Git 仓库、Kubernetes 集群与 IaC 配置，检出 CVE、误配置和泄露密钥，还能生成 SBOM，是 CI 里最省事的安全闸门。<br><sub>Aqua Security · 单二进制 · 漏洞扫描 · 误配置 / 密钥 · SBOM · CI 集成</sub> | [Releases](https://github.com/aquasecurity/trivy/releases)<br>🕒 2026-12-29 |
+| **[Cosign](https://github.com/sigstore/cosign)**<br>👤 [sigstore](https://github.com/sigstore) | Cosign：Sigstore 项目（Linux 基金会 / CNCF）的签名与透明度工具，Go 单二进制，支持对容器镜像和任意二进制做无密钥 keyless 签名（OIDC 身份）+ 公钥签名与校验，给自构建固件/镜像建立可信来源。<br><sub>Sigstore · CNCF · keyless 签名 · 镜像/二进制校验 · 供应链安全 · 单二进制</sub> | [Releases](https://github.com/sigstore/cosign/releases)<br>🕒 2026-12-29 |
+| **[SOPS](https://github.com/getsops/sops)**<br>👤 [getsops](https://github.com/getsops) | SOPS：Mozilla 发起、现由 getsops 维护的 Go 单二进制加密工具，只加密 YAML/JSON/ENV 等文件里的 value 而保留键名可读，支持 age / PGP / KMS 多种后端，配合 GitOps 管理密钥和 CI 机密很顺手。<br><sub>Mozilla 发起 · 单二进制 · 值级加密 · age / KMS · GitOps 友好 · YAML / JSON / ENV</sub> | [Releases](https://github.com/getsops/sops/releases)<br>🕒 2026-12-29 |
+
+### 开发工具链
+
+| 项目 | 介绍 · 特点 | 发行 · 更新 |
+|---|---|---|
+| **[uv](https://github.com/astral-sh/uv)**<br>👤 [astral-sh](https://github.com/astral-sh) | uv：Astral（Ruff 团队）用 Rust 写的 Python 包与项目管理工具，一个单二进制替代 pip / pip-tools / virtualenv / pyenv / poetry 的大半功能，依赖解析与安装比 pip 快一个数量级，还能管理 Python 解释器版本。<br><sub>Astral · Rust 单二进制 · 极速依赖解析 · 虚拟环境 · Python 版本管理 · 替代 pip/poetry</sub> | [Releases](https://github.com/astral-sh/uv/releases)<br>🕒 2026-12-24 |
+| **[Ruff](https://github.com/astral-sh/ruff)**<br>👤 [astral-sh](https://github.com/astral-sh) | Ruff：Astral 用 Rust 实现的 Python 静态检查与代码格式化工具，单个二进制内置数百条规则，兼容 Flake8 / isort / Black / pyupgrade 等主流工具，速度比传统 Python linter 快几十到上百倍，配置集中在 pyproject.toml。<br><sub>Astral · Rust 单二进制 · Linter + Formatter · 数百条规则 · 极速 · 替代 Flake8/Black</sub> | [Releases](https://github.com/astral-sh/ruff/releases)<br>🕒 2026-12-27 |
+| **[Deno](https://github.com/denoland/deno)**<br>👤 [denoland](https://github.com/denoland) | Deno：Deno 公司（Ryan Dahl 创立）用 Rust 构建的 JS/TS 运行时，默认安全沙箱（需显式授权文件与网络）、原生 TypeScript、内置工具链（格式化/lint/测试/打包）与 Web 标准 API，单个可执行文件免配置起步。<br><sub>Deno 公司 · Rust · 默认安全沙箱 · 原生 TypeScript · 内置工具链 · 单二进制</sub> | [Releases](https://github.com/denoland/deno/releases)<br>🕒 2026-12-28 |
+| **[Zed](https://github.com/zed-industries/zed)**<br>👤 [zed-industries](https://github.com/zed-industries) | Zed：Atom 与 Tree-sitter 原班团队（Zed Industries）用 Rust 从零写的高性能代码编辑器，GPU 渲染、GPU 上运行的 Tree-sitter 解析、内置实时协作与 AI 集成，启动和输入延迟极低，支持 macOS / Linux。<br><sub>Zed Industries · Rust · GPU 渲染 · 极低延迟 · Tree-sitter · 多人协作</sub> | [Releases](https://github.com/zed-industries/zed/releases)<br>🕒 2026-12-29 |
+
+### 数据与分析
+
+| 项目 | 介绍 · 特点 | 发行 · 更新 |
+|---|---|---|
+| **[DuckDB](https://github.com/duckdb/duckdb)**<br>👤 [duckdb](https://github.com/duckdb) | DuckDB：由 CWI 数据库组发起、DuckDB 基金会维护的进程内分析型数据库，一个库文件、无需起服务，直接读 Parquet / CSV / JSON 做列式向量化 SQL 分析，是本地数据探索与轻量数仓的明星项目。<br><sub>嵌入式 · 零服务单文件 · 列式向量化 · 直接查 Parquet/CSV · SQL 分析 · C++</sub> | [Releases](https://github.com/duckdb/duckdb/releases)<br>🕒 2026-12-29 |
+| **[Meilisearch](https://github.com/meilisearch/meilisearch)**<br>👤 [meilisearch](https://github.com/meilisearch) | Meilisearch：Meili（法国）公司用 Rust 写的开源搜索引擎，单二进制启动即可提供容错搜索、拼写纠错、同义词、过滤与混合检索，默认 50ms 内返回结果，是自建站内搜索替代 Elasticsearch 的轻量选择。<br><sub>Meili 公司 · Rust 单二进制 · 极速容错搜索 · 混合检索 · 低资源占用 · 自建搜索</sub> | [Releases](https://github.com/meilisearch/meilisearch/releases)<br>🕒 2026-12-29 |
+
+### 网络与组网
+
+| 项目 | 介绍 · 特点 | 发行 · 更新 |
+|---|---|---|
+| **[cloudflared](https://github.com/cloudflare/cloudflared)**<br>👤 [cloudflare](https://github.com/cloudflare) | cloudflared：Cloudflare 官方开源的隧道守护进程，Go 单二进制，从内网主动连出建立加密隧道，把本地/自托管服务安全暴露到公网，无需开放端口、无需公网 IP，自带 Zero Trust 访问策略集成。<br><sub>Cloudflare 官方 · 单二进制 · 内网穿透 · 免公网 IP · Zero Trust · Go</sub> | [Releases](https://github.com/cloudflare/cloudflared/releases)<br>🕒 2026-12-28 |
+| **[Tailscale](https://github.com/tailscale/tailscale)**<br>👤 [tailscale](https://github.com/tailscale) | Tailscale：Tailscale 公司开源（客户端与部分组件 BSD 许可）的Mesh VPN，基于 WireGuard 与 NAT 穿透，登录即把多台设备组成私有网络，无需开端口、无需公网服务器，自托管控制面可用 Headscale。<br><sub>Tailscale 公司 · WireGuard · NAT 穿透 · 零配置组网 · 端到端加密 · Go</sub> | [Releases](https://github.com/tailscale/tailscale/releases)<br>🕒 2026-12-28 |
 
 ### 网站与博客
 
