@@ -270,7 +270,344 @@
 
 ---
 
-## 📱 收集的 APPS（90）
+## 🧩 Root 与系统模块（53）
+
+> Magisk / KernelSU / LSPosed / Xposed 模块与 root 方案。
+
+### Magisk
+
+| 项目 | 介绍 · 特点 | 发行 · 更新 |
+|---|---|---|
+| **[Magisk](https://github.com/topjohnwu/Magisk)**<br>👤 [topjohnwu](https://github.com/topjohnwu) | Magisk —— Android root 的标杆方案：MagiskSU 提供 root、Magisk 模块无侵入修改只读分区、MagiskBoot 解包重打包 boot 镜像、Zygisk 在每个 App 进程运行代码。systemless 改动，OTA 友好。<br><sub>Root 方案 · Magisk 模块 · systemless · Zygisk · OTA 友好</sub> | [Releases](https://github.com/topjohnwu/Magisk/releases)<br>🕒 2026-12-27 |
+
+### KernelSU 及分支
+
+| 项目 | 介绍 · 特点 | 发行 · 更新 |
+|---|---|---|
+| **[KernelSU](https://github.com/tiann/KernelSU)**<br>👤 [tiann](https://github.com/tiann) | KernelSU —— 内核级 root 方案：在内核层实现 su 和权限管理，基于 metamodule 的模块系统，不改动 ramdisk，对 GKI 内核友好。是 Magisk 之外的主流 root 选择。<br><sub>Root 方案 · 内核级 · metamodule · GKI 友好 · 开源</sub> | [Releases](https://github.com/tiann/KernelSU/releases)<br>🕒 2026-12-29 |
+| **[SukiSU-Nova](https://github.com/SukiSU-Nova/SukiSU-Nova)**<br>👤 [ShirkNeko1](https://github.com/ShirkNeko1) | SukiSU Nova：从 KernelSU 演化而来的内核级 root 方案，加入 KPM 支持、内置 Zygisk（NyaZygisk，无需单独装）、App Profile 权限沙盒和主题商店。<br><sub>Root 方案 · KernelSU 衍生 · 内置 Zygisk · KPM · App Profile</sub> | [Releases](https://github.com/SukiSU-Nova/SukiSU-Nova/releases)<br>🕒 2026-12-19 |
+| **[KernelSU-Next](https://github.com/KernelSU-Next/KernelSU-Next)**<br>👤 [KernelSU-Next](https://github.com/KernelSU-Next) | KernelSU 的分支续作：保留内核层 su 与权限管理，模块系统改为基于 metamodule 的可插拔架构，支持非 GKI 与 GKI 内核。<br><sub>KernelSU 分支 · 内核 root · metamodule · 非 GKI / GKI · 活跃更新</sub> | [Releases](https://github.com/KernelSU-Next/KernelSU-Next/releases)<br>🕒 2026-12-30 |
+| **[BakaSU](https://github.com/Baka-SU/BakaSU)**<br>👤 [AlexLiuDev233](https://github.com/AlexLiuDev233) | BakaSU（原 ReSukiSU）：KernelSU 的下游分支，加入个人改动，支持非 GKI 和 GKI 1.0 内核，metamodule 模块系统与 App Profile。<br><sub>Root 方案 · KernelSU 衍生 · 非 GKI · GKI 1.0 · metamodule</sub> | [Releases](https://github.com/Baka-SU/BakaSU/releases)<br>🕒 2026-12-29 |
+
+### APatch
+
+| 项目 | 介绍 · 特点 | 发行 · 更新 |
+|---|---|---|
+| **[APatch](https://github.com/bmax121/APatch)**<br>👤 [bmax121](https://github.com/bmax121) | 基于内核补丁的 root 方案：通过 KernelPatch 给内核打补丁拿到 root，不必依赖设备内核源码；支持类似 Magisk 的 APM 模块与可向内核注入代码的 KPM 模块，管理器界面由 KernelSU 派生而来。<br><sub>内核 root · KernelPatch · APM / KPM · 免内核源码 · Kotlin</sub> | [Releases](https://github.com/bmax121/APatch/releases)<br>🕒 2026-12-22 |
+
+### Xposed 框架
+
+| 项目 | 介绍 · 特点 | 发行 · 更新 |
+|---|---|---|
+| **[LSPosed](https://github.com/LSPosed/LSPosed)**<br>👤 [yujincheng08](https://github.com/yujincheng08) | LSPosed Framework：基于 LSPlant 的 ART Hook 框架，以 Riru/Zygisk 模块形式运行，提供与经典 Xposed 一致的 API。不改动 APK 就能让模块改变系统和应用行为，是安卓增强模块生态的基石。<br><sub>Hook 框架 · Xposed 继承 · LSPosed · Zygisk · ART Hook</sub> | [Releases](https://github.com/LSPosed/LSPosed/releases)<br>🕒 2026-12-29 |
+| **[LSPatch](https://github.com/LSPosed/LSPatch)** <sup>🗄️ 已归档</sup><br>👤 [Dr-TSNG](https://github.com/Dr-TSNG) | LSPatch：从 LSPosed 延伸的免 root Xposed 框架，通过重打包 APK 注入实现模块功能，适合没有 root 的设备。<br><sub>免 Root · Xposed 框架 · APK 注入 · LSPosed 衍生</sub> | [Releases](https://github.com/LSPosed/LSPatch/releases)<br>🕒 2023-12-13 |
+
+### Zygisk 实现
+
+| 项目 | 介绍 · 特点 | 发行 · 更新 |
+|---|---|---|
+| **[ZygiskNext](https://github.com/Dr-TSNG/ZygiskNext)**<br>👤 [Dr-TSNG](https://github.com/Dr-TSNG) | ZygiskNext：独立实现的 Zygisk，给 KernelSU 提供 Zygisk API，也可替代 Magisk 内置 Zygisk（需关闭 Magisk 自带）。是 LSPosed 等框架在 KSU 上运行的基础。<br><sub>Zygisk 实现 · KernelSU · LSPosed 基础 · 独立模块</sub> | [Releases](https://github.com/Dr-TSNG/ZygiskNext/releases)<br>🕒 2026-12-29 |
+
+### 内核级隐藏（SuSFS）
+
+| 项目 | 介绍 · 特点 | 发行 · 更新 |
+|---|---|---|
+| **[susfs4ksu](https://gitlab.com/simonpunk/susfs4ksu)** <sup>GitLab</sup><br>👤 [simonpunk](https://gitlab.com/simonpunk) | SUSFS（susfs4ksu）官方仓库：面向 KernelSU 的内核级 root 隐藏与路径伪装方案，按内核版本维护 kernel-4.14 等分支的补丁和 userspace 工具，支持隐藏挂载、inode 与进程信息等；Rely 内核里的 SUSFS v2.4.0 就是从这里适配来的。<br><sub>SUSFS 官方源 · 内核级隐藏 · KernelSU · 4.14 等分支 · C / Shell</sub> | [下载页](https://gitlab.com/simonpunk/susfs4ksu/-/releases)<br>🕒 2024-10-16 |
+| **[susfs4ksu-module](https://github.com/sidex15/susfs4ksu-module)**<br>👤 [sidex15](https://github.com/sidex15) | susfs4ksu：给打了 SUSFS 补丁的内核用的 KernelSU 模块，安装 ksu_susfs / sus_su 用户态工具和与内核通信的脚本，在内核层实现 root 隐藏（需 SUSFS 1.5.2+ 内核）。<br><sub>Root 隐藏 · SUSFS · KernelSU 模块 · 内核层隐藏 · 防检测</sub> | [Releases](https://github.com/sidex15/susfs4ksu-module/releases)<br>🕒 2026-12-22 |
+| **[BRENE](https://github.com/lvdao222/BRENE)**<br>👤 [lvdao222](https://github.com/lvdao222) | BRENE 中文版：SuSFS WebUI 的汉化 fork，加了 English / 简体中文 语言切换（跟随上游更新），AGPL-3.0 协议。<br><sub>Root 隐藏 · SuSFS WebUI · 中文汉化 · 语言切换 · AGPL</sub> | [Releases](https://github.com/lvdao222/BRENE/releases)<br>🕒 2026-12-25 |
+| **[ReSuSFS](https://github.com/KernelSU-Modules-Repo/ReSuSFS)** <sup>🗄️ 已归档</sup><br>👤 [ahmed-alnassif](https://github.com/ahmed-alnassif) | ReSuSFS：把 SuSFS 变成开箱即用的 KernelSU 模块 + WebUI，内置防检测/隐藏脚本，一键强隐藏，还提供脚本管理器给高级用户，全在 WebUI 里操作。<br><sub>Root 隐藏 · KernelSU 模块 · SuSFS · WebUI · 一键隐藏</sub> | [Releases](https://github.com/KernelSU-Modules-Repo/ReSuSFS/releases)<br>🕒 2026-09-12 |
+
+### VFS 路径重定向
+
+| 项目 | 介绍 · 特点 | 发行 · 更新 |
+|---|---|---|
+| **[nomount](https://github.com/maxsteeel/nomount)**<br>👤 [maxsteeel](https://github.com/maxsteeel) | NoMount：面向 Android 内核的 VFS 路径重定向框架（metamodule）。不同于 Magic Mount/OverlayFS 去改挂载表，它纯在内存中拦截路径解析和目录遍历，注入文件对系统和应用完全透明、不产生任何 mount 记录。<br><sub>内核框架 · VFS 重定向 · metamodule · 无 mount · Root 隐藏基础</sub> | [Releases](https://github.com/maxsteeel/nomount/releases)<br>🕒 2026-12-29 |
+
+### 性能与频率调节
+
+| 项目 | 介绍 · 特点 | 发行 · 更新 |
+|---|---|---|
+| **[mt6877_freq_cap](https://github.com/fenghao520/mt6877_freq_cap)**<br>👤 [fenghao520](https://github.com/fenghao520) | 天玑 920 / MT6877 的 KernelSU 限频模块：走 MTK PPM 原生通道限制 CPU 最高频，日用/游戏双场景自动切档，可自定义 16 个频点，支持熄屏解锁、刷新率管理与深度睡眠。<br><sub>KernelSU 模块 · CPU 限频 · MTK PPM · 日用 / 游戏 · 可自定义频点</sub> | [Releases](https://github.com/fenghao520/mt6877_freq_cap/releases)<br>🕒 2026-10-16 |
+| **[ruby-ultra-tune](https://github.com/official-Arvind/ruby-ultra-tune)**<br>👤 [official-Arvind](https://github.com/official-Arvind) | ruby（Redmi Note 12 Pro 5G，天玑1080 / MT6877）的省电与流畅度模块，兼容 Magisk / KernelSU / APatch 并带 WebUI；不抬高 CPU / GPU 最低频，按负载调 120Hz 与热控，侧重空闲省电和触控响应。<br><sub>KernelSU 模块 · MT6877 · 120Hz 调校 · 热控 · WebUI</sub> | [Releases](https://github.com/official-Arvind/ruby-ultra-tune/releases)<br>🕒 2026-12-27 |
+
+### 安装器模块
+
+| 项目 | 介绍 · 特点 | 发行 · 更新 |
+|---|---|---|
+| **[InstallerX-Revived-AOSP-Module](https://github.com/ByteJuno/InstallerX-Revived-AOSP-Module)**<br>👤 [ByteJuno](https://github.com/ByteJuno) | Magisk / KernelSU / APatch 模块，把 InstallerX Revived 安装成系统默认包安装器（替换 com.android.packageinstaller）。GitHub Actions 每 6 小时同步上游最新版，签名后打包成 AOSP 目录结构。<br><sub>安装器替换 · Magisk/KSU 模块 · InstallerX · 系统应用 · 自动同步</sub> | [Releases](https://github.com/ByteJuno/InstallerX-Revived-AOSP-Module/releases)<br>🕒 2026-12-16 |
+
+### 桌面与系统界面
+
+| 项目 | 介绍 · 特点 | 发行 · 更新 |
+|---|---|---|
+| **[PixelLauncherEnhanced](https://github.com/Mahmud0808/PixelLauncherEnhanced)**<br>👤 [Mahmud0808](https://github.com/Mahmud0808) | Pixel Launcher Enhanced：Xposed 模块，解锁 Pixel Launcher（也完整支持 Launcher3）的各种隐藏功能，自定义桌面外观、图标、手势等，minimal  effort 增强桌面体验。<br><sub>桌面增强 · Xposed 模块 · Pixel Launcher · Launcher3 · 自定义</sub> | [Releases](https://github.com/Mahmud0808/PixelLauncherEnhanced/releases)<br>🕒 2026-12-28 |
+| **[PixelXpert-Next](https://github.com/anirudhgupta109/PixelXpert-Next)**<br>👤 [anirudhgupta109](https://github.com/anirudhgupta109) | PixelXpert-Next：原 PixelXpert 停更后的续作，Xposed + Magisk/KSU 混合模块，给 Pixel 原生 ROM（Android 17+）深度自定义 SystemUI 等，原项目归档后继续维护。<br><sub>系统增强 · Xposed+Magisk · Pixel ROM · SystemUI · 续作维护</sub> | [Releases](https://github.com/anirudhgupta109/PixelXpert-Next/releases)<br>🕒 2026-12-27 |
+| **[AOSPStackingRecent](https://github.com/C70246247/AOSPStackingRecent)**<br>👤 [C70246247](https://github.com/C70246247) | AOSPStackingRecent：Xposed 模块，给 Launcher3 / Pixel Launcher 带来 iOS 风格的卡片堆叠式多任务效果，通过 Hook RecentsView 实现卡片层叠和缩放动画。支持 Android 12-16。<br><sub>多任务增强 · Xposed 模块 · iOS 堆叠 · 卡片动画 · Launcher3</sub> | [Releases](https://github.com/C70246247/AOSPStackingRecent/releases)<br>🕒 2026-05-31 |
+
+### 多任务与侧边栏
+
+| 项目 | 介绍 · 特点 | 发行 · 更新 |
+|---|---|---|
+| **[OneStep4](https://github.com/SangLuoCN/OneStep4)**<br>👤 [SangLuoCN](https://github.com/SangLuoCN) | OneStep4.0：面向 root / 系统特权环境的多应用桌面容器，延续锤子 One Step 的多窗口交互，自身作为系统 Home，主窗口+多个侧边小窗口+应用栏，快速切换真实应用。需 Magisk 模块/systemless 权限。<br><sub>多窗口容器 · 系统 Home · One Step 延续 · Magisk 模块 · 需 Root</sub> | [Releases](https://github.com/SangLuoCN/OneStep4/releases)<br>🕒 2026-08-11 |
+| **[NativeComplements](https://github.com/AIXINJUELUOAI/NativeComplements)**<br>👤 [AIXINJUELUOAI](https://github.com/AIXINJUELUOAI) | 类原生补全计划：给类原生 Android 补上日常功能——小窗、后台管理、游戏模式、弹幕通知、骚扰拦截、防摇一摇、防误触、控制中心调整等。原生设置风格，不依赖无障碍，需 LSPosed（libxposed API 101）。<br><sub>功能补全 · LSPosed 模块 · 类原生适配 · 小窗 · 骚扰拦截</sub> | [Releases](https://github.com/AIXINJUELUOAI/NativeComplements/releases)<br>🕒 2026-12-04 |
+| **[com.hyper.sidebar](https://github.com/Xposed-Modules-Repo/com.hyper.sidebar)**<br>👤 [LAOBILAXI233](https://github.com/LAOBILAXI233) | Van Step：把 SmartisanOS 的 One Step 侧边栏和 Big Bang 拆词以 LSPosed 模块形式带入 HyperOS。边缘滑出查看最近图片/文件/剪贴板并拖拽分享，点按文字炸裂成可点词语。<br><sub>LSPosed 模块 · One Step · Big Bang · HyperOS · 侧边栏</sub> | [Releases](https://github.com/Xposed-Modules-Repo/com.hyper.sidebar/releases)<br>🕒 2026-07-27 |
+
+### 系统动画美化
+
+| 项目 | 介绍 · 特点 | 发行 · 更新 |
+|---|---|---|
+| **[OpenAlive](https://github.com/Maga-King/OpenAlive)**<br>👤 [Maga-King](https://github.com/Maga-King) | OpenAlive：把 Flyme Alive 的息屏-锁屏-桌面连贯动画带到 ColorOS，含魅族动态壁纸、通知光效、Vivo/小米 Alive 壁纸（月球、雪山、地球等），锁屏编辑器加入魅族/澎湃/Vivo 时钟。<br><sub>锁屏美化 · 息屏动画 · 动态壁纸 · ColorOS · Alive 效果</sub> | [Releases](https://github.com/Maga-King/OpenAlive/releases)<br>🕒 2026-12-26 |
+
+### HyperOS 系统增强
+
+| 项目 | 介绍 · 特点 | 发行 · 更新 |
+|---|---|---|
+| **[HyperCeiler](https://github.com/ReChronoRain/HyperCeiler)**<br>👤 [ReChronoRain](https://github.com/ReChronoRain) | 澎湃 OS 的功能增强模块：在 LSPosed 中启用后开关状态栏、控制中心、桌面文件夹、手势与系统应用的众多定制项；当前基于 HyperOS 3（Android 16）适配，旧版 MIUI 需用 1.3.130 分支。<br><sub>LSPosed 模块 · HyperOS 增强 · 状态栏 / 控制中心 · 桌面与手势 · 功能开关</sub> | [Releases](https://github.com/ReChronoRain/HyperCeiler/releases)<br>🕒 2026-12-29 |
+
+### Kakashi · HyperOS 魔改
+
+| 项目 | 介绍 · 特点 | 发行 · 更新 |
+|---|---|---|
+| **[HyperOS-Rust-Launcher-Mod](https://gitlab.com/mods-center/HyperOS-Rust-Launcher-Mod)** <sup>GitLab</sup><br>👤 [Kakashi](https://gitlab.com/kakashi1v1) | Kakashi 面向 HyperOS 4 的新版桌面魔改：针对 Rust/Flutter 版 com.miui.home 做二进制补丁，附带 HyperLauncherExt 设置应用，可实时调整 Dock 背景与材质、柔光玻璃、搜索胶囊、图标 / 小组件 / 最近任务等；需 HyperOS 4 与 arm64，支持 Magisk / KernelSU / APatch。<br><sub>HyperOS 4 · Rust/Flutter 桌面 · HyperLauncherExt · Dock / 柔光玻璃 · 模块</sub> | [下载页](https://modscenter.org/modules/hyperos-rust-launcher-mod)<br>🕒 2026-12-25 |
+| **[HyperOS-Package-Installer](https://gitlab.com/mods-center/HyperOS-Package-Installer)** <sup>GitLab</sup><br>👤 [Kakashi](https://gitlab.com/kakashi1v1) | HyperOS 自带包安装器的魔改版：新 UI 展示更完整的应用信息，允许安装系统应用，去掉广告与弹窗，适配 HyperOS 4（5.5.4.0.0 底包）。<br><sub>HyperOS 4 · 新 UI · 系统应用安装 · 去广告 · 模块</sub> | [下载页](https://modscenter.org/modules/hyperos-package-installer)<br>🕒 2026-11-25 |
+| **[HyperOS-Theme-Manager](https://gitlab.com/mods-center/HyperOS-Theme-Manager)** <sup>GitLab</sup><br>👤 [Kakashi](https://gitlab.com/kakashi1v1) | HyperOS 主题应用魔改：可切换多个主题服务器、解锁付费主题与 AI 壁纸、导入第三方主题、启用超级图标和超级小组件，并给低端机开放高端机特性。<br><sub>主题服务器 · 付费主题 · AI 壁纸 · 超级图标/组件 · 模块</sub> | [下载页](https://modscenter.org/modules/hyperos-theme-manager)<br>🕒 2026-12-25 |
+| **[HyperOS-AOD](https://gitlab.com/mods-center/HyperOS-AOD)** <sup>GitLab</sup><br>👤 [Kakashi](https://gitlab.com/kakashi1v1) | HyperOS 息屏显示与锁屏编辑器魔改：全设备解锁杂志（景深）与动物风格、AI 动态壁纸、更多大号时钟、常亮 / 智能 AOD，并支持 IPS 屏幕。<br><sub>息屏显示 · 景深/动物样式 · AI 动态壁纸 · 大时钟 · 模块</sub> | [下载页](https://modscenter.org/modules/hyperos-aod)<br>🕒 2026-12-25 |
+| **[HyperOS-App-Vault](https://gitlab.com/mods-center/HyperOS-App-Vault)** <sup>GitLab</sup><br>👤 [Kakashi](https://gitlab.com/kakashi1v1) | HyperOS 负一屏（App Vault）魔改：解锁高端机小组件与功能，支持在线小组件实时翻译、小组件毛玻璃模糊与模糊强度调节，并扩展主屏小组件。<br><sub>负一屏 · 解锁高端组件 · 实时翻译 · 毛玻璃 · 模块</sub> | [下载页](https://modscenter.org/modules/hyperos-app-vault)<br>🕒 2026-12-25 |
+| **[HyperOS-Security-Center](https://gitlab.com/mods-center/HyperOS-Security-Center)** <sup>GitLab</sup><br>👤 [Kakashi](https://gitlab.com/kakashi1v1) | HyperOS 安全中心魔改：侧边栏加入剪贴板与 Circle to Search 快捷入口、保存短语、两栏布局；视频工具箱加睡眠定时 / 屏蔽通知 / 触摸锁定，支持自定义充电上限、游戏加速额外功能、按应用流量限制与系统应用 Wi-Fi 控制，并去除 root 与账号限制。<br><sub>安全中心 · 侧边栏/视频工具箱 · 充电上限 · Game Turbo · 模块</sub> | [下载页](https://modscenter.org/modules/hyperos-security-center)<br>🕒 2026-12-25 |
+| **[HyperOS-Screen-Recorder](https://gitlab.com/mods-center/HyperOS-Screen-Recorder)** <sup>GitLab</sup><br>👤 [Kakashi](https://gitlab.com/kakashi1v1) | HyperOS 录屏增强：解锁 120fps（原厂限制 90）、录制中暂停 / 继续，支持超级岛（增强 / 原版）与悬浮窗指示，录制时隐藏状态栏 / 通知 / 岛屿等元素、给视频套设备边框，还能在屏幕上涂鸦；提供 root 模块与 LSPosed（Recorder Plus）两种版本。<br><sub>120fps · 暂停/继续 · 超级岛控制 · 录制隐藏 · 模块 + LSPosed</sub> | [下载页](https://modscenter.org/modules/hyperos-screen-recorder)<br>🕒 2026-12-25 |
+| **[HyperOS-Screenshot-mod](https://gitlab.com/mods-center/HyperOS-Screenshot-mod)** <sup>GitLab</sup><br>👤 [Kakashi](https://gitlab.com/kakashi1v1) | HyperOS 截屏 / 截图编辑器魔改：给截图套任意机型边框、显示应用名胶囊、保存预设并在截屏时自动套用上次选项，不用每次手动进编辑器。<br><sub>截图编辑 · 设备边框 · 应用名胶囊 · 预设自动应用 · 模块</sub> | [下载页](https://modscenter.org/modules/hyperos-screenshot-mod)<br>🕒 2026-11-25 |
+| **[HyperOS-Launcher](https://gitlab.com/mods-center/HyperOS-Launcher)** <sup>GitLab</sup><br>👤 [Kakashi](https://gitlab.com/kakashi1v1) | HyperOS 2/3 桌面魔改（V7.5 为最终版）：小组件堆叠、任意应用超级图标、iOS 风格应用打开动画、图标形状、自适应 Dock 背景、自定义应用名、应用抽屉直接搜索、堆叠最近任务与更好模糊；HyperOS 4 请改用 Rust Launcher Mod。<br><sub>HyperOS 2/3 · 小组件堆叠 · 超级图标 · iOS 动画 · 模块</sub> | [下载页](https://modscenter.org/modules/hyperos-launcher)<br>🕒 2026-12-08 |
+| **[HyperOS-launcher-mod-lite](https://gitlab.com/mods-center/HyperOS-launcher-mod-lite)** <sup>GitLab</sup><br>👤 [Kakashi](https://gitlab.com/kakashi1v1) | HyperOS 桌面魔改的轻量版：面向低端设备优化应用打开动画，支持自定义网格、隐藏应用、堆叠最近任务与选择小组件提供器，保留部分主版本的小组件和性能调整。<br><sub>轻量版 · 低端机 · 自定义网格 · 隐藏应用 · 模块</sub> | [下载页](https://modscenter.org/modules/hyperos-launcher-mod-lite)<br>🕒 2026-11-25 |
+| **[Apk-Protection-Patch](https://gitlab.com/mods-center/Apk-Protection-Patch)** <sup>GitLab</sup><br>👤 [Kakashi](https://gitlab.com/kakashi1v1) | APK 保护补丁：在 Android 13+ 上移除系统对修改版 / 未签名 APK 的签名校验，让它们能作为系统应用运行；AOSP、HyperOS、ColorOS 等 ROM 通用，安装时按本机文件就地修改，也可以自己放 framework.jar / services.jar 让模块打补丁。多数 Mods Center 模块依赖它。<br><sub>去签名校验 · 系统应用 · HyperOS / ColorOS · 离线补丁 · 模块</sub> | [下载页](https://modscenter.org/modules/apk-protection-patch)<br>🕒 2026-12-05 |
+| **[Apk-Signature-Verification-Patch](https://gitlab.com/mods-center/Apk-Signature-Verification-Patch)** <sup>GitLab</sup><br>👤 [Kakashi](https://gitlab.com/kakashi1v1) | 彻底关闭 APK 签名校验：在设备上修改 framework.jar、services.jar 和可选的 miui-services.jar，让修改版应用可以直接安装，不必再装其他模块；支持 Android 16 与 ColorOS，工具全部内置可离线运行。<br><sub>关闭签名校验 · 直接安装修改版 · Android 16 · 离线 · 模块</sub> | [下载页](https://modscenter.org/modules/apk-signature-verification-patch)<br>🕒 2026-12-05 |
+| **[Package-Installer](https://gitlab.com/mods-center/Package-Installer)** <sup>GitLab</sup><br>👤 [Kakashi](https://gitlab.com/kakashi1v1) | 通用新 UI 包安装器：动画界面与 Monet 配色，拖动顶部胶囊展开应用详情，支持安装 .apks / .apkm、应用内更新与跳转应用信息页，不需要允许未知来源或登录小米账号；Android 17 可用。<br><sub>新 UI · Monet 配色 · .apks/.apkm · Android 17 · 模块</sub> | [下载页](https://modscenter.org/modules/package-installer)<br>🕒 2026-11-25 |
+| **[FPS-Limitation-Patcher](https://gitlab.com/mods-center/FPS-Limitation-Patcher)** <sup>GitLab</sup><br>👤 [Kakashi](https://gitlab.com/kakashi1v1) | FPS 限制解除补丁：安装时直接修改设备上的 PowerKeeper，去掉 MIUI/HyperOS 的帧率上限，让游戏更流畅；支持最高 Android 16。<br><sub>解锁帧率 · PowerKeeper · HyperOS / MIUI · Android 16 · 模块</sub> | [下载页](https://modscenter.org/modules/fps-limitation-patcher)<br>🕒 2026-11-25 |
+| **[iOS-Control-Center-HyperOS](https://gitlab.com/mods-center/iOS-Control-Center-HyperOS)** <sup>GitLab</sup><br>👤 [Kakashi](https://gitlab.com/kakashi1v1) | 把 HyperOS 控制中心换成 iOS 风格：连接 / 媒体 / Smart Hub 模块原地展开，果冻动画与开关动画可切换回原版，iOS 音量面板（可关）、玻璃模糊与可调半径、媒体输出设备显示、磁贴分组与 iOS 图标，长按页面进入编辑。<br><sub>iOS 控制中心 · 果冻动画 · 玻璃模糊 · iOS 音量面板 · 模块</sub> | [下载页](https://modscenter.org/modules/ios-control-center)<br>🕒 2026-12-25 |
+| **[ColorOS_Control_Center](https://gitlab.com/mods-center/ColorOS_Control_Center)** <sup>GitLab</sup><br>👤 [Kakashi](https://gitlab.com/kakashi1v1) | ColorOS 风格控制中心：方形可调整大小的磁贴、自由拖拽布局，声音 / 耳机 / 咖啡因磁贴、可调模糊半径、iOS 风格音量面板与动态音乐岛设置；HyperOS 4 适配（HyperOS 3 用 Releases 里的 V4）。<br><sub>ColorOS 风格 · 方形磁贴 · 自由布局 · 模糊调节 · 模块</sub> | [下载页](https://modscenter.org/modules/coloros-control-center)<br>🕒 2026-12-25 |
+| **[FreeStyle-Control-Center](https://gitlab.com/mods-center/FreeStyle-Control-Center)** <sup>GitLab</sup><br>👤 [Kakashi](https://gitlab.com/kakashi1v1) | 解锁 HyperOS FreeStyle 控制中心：任意磁贴可换成不同样式，媒体播放器可展开，扩展电源菜单（Xiaomi.eu 也可用），新增 5G 与重启 SystemUI 磁贴，HyperOS 4 上为每种磁贴样式加毛玻璃；支持 HyperOS 3/4。<br><sub>FreeStyle 控制中心 · 磁贴样式 · 扩展电源菜单 · 5G/RestartUI · 模块</sub> | [下载页](https://modscenter.org/modules/freestyle-control-center)<br>🕒 2026-11-25 |
+| **[Enhanced-keyboard-unlocker](https://gitlab.com/mods-center/Enhanced-keyboard-unlocker)** <sup>GitLab</sup><br>👤 [Kakashi](https://gitlab.com/kakashi1v1) | 解锁 MIUI/HyperOS 增强输入法工具栏，让 Gboard 等第三方输入法也能用：常用栏加入助手与笔记快捷，短语面板颜色跟随键盘，修复 Gboard 底栏颜色并减少 Global ROM 键盘下方空白，可选移除下箭头。<br><sub>输入法工具栏 · Gboard 支持 · 短语面板 · 底栏配色 · 模块</sub> | [下载页](https://modscenter.org/modules/enhanced-keyboard-unlocker)<br>🕒 2026-11-25 |
+
+### Kakashi · MIUI 旧版 Mod
+
+| 项目 | 介绍 · 特点 | 发行 · 更新 |
+|---|---|---|
+| **[Miui_Launcher_Mod](https://gitlab.com/mods-center/Miui_Launcher_Mod)** <sup>GitLab</sup><br>👤 [Kakashi](https://gitlab.com/kakashi1v1) | 旧版 MIUI 13–14 桌面魔改（基于 CN 版）：新 UI 与大量额外选项，测试覆盖 Global/CN/EU ROM；属于 Legacy 项目，Android 11+ 与 Magisk 使用。<br><sub>Legacy · MIUI · MIUI 13–14 · 新 UI · 多区域 ROM · 模块</sub> | [下载页](https://modscenter.org/modules/miui-launcher-mod)<br>🕒 2026-11-25 |
+| **[Lawnchair_Mod](https://gitlab.com/mods-center/Lawnchair_Mod)** <sup>GitLab</sup><br>👤 [Kakashi](https://gitlab.com/kakashi1v1) | 给 MIUI 12–13 或 AOSP（Android 11/12）用的 Lawnchair 系统桌面魔改：附带 LawnExtension 设置应用控制更多偏好，可切换主题图标包，安装时选择 MIUI 或 AOSP。<br><sub>Legacy · MIUI · Lawnchair · LawnExtension · 主题图标包 · 模块</sub> | [下载页](https://modscenter.org/modules/lawnchair-mod)<br>🕒 2026-11-25 |
+
+### 来电与通知
+
+| 项目 | 介绍 · 特点 | 发行 · 更新 |
+|---|---|---|
+| **[CallerID_Module](https://github.com/aksb/CallerID_Module)**<br>👤 [aksb](https://github.com/aksb) | 来电识别/拦截 LSPosed 模块：无需 API Key，解析百度号码查询页，来电弹悬浮窗显示归属地、骚扰标记、企业名称，内置企业号码库本地秒回，可联动 SpamBlocker 拦截骚扰电话。<br><sub>来电识别 · LSPosed 模块 · 骚扰拦截 · 归属地 · 悬浮窗</sub> | [Releases](https://github.com/aksb/CallerID_Module/releases)<br>🕒 2026-10-26 |
+| **[StatusNotificationFold](https://github.com/leyodr9000/StatusNotificationFold)**<br>👤 [leyodr9000](https://github.com/leyodr9000) | 状态通知折叠：给 PixelOS Android 17 通知栏加一个可展开的"状态通知"区，长按通知可收纳进去，按通知渠道保存，点铃铛展开/收起。适配小米 15。<br><sub>通知增强 · LSPosed 模块 · PixelOS 17 · 通知收纳 · SystemUI</sub> | [Releases](https://github.com/leyodr9000/StatusNotificationFold/releases)<br>🕒 2026-12-05 |
+
+### 小米推送
+
+| 项目 | 介绍 · 特点 | 发行 · 更新 |
+|---|---|---|
+| **[MiPushFramework-Unified_Push_Broker](https://github.com/WeiguangTWK/MiPushFramework-Unified_Push_Broker)**<br>👤 [WeiguangTWK](https://github.com/WeiguangTWK) | MiPushFramework：让非 MIUI 系统也能用上小米系统级推送的框架，适配 Neko-LineageOS 的 Push Broker API。App 无需常驻后台即可收推送，更省电省内存。<br><sub>推送框架 · 小米推送 · 非 MIUI · 省电 · Push Broker</sub> | [Releases](https://github.com/WeiguangTWK/MiPushFramework-Unified_Push_Broker/releases)<br>🕒 2026-07-11 |
+
+### 小米云服务
+
+| 项目 | 介绍 · 特点 | 发行 · 更新 |
+|---|---|---|
+| **[micloud-on-anything](https://github.com/flben233/micloud-on-anything)**<br>👤 [flben233](https://github.com/flben233) | Xiaomi Cloud Port Pipeline：把小米 17（HyperOS 3 / Android 16）的小米云服务、相册、录音机移植到任意 AOSP Android 16 设备的 Magisk/KSU 模块构建流水线，含账号 dex 补丁、相册替换、云同步验证。<br><sub>小米云移植 · Magisk/KSU 模块 · AOSP 适配 · 相册云同步 · 构建流水线</sub> | [Releases](https://github.com/flben233/micloud-on-anything/releases)<br>🕒 2026-10-20 |
+| **[miui-cloud-fix](https://github.com/Xcge/miui-cloud-fix)**<br>👤 [Xcge](https://github.com/Xcge) | 小米云服务/相册 PixelOS 适配模块：针对小米 14 Ultra + PixelOS（Android 17），刷入一个 zip 就自动完成账号可见性、权限放行、开机保护等全部补丁，让云服务登录和相册自动同步正常工作。<br><sub>云服务适配 · PixelOS 模块 · 小米相册同步 · 免手动改库 · 刷入即用</sub> | [Releases](https://github.com/Xcge/miui-cloud-fix/releases)<br>🕒 2026-12-26 |
+
+### 小米 AI 适配
+
+| 项目 | 介绍 · 特点 | 发行 · 更新 |
+|---|---|---|
+| **[xiaoi-plus](https://github.com/xuanyuanluoxue/xiaoi-plus)**<br>👤 [xuanyuanluoxue](https://github.com/xuanyuanluoxue) | 小爱同学+：只在自己设备生效的 LSPosed 模块，给小米"超级小爱"换模型、加标记、留本机 MCP 能力桥接口。不修改/重打包/分发小爱任何代码。0.x 预览版。<br><sub>LSPosed 模块 · 小爱同学 · 换模型 · MCP 能力桥 · 预览版</sub> | [Releases](https://github.com/xuanyuanluoxue/xiaoi-plus/releases)<br>🕒 2026-12-29 |
+
+### 钱包与登录适配
+
+| 项目 | 介绍 · 特点 | 发行 · 更新 |
+|---|---|---|
+| **[nfc-wallet-compat](https://github.com/jimmywang620/nfc-wallet-compat)**<br>👤 [jimmywang620](https://github.com/jimmywang620) | OPPO / 一加钱包 AOSP 兼容模块：在类原生 ROM 上运行 OPPO 钱包并支持 NFC 交通卡，补齐 ColorOS 私有框架缺失的兼容行为。已在一加 Ace 3 + PixelOS 验证开卡和刷卡。<br><sub>NFC 兼容 · 钱包适配 · 类原生 ROM · 交通卡 · PixelOS 验证</sub> | [Releases](https://github.com/jimmywang620/nfc-wallet-compat/releases)<br>🕒 2026-12-06 |
+| **[AliLoginCompat](https://github.com/LIghtJUNction/AliLoginCompat)**<br>👤 [LIghtJUNction](https://github.com/LIghtJUNction) | AliLoginCompat（实验版）：LSPosed / Vector 模块，把淘宝拒绝访问的全屏页收起成可关闭的小悬浮球，并提供匹配安全库的 WUA 状态改写实验，尝试解决自动退登。仅兼容性实验，不改账号/设备标识。<br><sub>LSPosed 模块 · 淘宝适配 · 悬浮球 · 登录兼容 · 实验性</sub> | [Releases](https://github.com/LIghtJUNction/AliLoginCompat/releases)<br>🕒 2026-12-13 |
+
+---
+
+## 🤖 AI 与大模型（22）
+
+> 本地推理、模型微调、Agent 框架、向量检索与自托管 AI 界面，覆盖从端侧到服务端的主流开源项目。
+
+### 本地推理与运行时
+
+| 项目 | 介绍 · 特点 | 发行 · 更新 |
+|---|---|---|
+| **[Ollama](https://github.com/ollama/ollama)**<br>👤 [ollama](https://github.com/ollama) | Ollama：把 GGUF / safetensors 模型下载、量化与运行封装成极简 CLI 与本地 API，支持 Llama、DeepSeek、Qwen、Gemma 等主流模型，Mac / Linux / Windows 一键安装，是本地跑大模型门槛最低的入口。<br><sub>本地大模型 · Go · 单二进制 · OpenAI 兼容 API · GGUF · 一行启动</sub> | [Releases](https://github.com/ollama/ollama/releases)<br>🕒 2026-12-30 |
+| **[llama.cpp](https://github.com/ggml-org/llama.cpp)**<br>👤 [ggml-org](https://github.com/ggml-org) | llama.cpp：Georgi Gerganov 发起、ggml 维护的纯 C/C++ 大模型推理引擎，无依赖、支持 CPU/GPU 混合与 1.5~8 bit GGUF 量化，可在树莓派、手机与老旧电脑上跑模型，是 Ollama / LM Studio 等工具的底层核心。<br><sub>C/C++ · GGUF 量化 · CPU/GPU 混合 · 零依赖 · 端侧推理 · ggml</sub> | [Releases](https://github.com/ggml-org/llama.cpp/releases)<br>🕒 2026-12-29 |
+| **[whisper.cpp](https://github.com/ggml-org/whisper.cpp)**<br>👤 [ggml-org](https://github.com/ggml-org) | whisper.cpp：把 OpenAI Whisper 移植到纯 C/C++，无第三方依赖、支持量化与 CoreML / Vulkan / CUDA 加速，几 MB 的二进制就能离线做多语种语音转写与实时字幕，适合端侧与嵌入式设备。<br><sub>C/C++ · 离线语音转写 · Whisper 移植 · 量化 · 低资源占用 · 实时字幕</sub> | [Releases](https://github.com/ggml-org/whisper.cpp/releases)<br>🕒 2026-12-11 |
+| **[MLX](https://github.com/ml-explore/mlx)**<br>👤 [ml-explore](https://github.com/ml-explore) | MLX：Apple 机器学习研究团队开源的数组框架与大模型推理/微调工具，针对 M 系列芯片的统一内存与 GPU 做了深度优化，Python / Swift / C++ 接口齐全，在 Mac 上本地跑与微调模型效率突出。<br><sub>Apple 开源 · Apple Silicon · 统一内存 · Python/Swift · 本地微调 · 端侧 LLM</sub> | [Releases](https://github.com/ml-explore/mlx/releases)<br>🕒 2026-12-29 |
+| **[ExecuTorch](https://github.com/pytorch/executorch)**<br>👤 [pytorch](https://github.com/pytorch) | ExecuTorch：PyTorch 官方的移动端与边缘设备推理栈，把 PyTorch 模型编译为轻量 .pte 格式运行，支持 Android / iOS / 微控制器与硬件加速后端，是 PyTorch 生态里真正能落地上机的端侧方案。<br><sub>Meta / PyTorch · 端侧推理 · .pte 格式 · Android / iOS · 硬件加速 · 轻量运行时</sub> | [Releases](https://github.com/pytorch/executorch/releases)<br>🕒 2026-12-30 |
+
+### 推理服务与加速
+
+| 项目 | 介绍 · 特点 | 发行 · 更新 |
+|---|---|---|
+| **[vLLM](https://github.com/vllm-project/vllm)**<br>👤 [vllm-project](https://github.com/vllm-project) | vLLM：由 UC Berkeley 发起、现由 vLLM 基金会维护的高吞吐推理引擎，核心 PagedAttention 大幅降低 KV Cache 显存浪费，提供 OpenAI 兼容 API，连续批处理让自建模型服务的并发吞吐显著提升。<br><sub>PagedAttention · 高吞吐 · OpenAI 兼容 API · 连续批处理 · 自建推理服务 · Python</sub> | [Releases](https://github.com/vllm-project/vllm/releases)<br>🕒 2026-12-30 |
+| **[SGLang](https://github.com/sgl-project/sglang)**<br>👤 [sgl-project](https://github.com/sgl-project) | SGLang：面向 LLM / VLM / Agent 的高性能服务框架，RadixAttention 自动复用多轮对话与 Agent 的公共前缀 KV 缓存，配合结构化输出与推测解码，高并发场景下吞吐表现突出。<br><sub>RadixAttention · 前缀缓存 · Agent 服务 · 结构化输出 · 高吞吐 · Python</sub> | [Releases](https://github.com/sgl-project/sglang/releases)<br>🕒 2026-12-30 |
+| **[Triton](https://github.com/triton-lang/triton)**<br>👤 [triton-lang](https://github.com/triton-lang) | Triton：OpenAI 开源的 GPU kernel 编译器，让开发者用接近 Python 的语法写出接近手写 CUDA 性能的矩阵乘与注意力算子，被 PyTorch、vLLM、FlashAttention 等广泛用作底层加速基石。<br><sub>OpenAI 开源 · GPU 内核 · Python 语法 · 算子优化 · 编译器 · MLIR</sub> | [Releases](https://github.com/triton-lang/triton/releases)<br>🕒 2026-12-26 |
+
+### 模型框架与微调
+
+| 项目 | 介绍 · 特点 | 发行 · 更新 |
+|---|---|---|
+| **[Transformers](https://github.com/huggingface/transformers)**<br>👤 [huggingface](https://github.com/huggingface) | Transformers：Hugging Face 维护的预训练模型库，统一封装 Llama、Qwen、Gemma、Whisper、Stable Diffusion 等数百种架构的加载、推理与训练，一行 pipeline 即可调用，是开源 AI 生态的基础设施。<br><sub>Hugging Face · 模型标准库 · 一行推理 · 多模态 · PyTorch / JAX / TF · 生态基石</sub> | [Releases](https://github.com/huggingface/transformers/releases)<br>🕒 2026-12-29 |
+| **[PEFT](https://github.com/huggingface/peft)**<br>👤 [huggingface](https://github.com/huggingface) | PEFT：Hugging Face 的参数高效微调库，集成 LoRA、QLoRA、Prefix Tuning、IA3 等方法，只训练极小比例参数就能把大模型适配到特定任务，显存占用大幅下降，消费级显卡也能做微调。<br><sub>Hugging Face · LoRA / QLoRA · 参数高效微调 · 省显存 · 消费级显卡 · Python</sub> | [Releases](https://github.com/huggingface/peft/releases)<br>🕒 2026-12-23 |
+| **[Unsloth](https://github.com/unslothai/unsloth)**<br>👤 [unslothai](https://github.com/unslothai) | Unsloth：用手工编写 Triton 内核优化训练路径的开源微调工具，在单卡上微调 Llama / Qwen / DeepSeek / Gemma 等模型比常规方案快约 2 倍、显存减半，支持 LoRA / QLoRA 并可直接导出 GGUF。<br><sub>Triton 内核 · 微调加速 · 省显存 · LoRA / QLoRA · 导出 GGUF · 单卡可跑</sub> | [Releases](https://github.com/unslothai/unsloth/releases)<br>🕒 2026-12-30 |
+| **[Diffusers](https://github.com/huggingface/diffusers)**<br>👤 [huggingface](https://github.com/huggingface) | Diffusers：Hugging Face 维护的扩散模型库，把 Stable Diffusion、Flux、视频与音频生成模型拆成可组合的 UNet / Transformer / Scheduler 组件，几行代码即可推理、微调或定制采样器。<br><sub>Hugging Face · 扩散模型 · 图像 / 视频生成 · 模块化管线 · LoRA 微调 · Python</sub> | [Releases](https://github.com/huggingface/diffusers/releases)<br>🕒 2026-12-29 |
+
+### Agent 与开发框架
+
+| 项目 | 介绍 · 特点 | 发行 · 更新 |
+|---|---|---|
+| **[MCP Servers](https://github.com/modelcontextprotocol/servers)**<br>👤 [modelcontextprotocol](https://github.com/modelcontextprotocol) | MCP Servers：Anthropic 主导的 Model Context Protocol 官方参考实现，提供文件系统、Git、SQLite、Fetch、Everything 等标准工具服务，让 Claude、Gemini CLI 等 AI 客户端以统一协议接入外部数据与工具。<br><sub>Anthropic · MCP 协议 · 官方参考实现 · 工具调用 · TypeScript / Python · AI 互操作</sub> | [Releases](https://github.com/modelcontextprotocol/servers/releases)<br>🕒 2026-12-26 |
+| **[Gemini CLI](https://github.com/google-gemini/gemini-cli)**<br>👤 [google-gemini](https://github.com/google-gemini) | Gemini CLI：Google 开源的命令行 AI Agent，把 Gemini 模型接入终端工作流，支持读写文件、执行命令、MCP 工具扩展与代码库理解，TypeScript 编写，可登录账号或接 API Key 使用。<br><sub>Google 开源 · 终端 AI Agent · 编码助手 · MCP 扩展 · TypeScript · 命令行</sub> | [Releases](https://github.com/google-gemini/gemini-cli/releases)<br>🕒 2026-12-30 |
+| **[Google ADK](https://github.com/google/adk-python)**<br>👤 [google](https://github.com/google) | ADK（Agent Development Kit）：Google 开源的代码优先 Agent 框架，用 Python 定义工具、子 Agent、工作流与评估集，内置本地调试 UI，并可一键部署到 Vertex AI，强调可控与可测试。<br><sub>Google 开源 · Agent 框架 · 代码优先 · 多 Agent 编排 · 内置评估 · Python</sub> | [Releases](https://github.com/google/adk-python/releases)<br>🕒 2026-12-29 |
+| **[LangGraph](https://github.com/langchain-ai/langgraph)**<br>👤 [langchain-ai](https://github.com/langchain-ai) | LangGraph：LangChain 团队开源的 Agent 编排库，用有向图显式描述状态、分支、循环与检查点，支持持久化记忆、断点恢复与人工审核（human-in-the-loop），适合构建可靠的复杂 AI 工作流。<br><sub>LangChain · 图状态机 · 持久化检查点 · 人工介入 · Agent 编排 · Python</sub> | [Releases](https://github.com/langchain-ai/langgraph/releases)<br>🕒 2026-12-30 |
+| **[Dify](https://github.com/langgenius/dify)**<br>👤 [langgenius](https://github.com/langgenius) | Dify：开源的自托管 LLM 应用开发平台，可视化编排 Agent 工作流、Prompt、RAG 知识库与工具插件，兼容 OpenAI / Ollama / 主流国产模型，自带 API 与 Web App，团队搭建 AI 应用省去大量胶水代码。<br><sub>可视化编排 · Agent 工作流 · RAG 知识库 · 多模型接入 · 自托管 · API 发布</sub> | [Releases](https://github.com/langgenius/dify/releases)<br>🕒 2026-12-30 |
+
+### 向量检索与 RAG
+
+| 项目 | 介绍 · 特点 | 发行 · 更新 |
+|---|---|---|
+| **[FAISS](https://github.com/facebookresearch/faiss)**<br>👤 [facebookresearch](https://github.com/facebookresearch) | FAISS：Meta AI（Facebook Research）开源的向量检索库，C++ 核心 + Python 接口，提供 IVF、HNSW、PQ 等索引与 GPU 加速，百万到十亿级向量的近邻搜索仍是 RAG 与语义检索最经典的底座。<br><sub>Meta 开源 · 向量检索 · C++ / Python · IVF / HNSW / PQ · GPU 加速 · RAG 底座</sub> | [Releases](https://github.com/facebookresearch/faiss/releases)<br>🕒 2026-12-30 |
+| **[Qdrant](https://github.com/qdrant/qdrant)**<br>👤 [qdrant](https://github.com/qdrant) | Qdrant：用 Rust 从零写的开源向量搜索引擎，支持过滤条件与混合检索、量化压缩与分布式部署，单二进制 / Docker 就能跑，内存与延迟表现优秀，是自建 RAG 语义检索的热门选择。<br><sub>Rust · 向量数据库 · 单二进制 · 过滤检索 · 量化压缩 · 自托管</sub> | [Releases](https://github.com/qdrant/qdrant/releases)<br>🕒 2026-12-29 |
+
+### 语音与生成
+
+| 项目 | 介绍 · 特点 | 发行 · 更新 |
+|---|---|---|
+| **[Whisper](https://github.com/openai/whisper)**<br>👤 [openai](https://github.com/openai) | Whisper：OpenAI 开源的大规模弱监督语音识别模型与训练代码，支持 99 种语言转写、英译中与语音活动检测，准确率与鲁棒性高，是 whisper.cpp / faster-whisper 等轻量推理移植的上游源头。<br><sub>OpenAI 开源 · 语音识别 · 多语种 · 翻译 · 弱监督训练 · Python</sub> | [Releases](https://github.com/openai/whisper/releases)<br>🕒 2026-08-31 |
+| **[ComfyUI](https://github.com/Comfy-Org/ComfyUI)**<br>👤 [Comfy-Org](https://github.com/Comfy-Org) | ComfyUI：Comfy Org 维护的节点式生成式 AI 工作流工具，把模型加载、条件控制、LoRA、采样与后处理拆成可连线节点，工作流可保存复现与分享，显存控制精细，是 Stable Diffusion / Flux 社区最流行的界面之一。<br><sub>节点工作流 · 扩散模型 · Flux / SD · 显存友好 · 可复现分享 · Python</sub> | [Releases](https://github.com/Comfy-Org/ComfyUI/releases)<br>🕒 2026-12-29 |
+
+### 自托管 AI 界面
+
+| 项目 | 介绍 · 特点 | 发行 · 更新 |
+|---|---|---|
+| **[Open WebUI](https://github.com/open-webui/open-webui)**<br>👤 [open-webui](https://github.com/open-webui) | Open WebUI：开源自托管的本地 AI 聊天 Web 界面，一键对接 Ollama / OpenAI 兼容 API，内置 RAG 文档上传、Web 搜索、prompt 模板、用户与权限管理，单 Docker 容器即可给家里或团队搭出私有 ChatGPT。<br><sub>自托管 · Ollama / OpenAI API · RAG 文档对话 · Svelte · 私有部署 · Docker</sub> | [Releases](https://github.com/open-webui/open-webui/releases)<br>🕒 2026-12-29 |
+
+---
+
+## 🛠️ 开发者工具与基础设施（35）
+
+> 开发工具链、容器与构建、监控与可观测、安全与密钥、数据与分析，以及多页面站点生成与文档框架。
+
+### GitHub 工具
+
+| 项目 | 介绍 · 特点 | 发行 · 更新 |
+|---|---|---|
+| **[GitHub520](https://github.com/521xueweihan/GitHub520)**<br>👤 [521xueweihan](https://github.com/521xueweihan) | GitHub520：无需安装软件，改本地 hosts 就能解决 GitHub 访问慢、图片加载不出来的问题，提供 hosts 文件和 JSON，方便配合各类 hosts 管理工具自动更新。<br><sub>GitHub 加速 · hosts · 图片修复 · 免安装 · 资源工具</sub> | [项目主页](https://github.com/521xueweihan/GitHub520)<br>🕒 2026-12-30 |
+| **[githup](https://github.com/Buwrt/githup)**<br>👤 [Buwrt](https://github.com/Buwrt) | githup：约 350KB 的超轻量第三方 GitHub 客户端。WebView 承载纯前端 SPA + 原生做网络/文件/上传下载，覆盖浏览仓库、Issue/PR、Actions、发 Release，甚至用 Actions 云端打包 APK。<br><sub>GitHub 客户端 · 350KB 轻量 · WebView · Issue/PR · Actions</sub> | [Releases](https://github.com/Buwrt/githup/releases)<br>🕒 2026-12-29 |
+| **[Qihang](https://github.com/xiangyang122485/Qihang)**<br>👤 [xiangyang122485](https://github.com/xiangyang122485) | 启航 GitHub 下载器：粘贴 GitHub 链接就能下载 Release 资产、拉取源码、克隆仓库并浏览仓库页。断点续传、SHA-256 校验、SSH 克隆私有库，加速默认全关、默认直连官方。<br><sub>GitHub 下载器 · Release 下载 · 断点续传 · SHA-256 · 源码克隆</sub> | [Releases](https://github.com/xiangyang122485/Qihang/releases)<br>🕒 2026-11-01 |
+
+### 容器与构建
+
+| 项目 | 介绍 · 特点 | 发行 · 更新 |
+|---|---|---|
+| **[Podman](https://github.com/podman-container-tools/podman)**<br>👤 [podman-container-tools](https://github.com/podman-container-tools) | Podman：Red Hat 发起并主导的容器引擎，无需常驻 daemon、原生支持 rootless 运行容器与 Pod，命令与 Docker 高度兼容，还可以直接生成 Kubernetes YAML，单二进制安装，服务器与本地开发都轻巧。<br><sub>Red Hat 主导 · 无守护进程 · Rootless · OCI 兼容 · Pod 管理 · Go</sub> | [Releases](https://github.com/podman-container-tools/podman/releases)<br>🕒 2026-12-26 |
+| **[Skopeo](https://github.com/podman-container-tools/skopeo)**<br>👤 [podman-container-tools](https://github.com/podman-container-tools) | Skopeo：Red Hat 容器工具套件成员，Go 单二进制，直接在远程 registry 之间复制、检查、删除与签名容器镜像，不必先 docker pull 落盘，做镜像同步与离线搬运时又快又省空间。<br><sub>Red Hat · 单二进制 · 远程镜像复制 · 镜像检查 · 签名传输 · 免本地落盘</sub> | [Releases](https://github.com/podman-container-tools/skopeo/releases)<br>🕒 2026-12-19 |
+| **[K3s](https://github.com/k3s-io/k3s)**<br>👤 [k3s-io](https://github.com/k3s-io) | K3s：SUSE（Rancher）开源并通过 CNCF 认证的轻量 Kubernetes 发行版，打包为单个小于 100MB 的二进制，默认替换 etcd 为 SQLite、精简依赖，一台小机器或边缘设备几分钟就能跑起完整 K8s 集群。<br><sub>SUSE / Rancher · 单二进制 · 轻量 K8s · 边缘友好 · SQLite 可选 · CNCF 认证</sub> | [Releases](https://github.com/k3s-io/k3s/releases)<br>🕒 2026-12-24 |
+| **[ko](https://github.com/ko-build/ko)**<br>👤 [ko-build](https://github.com/ko-build) | ko：Google 发起的 Go 容器化工具，单二进制，直接把 Go 源码编译成最小 distroless 镜像并推送到仓库，无需写 Dockerfile、无需本地 Docker daemon，配合 Kubernetes 部署尤其顺手。<br><sub>Google 发起 · 免 Dockerfile · 单二进制 · distroless · Go 容器化 · CI 友好</sub> | [Releases](https://github.com/ko-build/ko/releases)<br>🕒 2026-12-28 |
+| **[Helm](https://github.com/helm/helm)**<br>👤 [helm](https://github.com/helm) | Helm：CNCF 毕业项目，Kubernetes 的事实标准包管理器，用 Chart 模板描述和版本化应用部署，支持安装、升级、回滚与依赖管理，单个 Go 二进制即可使用。<br><sub>CNCF · K8s 包管理 · Chart 模板 · 版本回滚 · 单二进制 · Go</sub> | [Releases](https://github.com/helm/helm/releases)<br>🕒 2026-12-30 |
+| **[Turborepo](https://github.com/vercel/turborepo)**<br>👤 [vercel](https://github.com/vercel) | Turborepo：Vercel 开源并捐赠给 Turborepo 基金会的构建系统，Rust 核心，通过任务依赖图与本地/远程缓存大幅加速 monorepo 的编译、测试和 lint，配置简短，接入现有 npm/pnpm/yarn 工程很快。<br><sub>Vercel 开源 · Rust · Monorepo · 增量缓存 · 任务编排 · 构建加速</sub> | [Releases](https://github.com/vercel/turborepo/releases)<br>🕒 2026-12-29 |
+
+### 监控与可观测
+
+| 项目 | 介绍 · 特点 | 发行 · 更新 |
+|---|---|---|
+| **[Prometheus](https://github.com/prometheus/prometheus)**<br>👤 [prometheus](https://github.com/prometheus) | Prometheus：CNCF 第二个毕业项目， pull 模式采集指标的内置时序数据库与告警引擎，Go 单二进制开箱即用，PromQL 查询语言强大，配合 Grafana 是自建监控的事实标准。<br><sub>CNCF · 时序数据库 · Pull 采集 · PromQL · 告警规则 · 单二进制</sub> | [Releases](https://github.com/prometheus/prometheus/releases)<br>🕒 2026-12-29 |
+| **[Loki](https://github.com/grafana/loki)**<br>👤 [grafana](https://github.com/grafana) | Loki：Grafana Labs 出品的日志聚合系统，设计成「日志界的 Prometheus」——只给标签建索引、日志正文压缩存储，因此比全文索引方案省资源得多，LogQL 查询并与 Grafana 无缝联动，适合自建轻量日志中心。<br><sub>Grafana Labs · 日志聚合 · 标签索引 · 低存储成本 · LogQL · Grafana 集成</sub> | [Releases](https://github.com/grafana/loki/releases)<br>🕒 2026-12-29 |
+| **[Vector](https://github.com/vectordotdev/vector)**<br>👤 [vectordotdev](https://github.com/vectordotdev) | Vector：原 Timber.io 出品、现属 Datadog 的轻量可观测数据管道，Rust 单二进制，吞下指标/日志/追踪后做过滤、解析、转换再路由到 Prometheus、Loki、S3 等下游，内存占用低、吞吐高，可替代笨重的 Logstash/Fluentd。<br><sub>Datadog · Rust 单二进制 · 日志/指标管道 · 高吞吐低内存 · 可编程转换 · 轻量替代</sub> | [Releases](https://github.com/vectordotdev/vector/releases)<br>🕒 2026-12-29 |
+| **[Netdata](https://github.com/netdata/netdata)**<br>👤 [netdata](https://github.com/netdata) | Netdata：Netdata 公司开源的单 Agent 全栈可观测工具，安装后自动发现系统、容器与服务的数百项指标，秒级刷新、内置 Web 面板与异常检测，资源占用小，适合单机与小规模集群的快速排障。<br><sub>Netdata · 秒级实时 · 零配置自动发现 · 内置面板 · 异常检测 · 轻量 Agent</sub> | [Releases](https://github.com/netdata/netdata/releases)<br>🕒 2026-12-30 |
+
+### 安全与密钥
+
+| 项目 | 介绍 · 特点 | 发行 · 更新 |
+|---|---|---|
+| **[Trivy](https://github.com/aquasecurity/trivy)**<br>👤 [aquasecurity](https://github.com/aquasecurity) | Trivy：Aqua Security 开源的 Go 单二进制安全扫描工具，一条命令扫容器镜像、文件系统、Git 仓库、Kubernetes 集群与 IaC 配置，检出 CVE、误配置和泄露密钥，还能生成 SBOM，是 CI 里最省事的安全闸门。<br><sub>Aqua Security · 单二进制 · 漏洞扫描 · 误配置 / 密钥 · SBOM · CI 集成</sub> | [Releases](https://github.com/aquasecurity/trivy/releases)<br>🕒 2026-12-30 |
+| **[Cosign](https://github.com/sigstore/cosign)**<br>👤 [sigstore](https://github.com/sigstore) | Cosign：Sigstore 项目（Linux 基金会 / CNCF）的签名与透明度工具，Go 单二进制，支持对容器镜像和任意二进制做无密钥 keyless 签名（OIDC 身份）+ 公钥签名与校验，给自构建固件/镜像建立可信来源。<br><sub>Sigstore · CNCF · keyless 签名 · 镜像/二进制校验 · 供应链安全 · 单二进制</sub> | [Releases](https://github.com/sigstore/cosign/releases)<br>🕒 2026-12-29 |
+| **[SOPS](https://github.com/getsops/sops)**<br>👤 [getsops](https://github.com/getsops) | SOPS：Mozilla 发起、现由 getsops 维护的 Go 单二进制加密工具，只加密 YAML/JSON/ENV 等文件里的 value 而保留键名可读，支持 age / PGP / KMS 多种后端，配合 GitOps 管理密钥和 CI 机密很顺手。<br><sub>Mozilla 发起 · 单二进制 · 值级加密 · age / KMS · GitOps 友好 · YAML / JSON / ENV</sub> | [Releases](https://github.com/getsops/sops/releases)<br>🕒 2026-12-29 |
+
+### 开发工具链
+
+| 项目 | 介绍 · 特点 | 发行 · 更新 |
+|---|---|---|
+| **[uv](https://github.com/astral-sh/uv)**<br>👤 [astral-sh](https://github.com/astral-sh) | uv：Astral（Ruff 团队）用 Rust 写的 Python 包与项目管理工具，一个单二进制替代 pip / pip-tools / virtualenv / pyenv / poetry 的大半功能，依赖解析与安装比 pip 快一个数量级，还能管理 Python 解释器版本。<br><sub>Astral · Rust 单二进制 · 极速依赖解析 · 虚拟环境 · Python 版本管理 · 替代 pip/poetry</sub> | [Releases](https://github.com/astral-sh/uv/releases)<br>🕒 2026-12-24 |
+| **[Ruff](https://github.com/astral-sh/ruff)**<br>👤 [astral-sh](https://github.com/astral-sh) | Ruff：Astral 用 Rust 实现的 Python 静态检查与代码格式化工具，单个二进制内置数百条规则，兼容 Flake8 / isort / Black / pyupgrade 等主流工具，速度比传统 Python linter 快几十到上百倍，配置集中在 pyproject.toml。<br><sub>Astral · Rust 单二进制 · Linter + Formatter · 数百条规则 · 极速 · 替代 Flake8/Black</sub> | [Releases](https://github.com/astral-sh/ruff/releases)<br>🕒 2026-12-27 |
+| **[Deno](https://github.com/denoland/deno)**<br>👤 [denoland](https://github.com/denoland) | Deno：Deno 公司（Ryan Dahl 创立）用 Rust 构建的 JS/TS 运行时，默认安全沙箱（需显式授权文件与网络）、原生 TypeScript、内置工具链（格式化/lint/测试/打包）与 Web 标准 API，单个可执行文件免配置起步。<br><sub>Deno 公司 · Rust · 默认安全沙箱 · 原生 TypeScript · 内置工具链 · 单二进制</sub> | [Releases](https://github.com/denoland/deno/releases)<br>🕒 2026-12-28 |
+| **[Zed](https://github.com/zed-industries/zed)**<br>👤 [zed-industries](https://github.com/zed-industries) | Zed：Atom 与 Tree-sitter 原班团队（Zed Industries）用 Rust 从零写的高性能代码编辑器，GPU 渲染、GPU 上运行的 Tree-sitter 解析、内置实时协作与 AI 集成，启动和输入延迟极低，支持 macOS / Linux。<br><sub>Zed Industries · Rust · GPU 渲染 · 极低延迟 · Tree-sitter · 多人协作</sub> | [Releases](https://github.com/zed-industries/zed/releases)<br>🕒 2026-12-29 |
+
+### 数据与分析
+
+| 项目 | 介绍 · 特点 | 发行 · 更新 |
+|---|---|---|
+| **[DuckDB](https://github.com/duckdb/duckdb)**<br>👤 [duckdb](https://github.com/duckdb) | DuckDB：由 CWI 数据库组发起、DuckDB 基金会维护的进程内分析型数据库，一个库文件、无需起服务，直接读 Parquet / CSV / JSON 做列式向量化 SQL 分析，是本地数据探索与轻量数仓的明星项目。<br><sub>嵌入式 · 零服务单文件 · 列式向量化 · 直接查 Parquet/CSV · SQL 分析 · C++</sub> | [Releases](https://github.com/duckdb/duckdb/releases)<br>🕒 2026-12-29 |
+| **[Meilisearch](https://github.com/meilisearch/meilisearch)**<br>👤 [meilisearch](https://github.com/meilisearch) | Meilisearch：Meili（法国）公司用 Rust 写的开源搜索引擎，单二进制启动即可提供容错搜索、拼写纠错、同义词、过滤与混合检索，默认 50ms 内返回结果，是自建站内搜索替代 Elasticsearch 的轻量选择。<br><sub>Meili 公司 · Rust 单二进制 · 极速容错搜索 · 混合检索 · 低资源占用 · 自建搜索</sub> | [Releases](https://github.com/meilisearch/meilisearch/releases)<br>🕒 2026-12-29 |
+
+### 网站与博客
+
+| 项目 | 介绍 · 特点 | 发行 · 更新 |
+|---|---|---|
+| **[Jekyll](https://github.com/jekyll/jekyll)**<br>👤 [jekyll](https://github.com/jekyll) | Jekyll 是把 Markdown 与 Liquid 模板构建为纯静态网站的 Ruby 工具：无需数据库和后端，支持博客文章、集合、主题与插件，被 GitHub Pages 原生支持，也可配合 GitHub Actions 自动构建部署。<br><sub>静态网站 · Markdown · Liquid · GitHub Pages · Ruby</sub> | [Releases](https://github.com/jekyll/jekyll/releases)<br>🕒 2026-10-13 |
+
+### UI 组件与开发
+
+| 项目 | 介绍 · 特点 | 发行 · 更新 |
+|---|---|---|
+| **[miuix](https://github.com/compose-miuix-ui/miuix)**<br>👤 [YuKongA](https://github.com/YuKongA) | 小米 HyperOS（澎湃）风格的 Compose Multiplatform UI 组件库。开发者用它让 App 呈现出和澎湃系统一致的界面与「柔光/毛玻璃」质感：其中的 miuix-blur 模块能提供背景高斯模糊、40 多种颜色混合、渐进模糊和液态玻璃边缘高光。一套代码可跑 Android / iOS / 桌面 / Web，Apache-2.0 开源。<br><sub>HyperOS 风格 · 毛玻璃/柔光玻璃 · Compose 多平台 · miuix-blur · 液态玻璃高光 · Apache-2.0</sub> | [Releases](https://github.com/compose-miuix-ui/miuix/releases)<br>🕒 2026-12-29 |
+
+### 开源资源清单
+
+| 项目 | 介绍 · 特点 | 发行 · 更新 |
+|---|---|---|
+| **[HelloGitHub](https://github.com/521xueweihan/HelloGitHub)**<br>👤 [521xueweihan](https://github.com/521xueweihan) | HelloGitHub：分享 GitHub 上有趣、入门级开源项目的月刊/清单，中文社区发现好项目的经典资源（star 极高）。属于资源合集，不是 App。<br><sub>资源合集 · 开源月刊 · 入门项目 · 中文社区</sub> | [Releases](https://github.com/521xueweihan/HelloGitHub/releases)<br>🕒 2026-12-28 |
+| **[degoogle](https://github.com/tycrek/degoogle)** <sup>🗂️ 空仓库</sup> <sup>🗄️ 已归档</sup><br>👤 [tycrek](https://github.com/tycrek) | 一份“去谷歌化”资源清单：列出 Google 产品的开源 / 隐私替代品、隐私技巧与链接。原仓库内容已迁移到作者自建归档站，GitHub 上只剩迁移说明，仓库已空，属于资料合集而非 App。<br><sub>去谷歌清单 · 资源合集 · 隐私指南 · 替代品索引</sub> | [项目主页](https://github.com/tycrek/degoogle)<br>🕒 2025-11-08 |
+
+### 站点生成与文档框架
+
+| 项目 | 介绍 · 特点 | 发行 · 更新 |
+|---|---|---|
+| **[Astro](https://github.com/withastro/astro)**<br>👤 [withastro](https://github.com/withastro) | Astro：内容驱动型 Web 框架，主打「默认不向浏览器发 JS」的 Islands 架构，支持 Markdown / MDX、Content Collections 与静态多页面输出，天然适配 GitHub Pages，是搭建大型多页面索引与内容站的首选。<br><sub>静态多页面 · 零 JS 默认 · Islands 架构 · Markdown / MDX · Content Collections · TypeScript</sub> | [Releases](https://github.com/withastro/astro/releases)<br>🕒 2026-12-29 |
+| **[Starlight](https://github.com/withastro/starlight)**<br>👤 [withastro](https://github.com/withastro) | Starlight：Astro 团队官方的文档站主题，内置多页面路由、自动侧边栏、Pagefind 全文搜索、多语言、代码块与无障碍支持，只写 Markdown 就能搭出成体系的大型文档/目录站，配置集中在 astro.config。<br><sub>Astro 官方 · 多页面侧边栏 · 内置搜索 · 多语言 · Markdown 驱动 · 无障碍</sub> | [Releases](https://github.com/withastro/starlight/releases)<br>🕒 2026-12-29 |
+| **[Docusaurus](https://github.com/meta/docusaurus)**<br>👤 [meta](https://github.com/meta) | Docusaurus：Meta（Facebook）开源并维护的 React 静态文档站框架，侧边栏、版本管理、 Algolia 搜索、i18n 与博客开箱即用，适合长期演进的开发者文档与大型项目索引站。<br><sub>Meta 开源 · 文档站 · 版本化 · 侧边栏 / 搜索 · React · i18n</sub> | [Releases](https://github.com/meta/docusaurus/releases)<br>🕒 2026-12-29 |
+| **[VitePress](https://github.com/vuejs/vitepress)**<br>👤 [vuejs](https://github.com/vuejs) | VitePress：Vue 团队基于 Vite 打造的静态站点生成器，Markdown 即页面、自动侧边栏与本地全文搜索、极快热更新与构建，默认主题克制，适合个人维护的技术文档与项目清单站。<br><sub>Vue / Vite · Markdown 即页面 · 本地搜索 · 极速构建 · 轻量 · 静态站</sub> | [Releases](https://github.com/vuejs/vitepress/releases)<br>🕒 2026-12-22 |
+| **[Hugo](https://github.com/gohugoio/hugo)**<br>👤 [gohugoio](https://github.com/gohugoio) | Hugo：Go 编写的单二进制静态网站生成器，毫秒级构建上万页面，内置 Taxonomies（分类法）与灵活模板，配合主题可把几百个项目按大类/子类自动生成独立页面，是大型静态目录站的高效底座。<br><sub>Go 单二进制 · 极速构建 · Taxonomies 分类 · 多页面 · 模板系统 · 静态站</sub> | [Releases](https://github.com/gohugoio/hugo/releases)<br>🕒 2026-12-29 |
+| **[MkDocs Material](https://github.com/squidfunk/mkdocs-material)**<br>👤 [squidfunk](https://github.com/squidfunk) | MkDocs Material：基于 MkDocs 的 Material Design 文档主题，配置驱动、内置即时搜索、标签/分类插件、导航树与暗色模式，用 Markdown 文件组织内容即可生成规整的多页面站点。<br><sub>MkDocs 主题 · Material 设计 · 即时搜索 · 标签分类 · Markdown · 静态站</sub> | [Releases](https://github.com/squidfunk/mkdocs-material/releases)<br>🕒 2026-12-25 |
+| **[Pagefind](https://github.com/Pagefind/pagefind)**<br>👤 [Pagefind](https://github.com/Pagefind) | Pagefind：不绑定任何框架的静态全文搜索引擎，Rust 编写，在构建完成后扫描生成的 HTML 并输出分片索引，浏览器按需加载、低带宽，给任意多页面静态目录站补上搜索能力。<br><sub>Rust · 静态全文搜索 · 零后端 · 分片按需加载 · 框架无关 · 低带宽</sub> | [Releases](https://github.com/Pagefind/pagefind/releases)<br>🕒 2026-12-23 |
+| **[Nextra](https://github.com/shuding/nextra)**<br>👤 [shuding](https://github.com/shuding) | Nextra：由 Shu Ding 发起的 Next.js 内容站框架，把 MDX 文件直接映射为多页面路由，默认文档主题简洁，可复用 Next.js 生态的部署与组件能力，适合想要 React 灵活性的文档与目录站。<br><sub>Next.js · MDX 即页面 · 多页面路由 · React 生态 · 文档主题 · 静态导出</sub> | [Releases](https://github.com/shuding/nextra/releases)<br>🕒 2026-07-31 |
+| **[Just the Docs](https://github.com/just-the-docs/just-the-docs)**<br>👤 [just-the-docs](https://github.com/just-the-docs) | Just the Docs：Jekyll 的响应式文档主题，支持可折叠导航树、站内搜索、暗色模式与前沿 matter 排序，直接配合 GitHub Pages 使用，无需构建工具链，适合纯 Markdown 维护的技术目录。<br><sub>Jekyll 主题 · GitHub Pages · 导航树 · 站内搜索 · 响应式 · 零构建链</sub> | [Releases](https://github.com/just-the-docs/just-the-docs/releases)<br>🕒 2026-12-28 |
+
+---
+
+## 🗄️ 自托管与组网（8）
+
+> 自建 Web 服务、私有 Registry、证书、消息队列与零配置内网组网。
+
+### 自托管服务
+
+| 项目 | 介绍 · 特点 | 发行 · 更新 |
+|---|---|---|
+| **[Gitea](https://github.com/go-gitea/gitea)**<br>👤 [go-gitea](https://github.com/go-gitea) | Gitea：用 Go 编写的单二进制轻量自托管 Git 服务，一台低配机器就能自建代码托管平台，覆盖仓库、代码审查、Issue、Wiki、团队权限、包 registry 与内置 Actions CI/CD，是自建 GitHub/GitLab 替代的首选之一。<br><sub>自托管 · Go 单二进制 · Git 托管 · 代码审查 · 包仓库 · Actions CI/CD</sub> | [Releases](https://github.com/go-gitea/gitea/releases)<br>🕒 2026-12-30 |
+| **[Caddy](https://github.com/caddyserver/caddy)**<br>👤 [caddyserver](https://github.com/caddyserver) | Caddy 2：用 Go 编写的单二进制 HTTP/1-2-3 Web 服务器与反向代理，默认自动 HTTPS（ACME 证书自动签发续期），Caddyfile 配置几行就能起站，零依赖部署，是自建服务与内网反代的首选。<br><sub>单二进制 · 自动 HTTPS · 反向代理 · Caddyfile · 零依赖 · Go</sub> | [Releases](https://github.com/caddyserver/caddy/releases)<br>🕒 2026-12-30 |
+| **[Traefik](https://github.com/traefik/traefik)**<br>👤 [traefik](https://github.com/traefik) | Traefik：Traefik Labs 主导的云原生应用代理，Go 单二进制，自动发现 Docker / Kubernetes 等后端并动态生成路由，内置 Let’s Encrypt、负载均衡与中间件，自托管场景下替代 Nginx 的轻量方案。<br><sub>Traefik Labs · 单二进制 · 自动服务发现 · 反向代理 · 自动 HTTPS · 云原生</sub> | [Releases](https://github.com/traefik/traefik/releases)<br>🕒 2026-12-24 |
+| **[Distribution](https://github.com/distribution/distribution)**<br>👤 [distribution](https://github.com/distribution) | Distribution（Docker Registry）：CNCF 托管、Docker 发起的 OCI 镜像仓库实现，单个 Go 二进制就能搭起私有镜像仓库，支持推送/拉取、缓存与存储后端扩展，是自建 registry 的基础组件。<br><sub>CNCF · Docker 发起 · 私有镜像仓库 · 单二进制 · OCI · 轻量</sub> | [Releases](https://github.com/distribution/distribution/releases)<br>🕒 2026-12-29 |
+| **[step-ca](https://github.com/smallstep/certificates)**<br>👤 [smallstep](https://github.com/smallstep) | step-ca：Smallstep 开源的私有 CA，Go 单二进制部署，可签发 X.509 与 SSH 证书、内置 ACME 协议自动签证书，配合 step CLI 给内网服务和设备做 mTLS 与短时效证书管理，比自建 OpenSSL CA 省事得多。<br><sub>Smallstep · 私有 CA · ACME · X.509 / SSH · mTLS · 单二进制</sub> | [Releases](https://github.com/smallstep/certificates/releases)<br>🕒 2026-12-28 |
+| **[NATS Server](https://github.com/nats-io/nats-server)**<br>👤 [nats-io](https://github.com/nats-io) | NATS Server：CNCF 毕业项目，Go 单二进制的云原生消息中间件，发布/订阅、请求/回复与 JetStream 持久化一应俱全，资源占用极低，适合微服务、边缘设备与 IoT 之间的轻量通信。<br><sub>CNCF · 单二进制 · 发布/订阅 · JetStream · 低资源占用 · Go</sub> | [Releases](https://github.com/nats-io/nats-server/releases)<br>🕒 2026-12-29 |
+
+### 网络与组网
+
+| 项目 | 介绍 · 特点 | 发行 · 更新 |
+|---|---|---|
+| **[cloudflared](https://github.com/cloudflare/cloudflared)**<br>👤 [cloudflare](https://github.com/cloudflare) | cloudflared：Cloudflare 官方开源的隧道守护进程，Go 单二进制，从内网主动连出建立加密隧道，把本地/自托管服务安全暴露到公网，无需开放端口、无需公网 IP，自带 Zero Trust 访问策略集成。<br><sub>Cloudflare 官方 · 单二进制 · 内网穿透 · 免公网 IP · Zero Trust · Go</sub> | [Releases](https://github.com/cloudflare/cloudflared/releases)<br>🕒 2026-12-28 |
+| **[Tailscale](https://github.com/tailscale/tailscale)**<br>👤 [tailscale](https://github.com/tailscale) | Tailscale：Tailscale 公司开源（客户端与部分组件 BSD 许可）的Mesh VPN，基于 WireGuard 与 NAT 穿透，登录即把多台设备组成私有网络，无需开端口、无需公网服务器，自托管控制面可用 Headscale。<br><sub>Tailscale 公司 · WireGuard · NAT 穿透 · 零配置组网 · 端到端加密 · Go</sub> | [Releases](https://github.com/tailscale/tailscale/releases)<br>🕒 2026-12-28 |
+
+---
+
+## 📱 日常应用（56）
 
 > 输入法、工具、通讯、图库、音乐、天气等日常实用的开源 App。
 
@@ -443,260 +780,12 @@
 | **[Eta](https://github.com/Mangi-11/Eta)**<br>👤 [Mangi-11](https://github.com/Mangi-11) | Eta：大模型时代的 Android 系统级 AI 助手 / 手机 Agent，对标厂商预装的一方助手。直连系统与 ROM 底层数据和"小布记忆"，按需检索通知、验证码、相册、录音、便签、健康等个人上下文，跨应用执行任务。（需要 LSPosed 等环境）<br><sub>系统级 AI · 手机 Agent · 个人上下文 · 跨应用操作 · 需 LSPosed</sub> | [Releases](https://github.com/Mangi-11/Eta/releases)<br>🕒 2026-12-29 |
 | **[geminiAssist](https://github.com/AcideFluorhydrique/geminiAssist)**<br>👤 [AcideFluorhydrique](https://github.com/AcideFluorhydrique) · [F-Droid](https://f-droid.org/packages/io.github.acidefluorhydrique.geminiassist/) | 一个把 Google Gemini 网页包成 WebView 的轻量 App，让 Gemini 像原生应用一样使用。F-Droid 上架。<br><sub>F-Droid · Gemini 壳 · WebView · 轻量</sub> | [Releases](https://github.com/AcideFluorhydrique/geminiAssist/releases)<br>🕒 2026-12-27 |
 
-### GitHub 工具
-
-| 项目 | 介绍 · 特点 | 发行 · 更新 |
-|---|---|---|
-| **[GitHub520](https://github.com/521xueweihan/GitHub520)**<br>👤 [521xueweihan](https://github.com/521xueweihan) | GitHub520：无需安装软件，改本地 hosts 就能解决 GitHub 访问慢、图片加载不出来的问题，提供 hosts 文件和 JSON，方便配合各类 hosts 管理工具自动更新。<br><sub>GitHub 加速 · hosts · 图片修复 · 免安装 · 资源工具</sub> | [项目主页](https://github.com/521xueweihan/GitHub520)<br>🕒 2026-12-30 |
-| **[githup](https://github.com/Buwrt/githup)**<br>👤 [Buwrt](https://github.com/Buwrt) | githup：约 350KB 的超轻量第三方 GitHub 客户端。WebView 承载纯前端 SPA + 原生做网络/文件/上传下载，覆盖浏览仓库、Issue/PR、Actions、发 Release，甚至用 Actions 云端打包 APK。<br><sub>GitHub 客户端 · 350KB 轻量 · WebView · Issue/PR · Actions</sub> | [Releases](https://github.com/Buwrt/githup/releases)<br>🕒 2026-12-29 |
-| **[Qihang](https://github.com/xiangyang122485/Qihang)**<br>👤 [xiangyang122485](https://github.com/xiangyang122485) | 启航 GitHub 下载器：粘贴 GitHub 链接就能下载 Release 资产、拉取源码、克隆仓库并浏览仓库页。断点续传、SHA-256 校验、SSH 克隆私有库，加速默认全关、默认直连官方。<br><sub>GitHub 下载器 · Release 下载 · 断点续传 · SHA-256 · 源码克隆</sub> | [Releases](https://github.com/xiangyang122485/Qihang/releases)<br>🕒 2026-11-01 |
-
-### 自托管服务
-
-| 项目 | 介绍 · 特点 | 发行 · 更新 |
-|---|---|---|
-| **[Gitea](https://github.com/go-gitea/gitea)**<br>👤 [go-gitea](https://github.com/go-gitea) | Gitea：用 Go 编写的单二进制轻量自托管 Git 服务，一台低配机器就能自建代码托管平台，覆盖仓库、代码审查、Issue、Wiki、团队权限、包 registry 与内置 Actions CI/CD，是自建 GitHub/GitLab 替代的首选之一。<br><sub>自托管 · Go 单二进制 · Git 托管 · 代码审查 · 包仓库 · Actions CI/CD</sub> | [Releases](https://github.com/go-gitea/gitea/releases)<br>🕒 2026-12-30 |
-| **[Caddy](https://github.com/caddyserver/caddy)**<br>👤 [caddyserver](https://github.com/caddyserver) | Caddy 2：用 Go 编写的单二进制 HTTP/1-2-3 Web 服务器与反向代理，默认自动 HTTPS（ACME 证书自动签发续期），Caddyfile 配置几行就能起站，零依赖部署，是自建服务与内网反代的首选。<br><sub>单二进制 · 自动 HTTPS · 反向代理 · Caddyfile · 零依赖 · Go</sub> | [Releases](https://github.com/caddyserver/caddy/releases)<br>🕒 2026-12-30 |
-| **[Traefik](https://github.com/traefik/traefik)**<br>👤 [traefik](https://github.com/traefik) | Traefik：Traefik Labs 主导的云原生应用代理，Go 单二进制，自动发现 Docker / Kubernetes 等后端并动态生成路由，内置 Let’s Encrypt、负载均衡与中间件，自托管场景下替代 Nginx 的轻量方案。<br><sub>Traefik Labs · 单二进制 · 自动服务发现 · 反向代理 · 自动 HTTPS · 云原生</sub> | [Releases](https://github.com/traefik/traefik/releases)<br>🕒 2026-12-24 |
-| **[Distribution](https://github.com/distribution/distribution)**<br>👤 [distribution](https://github.com/distribution) | Distribution（Docker Registry）：CNCF 托管、Docker 发起的 OCI 镜像仓库实现，单个 Go 二进制就能搭起私有镜像仓库，支持推送/拉取、缓存与存储后端扩展，是自建 registry 的基础组件。<br><sub>CNCF · Docker 发起 · 私有镜像仓库 · 单二进制 · OCI · 轻量</sub> | [Releases](https://github.com/distribution/distribution/releases)<br>🕒 2026-12-29 |
-| **[step-ca](https://github.com/smallstep/certificates)**<br>👤 [smallstep](https://github.com/smallstep) | step-ca：Smallstep 开源的私有 CA，Go 单二进制部署，可签发 X.509 与 SSH 证书、内置 ACME 协议自动签证书，配合 step CLI 给内网服务和设备做 mTLS 与短时效证书管理，比自建 OpenSSL CA 省事得多。<br><sub>Smallstep · 私有 CA · ACME · X.509 / SSH · mTLS · 单二进制</sub> | [Releases](https://github.com/smallstep/certificates/releases)<br>🕒 2026-12-28 |
-| **[NATS Server](https://github.com/nats-io/nats-server)**<br>👤 [nats-io](https://github.com/nats-io) | NATS Server：CNCF 毕业项目，Go 单二进制的云原生消息中间件，发布/订阅、请求/回复与 JetStream 持久化一应俱全，资源占用极低，适合微服务、边缘设备与 IoT 之间的轻量通信。<br><sub>CNCF · 单二进制 · 发布/订阅 · JetStream · 低资源占用 · Go</sub> | [Releases](https://github.com/nats-io/nats-server/releases)<br>🕒 2026-12-29 |
-
-### 容器与构建
-
-| 项目 | 介绍 · 特点 | 发行 · 更新 |
-|---|---|---|
-| **[Podman](https://github.com/podman-container-tools/podman)**<br>👤 [podman-container-tools](https://github.com/podman-container-tools) | Podman：Red Hat 发起并主导的容器引擎，无需常驻 daemon、原生支持 rootless 运行容器与 Pod，命令与 Docker 高度兼容，还可以直接生成 Kubernetes YAML，单二进制安装，服务器与本地开发都轻巧。<br><sub>Red Hat 主导 · 无守护进程 · Rootless · OCI 兼容 · Pod 管理 · Go</sub> | [Releases](https://github.com/podman-container-tools/podman/releases)<br>🕒 2026-12-26 |
-| **[Skopeo](https://github.com/podman-container-tools/skopeo)**<br>👤 [podman-container-tools](https://github.com/podman-container-tools) | Skopeo：Red Hat 容器工具套件成员，Go 单二进制，直接在远程 registry 之间复制、检查、删除与签名容器镜像，不必先 docker pull 落盘，做镜像同步与离线搬运时又快又省空间。<br><sub>Red Hat · 单二进制 · 远程镜像复制 · 镜像检查 · 签名传输 · 免本地落盘</sub> | [Releases](https://github.com/podman-container-tools/skopeo/releases)<br>🕒 2026-12-19 |
-| **[K3s](https://github.com/k3s-io/k3s)**<br>👤 [k3s-io](https://github.com/k3s-io) | K3s：SUSE（Rancher）开源并通过 CNCF 认证的轻量 Kubernetes 发行版，打包为单个小于 100MB 的二进制，默认替换 etcd 为 SQLite、精简依赖，一台小机器或边缘设备几分钟就能跑起完整 K8s 集群。<br><sub>SUSE / Rancher · 单二进制 · 轻量 K8s · 边缘友好 · SQLite 可选 · CNCF 认证</sub> | [Releases](https://github.com/k3s-io/k3s/releases)<br>🕒 2026-12-24 |
-| **[ko](https://github.com/ko-build/ko)**<br>👤 [ko-build](https://github.com/ko-build) | ko：Google 发起的 Go 容器化工具，单二进制，直接把 Go 源码编译成最小 distroless 镜像并推送到仓库，无需写 Dockerfile、无需本地 Docker daemon，配合 Kubernetes 部署尤其顺手。<br><sub>Google 发起 · 免 Dockerfile · 单二进制 · distroless · Go 容器化 · CI 友好</sub> | [Releases](https://github.com/ko-build/ko/releases)<br>🕒 2026-12-28 |
-| **[Helm](https://github.com/helm/helm)**<br>👤 [helm](https://github.com/helm) | Helm：CNCF 毕业项目，Kubernetes 的事实标准包管理器，用 Chart 模板描述和版本化应用部署，支持安装、升级、回滚与依赖管理，单个 Go 二进制即可使用。<br><sub>CNCF · K8s 包管理 · Chart 模板 · 版本回滚 · 单二进制 · Go</sub> | [Releases](https://github.com/helm/helm/releases)<br>🕒 2026-12-30 |
-| **[Turborepo](https://github.com/vercel/turborepo)**<br>👤 [vercel](https://github.com/vercel) | Turborepo：Vercel 开源并捐赠给 Turborepo 基金会的构建系统，Rust 核心，通过任务依赖图与本地/远程缓存大幅加速 monorepo 的编译、测试和 lint，配置简短，接入现有 npm/pnpm/yarn 工程很快。<br><sub>Vercel 开源 · Rust · Monorepo · 增量缓存 · 任务编排 · 构建加速</sub> | [Releases](https://github.com/vercel/turborepo/releases)<br>🕒 2026-12-29 |
-
-### 监控与可观测
-
-| 项目 | 介绍 · 特点 | 发行 · 更新 |
-|---|---|---|
-| **[Prometheus](https://github.com/prometheus/prometheus)**<br>👤 [prometheus](https://github.com/prometheus) | Prometheus：CNCF 第二个毕业项目， pull 模式采集指标的内置时序数据库与告警引擎，Go 单二进制开箱即用，PromQL 查询语言强大，配合 Grafana 是自建监控的事实标准。<br><sub>CNCF · 时序数据库 · Pull 采集 · PromQL · 告警规则 · 单二进制</sub> | [Releases](https://github.com/prometheus/prometheus/releases)<br>🕒 2026-12-29 |
-| **[Loki](https://github.com/grafana/loki)**<br>👤 [grafana](https://github.com/grafana) | Loki：Grafana Labs 出品的日志聚合系统，设计成「日志界的 Prometheus」——只给标签建索引、日志正文压缩存储，因此比全文索引方案省资源得多，LogQL 查询并与 Grafana 无缝联动，适合自建轻量日志中心。<br><sub>Grafana Labs · 日志聚合 · 标签索引 · 低存储成本 · LogQL · Grafana 集成</sub> | [Releases](https://github.com/grafana/loki/releases)<br>🕒 2026-12-29 |
-| **[Vector](https://github.com/vectordotdev/vector)**<br>👤 [vectordotdev](https://github.com/vectordotdev) | Vector：原 Timber.io 出品、现属 Datadog 的轻量可观测数据管道，Rust 单二进制，吞下指标/日志/追踪后做过滤、解析、转换再路由到 Prometheus、Loki、S3 等下游，内存占用低、吞吐高，可替代笨重的 Logstash/Fluentd。<br><sub>Datadog · Rust 单二进制 · 日志/指标管道 · 高吞吐低内存 · 可编程转换 · 轻量替代</sub> | [Releases](https://github.com/vectordotdev/vector/releases)<br>🕒 2026-12-29 |
-| **[Netdata](https://github.com/netdata/netdata)**<br>👤 [netdata](https://github.com/netdata) | Netdata：Netdata 公司开源的单 Agent 全栈可观测工具，安装后自动发现系统、容器与服务的数百项指标，秒级刷新、内置 Web 面板与异常检测，资源占用小，适合单机与小规模集群的快速排障。<br><sub>Netdata · 秒级实时 · 零配置自动发现 · 内置面板 · 异常检测 · 轻量 Agent</sub> | [Releases](https://github.com/netdata/netdata/releases)<br>🕒 2026-12-30 |
-
-### 安全与密钥
-
-| 项目 | 介绍 · 特点 | 发行 · 更新 |
-|---|---|---|
-| **[Trivy](https://github.com/aquasecurity/trivy)**<br>👤 [aquasecurity](https://github.com/aquasecurity) | Trivy：Aqua Security 开源的 Go 单二进制安全扫描工具，一条命令扫容器镜像、文件系统、Git 仓库、Kubernetes 集群与 IaC 配置，检出 CVE、误配置和泄露密钥，还能生成 SBOM，是 CI 里最省事的安全闸门。<br><sub>Aqua Security · 单二进制 · 漏洞扫描 · 误配置 / 密钥 · SBOM · CI 集成</sub> | [Releases](https://github.com/aquasecurity/trivy/releases)<br>🕒 2026-12-30 |
-| **[Cosign](https://github.com/sigstore/cosign)**<br>👤 [sigstore](https://github.com/sigstore) | Cosign：Sigstore 项目（Linux 基金会 / CNCF）的签名与透明度工具，Go 单二进制，支持对容器镜像和任意二进制做无密钥 keyless 签名（OIDC 身份）+ 公钥签名与校验，给自构建固件/镜像建立可信来源。<br><sub>Sigstore · CNCF · keyless 签名 · 镜像/二进制校验 · 供应链安全 · 单二进制</sub> | [Releases](https://github.com/sigstore/cosign/releases)<br>🕒 2026-12-29 |
-| **[SOPS](https://github.com/getsops/sops)**<br>👤 [getsops](https://github.com/getsops) | SOPS：Mozilla 发起、现由 getsops 维护的 Go 单二进制加密工具，只加密 YAML/JSON/ENV 等文件里的 value 而保留键名可读，支持 age / PGP / KMS 多种后端，配合 GitOps 管理密钥和 CI 机密很顺手。<br><sub>Mozilla 发起 · 单二进制 · 值级加密 · age / KMS · GitOps 友好 · YAML / JSON / ENV</sub> | [Releases](https://github.com/getsops/sops/releases)<br>🕒 2026-12-29 |
-
-### 开发工具链
-
-| 项目 | 介绍 · 特点 | 发行 · 更新 |
-|---|---|---|
-| **[uv](https://github.com/astral-sh/uv)**<br>👤 [astral-sh](https://github.com/astral-sh) | uv：Astral（Ruff 团队）用 Rust 写的 Python 包与项目管理工具，一个单二进制替代 pip / pip-tools / virtualenv / pyenv / poetry 的大半功能，依赖解析与安装比 pip 快一个数量级，还能管理 Python 解释器版本。<br><sub>Astral · Rust 单二进制 · 极速依赖解析 · 虚拟环境 · Python 版本管理 · 替代 pip/poetry</sub> | [Releases](https://github.com/astral-sh/uv/releases)<br>🕒 2026-12-24 |
-| **[Ruff](https://github.com/astral-sh/ruff)**<br>👤 [astral-sh](https://github.com/astral-sh) | Ruff：Astral 用 Rust 实现的 Python 静态检查与代码格式化工具，单个二进制内置数百条规则，兼容 Flake8 / isort / Black / pyupgrade 等主流工具，速度比传统 Python linter 快几十到上百倍，配置集中在 pyproject.toml。<br><sub>Astral · Rust 单二进制 · Linter + Formatter · 数百条规则 · 极速 · 替代 Flake8/Black</sub> | [Releases](https://github.com/astral-sh/ruff/releases)<br>🕒 2026-12-27 |
-| **[Deno](https://github.com/denoland/deno)**<br>👤 [denoland](https://github.com/denoland) | Deno：Deno 公司（Ryan Dahl 创立）用 Rust 构建的 JS/TS 运行时，默认安全沙箱（需显式授权文件与网络）、原生 TypeScript、内置工具链（格式化/lint/测试/打包）与 Web 标准 API，单个可执行文件免配置起步。<br><sub>Deno 公司 · Rust · 默认安全沙箱 · 原生 TypeScript · 内置工具链 · 单二进制</sub> | [Releases](https://github.com/denoland/deno/releases)<br>🕒 2026-12-28 |
-| **[Zed](https://github.com/zed-industries/zed)**<br>👤 [zed-industries](https://github.com/zed-industries) | Zed：Atom 与 Tree-sitter 原班团队（Zed Industries）用 Rust 从零写的高性能代码编辑器，GPU 渲染、GPU 上运行的 Tree-sitter 解析、内置实时协作与 AI 集成，启动和输入延迟极低，支持 macOS / Linux。<br><sub>Zed Industries · Rust · GPU 渲染 · 极低延迟 · Tree-sitter · 多人协作</sub> | [Releases](https://github.com/zed-industries/zed/releases)<br>🕒 2026-12-29 |
-
-### 数据与分析
-
-| 项目 | 介绍 · 特点 | 发行 · 更新 |
-|---|---|---|
-| **[DuckDB](https://github.com/duckdb/duckdb)**<br>👤 [duckdb](https://github.com/duckdb) | DuckDB：由 CWI 数据库组发起、DuckDB 基金会维护的进程内分析型数据库，一个库文件、无需起服务，直接读 Parquet / CSV / JSON 做列式向量化 SQL 分析，是本地数据探索与轻量数仓的明星项目。<br><sub>嵌入式 · 零服务单文件 · 列式向量化 · 直接查 Parquet/CSV · SQL 分析 · C++</sub> | [Releases](https://github.com/duckdb/duckdb/releases)<br>🕒 2026-12-29 |
-| **[Meilisearch](https://github.com/meilisearch/meilisearch)**<br>👤 [meilisearch](https://github.com/meilisearch) | Meilisearch：Meili（法国）公司用 Rust 写的开源搜索引擎，单二进制启动即可提供容错搜索、拼写纠错、同义词、过滤与混合检索，默认 50ms 内返回结果，是自建站内搜索替代 Elasticsearch 的轻量选择。<br><sub>Meili 公司 · Rust 单二进制 · 极速容错搜索 · 混合检索 · 低资源占用 · 自建搜索</sub> | [Releases](https://github.com/meilisearch/meilisearch/releases)<br>🕒 2026-12-29 |
-
-### 网络与组网
-
-| 项目 | 介绍 · 特点 | 发行 · 更新 |
-|---|---|---|
-| **[cloudflared](https://github.com/cloudflare/cloudflared)**<br>👤 [cloudflare](https://github.com/cloudflare) | cloudflared：Cloudflare 官方开源的隧道守护进程，Go 单二进制，从内网主动连出建立加密隧道，把本地/自托管服务安全暴露到公网，无需开放端口、无需公网 IP，自带 Zero Trust 访问策略集成。<br><sub>Cloudflare 官方 · 单二进制 · 内网穿透 · 免公网 IP · Zero Trust · Go</sub> | [Releases](https://github.com/cloudflare/cloudflared/releases)<br>🕒 2026-12-28 |
-| **[Tailscale](https://github.com/tailscale/tailscale)**<br>👤 [tailscale](https://github.com/tailscale) | Tailscale：Tailscale 公司开源（客户端与部分组件 BSD 许可）的Mesh VPN，基于 WireGuard 与 NAT 穿透，登录即把多台设备组成私有网络，无需开端口、无需公网服务器，自托管控制面可用 Headscale。<br><sub>Tailscale 公司 · WireGuard · NAT 穿透 · 零配置组网 · 端到端加密 · Go</sub> | [Releases](https://github.com/tailscale/tailscale/releases)<br>🕒 2026-12-28 |
-
-### 网站与博客
-
-| 项目 | 介绍 · 特点 | 发行 · 更新 |
-|---|---|---|
-| **[Jekyll](https://github.com/jekyll/jekyll)**<br>👤 [jekyll](https://github.com/jekyll) | Jekyll 是把 Markdown 与 Liquid 模板构建为纯静态网站的 Ruby 工具：无需数据库和后端，支持博客文章、集合、主题与插件，被 GitHub Pages 原生支持，也可配合 GitHub Actions 自动构建部署。<br><sub>静态网站 · Markdown · Liquid · GitHub Pages · Ruby</sub> | [Releases](https://github.com/jekyll/jekyll/releases)<br>🕒 2026-10-13 |
-
-### UI 组件与开发
-
-| 项目 | 介绍 · 特点 | 发行 · 更新 |
-|---|---|---|
-| **[miuix](https://github.com/compose-miuix-ui/miuix)**<br>👤 [YuKongA](https://github.com/YuKongA) | 小米 HyperOS（澎湃）风格的 Compose Multiplatform UI 组件库。开发者用它让 App 呈现出和澎湃系统一致的界面与「柔光/毛玻璃」质感：其中的 miuix-blur 模块能提供背景高斯模糊、40 多种颜色混合、渐进模糊和液态玻璃边缘高光。一套代码可跑 Android / iOS / 桌面 / Web，Apache-2.0 开源。<br><sub>HyperOS 风格 · 毛玻璃/柔光玻璃 · Compose 多平台 · miuix-blur · 液态玻璃高光 · Apache-2.0</sub> | [Releases](https://github.com/compose-miuix-ui/miuix/releases)<br>🕒 2026-12-29 |
-
 ### 锤子开源功能与移植
 
 | 项目 | 介绍 · 特点 | 发行 · 更新 |
 |---|---|---|
 | **[android](https://github.com/SmartisanTech/android)**<br>👤 [zhangjizxc](https://github.com/zhangjizxc) | 锤子科技开源的一步（One Step）与大爆炸（Big Bang）功能源码：拖拽跨应用分享、按压文字智能拆词。供其他厂商/ROM 集成，是系统级功能源码，不是可安装的 ROM。<br><sub>锤子开源 · 一步 OneStep · 大爆炸 BigBang · 系统功能源码</sub> | [项目主页](https://github.com/SmartisanTech/android)<br>🕒 2023-01-13 |
 | **[SmartisanOS_APP_Port](https://github.com/People-11/SmartisanOS_APP_Port)**<br>👤 [People-11](https://github.com/People-11) | Smartisan OS 应用移植计划：把锤子系统的经典应用移植到现代类原生系统上的项目集合与 Wiki，并推荐更现代的复刻版本。<br><sub>锤子移植 · 应用合集 · Wiki · 类原生适配</sub> | [项目主页](https://github.com/People-11/SmartisanOS_APP_Port)<br>🕒 2026-12-26 |
-
-### 开源资源清单
-
-| 项目 | 介绍 · 特点 | 发行 · 更新 |
-|---|---|---|
-| **[HelloGitHub](https://github.com/521xueweihan/HelloGitHub)**<br>👤 [521xueweihan](https://github.com/521xueweihan) | HelloGitHub：分享 GitHub 上有趣、入门级开源项目的月刊/清单，中文社区发现好项目的经典资源（star 极高）。属于资源合集，不是 App。<br><sub>资源合集 · 开源月刊 · 入门项目 · 中文社区</sub> | [Releases](https://github.com/521xueweihan/HelloGitHub/releases)<br>🕒 2026-12-28 |
-| **[degoogle](https://github.com/tycrek/degoogle)** <sup>🗂️ 空仓库</sup> <sup>🗄️ 已归档</sup><br>👤 [tycrek](https://github.com/tycrek) | 一份“去谷歌化”资源清单：列出 Google 产品的开源 / 隐私替代品、隐私技巧与链接。原仓库内容已迁移到作者自建归档站，GitHub 上只剩迁移说明，仓库已空，属于资料合集而非 App。<br><sub>去谷歌清单 · 资源合集 · 隐私指南 · 替代品索引</sub> | [项目主页](https://github.com/tycrek/degoogle)<br>🕒 2025-11-08 |
-
----
-
-## 🧩 模块（53）
-
-> Magisk / KernelSU / LSPosed / Xposed 模块与 root 方案。
-
-### Magisk
-
-| 项目 | 介绍 · 特点 | 发行 · 更新 |
-|---|---|---|
-| **[Magisk](https://github.com/topjohnwu/Magisk)**<br>👤 [topjohnwu](https://github.com/topjohnwu) | Magisk —— Android root 的标杆方案：MagiskSU 提供 root、Magisk 模块无侵入修改只读分区、MagiskBoot 解包重打包 boot 镜像、Zygisk 在每个 App 进程运行代码。systemless 改动，OTA 友好。<br><sub>Root 方案 · Magisk 模块 · systemless · Zygisk · OTA 友好</sub> | [Releases](https://github.com/topjohnwu/Magisk/releases)<br>🕒 2026-12-27 |
-
-### KernelSU 及分支
-
-| 项目 | 介绍 · 特点 | 发行 · 更新 |
-|---|---|---|
-| **[KernelSU](https://github.com/tiann/KernelSU)**<br>👤 [tiann](https://github.com/tiann) | KernelSU —— 内核级 root 方案：在内核层实现 su 和权限管理，基于 metamodule 的模块系统，不改动 ramdisk，对 GKI 内核友好。是 Magisk 之外的主流 root 选择。<br><sub>Root 方案 · 内核级 · metamodule · GKI 友好 · 开源</sub> | [Releases](https://github.com/tiann/KernelSU/releases)<br>🕒 2026-12-29 |
-| **[SukiSU-Nova](https://github.com/SukiSU-Nova/SukiSU-Nova)**<br>👤 [ShirkNeko1](https://github.com/ShirkNeko1) | SukiSU Nova：从 KernelSU 演化而来的内核级 root 方案，加入 KPM 支持、内置 Zygisk（NyaZygisk，无需单独装）、App Profile 权限沙盒和主题商店。<br><sub>Root 方案 · KernelSU 衍生 · 内置 Zygisk · KPM · App Profile</sub> | [Releases](https://github.com/SukiSU-Nova/SukiSU-Nova/releases)<br>🕒 2026-12-19 |
-| **[KernelSU-Next](https://github.com/KernelSU-Next/KernelSU-Next)**<br>👤 [KernelSU-Next](https://github.com/KernelSU-Next) | KernelSU 的分支续作：保留内核层 su 与权限管理，模块系统改为基于 metamodule 的可插拔架构，支持非 GKI 与 GKI 内核。<br><sub>KernelSU 分支 · 内核 root · metamodule · 非 GKI / GKI · 活跃更新</sub> | [Releases](https://github.com/KernelSU-Next/KernelSU-Next/releases)<br>🕒 2026-12-30 |
-| **[BakaSU](https://github.com/Baka-SU/BakaSU)**<br>👤 [AlexLiuDev233](https://github.com/AlexLiuDev233) | BakaSU（原 ReSukiSU）：KernelSU 的下游分支，加入个人改动，支持非 GKI 和 GKI 1.0 内核，metamodule 模块系统与 App Profile。<br><sub>Root 方案 · KernelSU 衍生 · 非 GKI · GKI 1.0 · metamodule</sub> | [Releases](https://github.com/Baka-SU/BakaSU/releases)<br>🕒 2026-12-29 |
-
-### APatch
-
-| 项目 | 介绍 · 特点 | 发行 · 更新 |
-|---|---|---|
-| **[APatch](https://github.com/bmax121/APatch)**<br>👤 [bmax121](https://github.com/bmax121) | 基于内核补丁的 root 方案：通过 KernelPatch 给内核打补丁拿到 root，不必依赖设备内核源码；支持类似 Magisk 的 APM 模块与可向内核注入代码的 KPM 模块，管理器界面由 KernelSU 派生而来。<br><sub>内核 root · KernelPatch · APM / KPM · 免内核源码 · Kotlin</sub> | [Releases](https://github.com/bmax121/APatch/releases)<br>🕒 2026-12-22 |
-
-### Xposed 框架
-
-| 项目 | 介绍 · 特点 | 发行 · 更新 |
-|---|---|---|
-| **[LSPosed](https://github.com/LSPosed/LSPosed)**<br>👤 [yujincheng08](https://github.com/yujincheng08) | LSPosed Framework：基于 LSPlant 的 ART Hook 框架，以 Riru/Zygisk 模块形式运行，提供与经典 Xposed 一致的 API。不改动 APK 就能让模块改变系统和应用行为，是安卓增强模块生态的基石。<br><sub>Hook 框架 · Xposed 继承 · LSPosed · Zygisk · ART Hook</sub> | [Releases](https://github.com/LSPosed/LSPosed/releases)<br>🕒 2026-12-29 |
-| **[LSPatch](https://github.com/LSPosed/LSPatch)** <sup>🗄️ 已归档</sup><br>👤 [Dr-TSNG](https://github.com/Dr-TSNG) | LSPatch：从 LSPosed 延伸的免 root Xposed 框架，通过重打包 APK 注入实现模块功能，适合没有 root 的设备。<br><sub>免 Root · Xposed 框架 · APK 注入 · LSPosed 衍生</sub> | [Releases](https://github.com/LSPosed/LSPatch/releases)<br>🕒 2023-12-13 |
-
-### Zygisk 实现
-
-| 项目 | 介绍 · 特点 | 发行 · 更新 |
-|---|---|---|
-| **[ZygiskNext](https://github.com/Dr-TSNG/ZygiskNext)**<br>👤 [Dr-TSNG](https://github.com/Dr-TSNG) | ZygiskNext：独立实现的 Zygisk，给 KernelSU 提供 Zygisk API，也可替代 Magisk 内置 Zygisk（需关闭 Magisk 自带）。是 LSPosed 等框架在 KSU 上运行的基础。<br><sub>Zygisk 实现 · KernelSU · LSPosed 基础 · 独立模块</sub> | [Releases](https://github.com/Dr-TSNG/ZygiskNext/releases)<br>🕒 2026-12-29 |
-
-### 内核级隐藏（SuSFS）
-
-| 项目 | 介绍 · 特点 | 发行 · 更新 |
-|---|---|---|
-| **[susfs4ksu](https://gitlab.com/simonpunk/susfs4ksu)** <sup>GitLab</sup><br>👤 [simonpunk](https://gitlab.com/simonpunk) | SUSFS（susfs4ksu）官方仓库：面向 KernelSU 的内核级 root 隐藏与路径伪装方案，按内核版本维护 kernel-4.14 等分支的补丁和 userspace 工具，支持隐藏挂载、inode 与进程信息等；Rely 内核里的 SUSFS v2.4.0 就是从这里适配来的。<br><sub>SUSFS 官方源 · 内核级隐藏 · KernelSU · 4.14 等分支 · C / Shell</sub> | [下载页](https://gitlab.com/simonpunk/susfs4ksu/-/releases)<br>🕒 2024-10-16 |
-| **[susfs4ksu-module](https://github.com/sidex15/susfs4ksu-module)**<br>👤 [sidex15](https://github.com/sidex15) | susfs4ksu：给打了 SUSFS 补丁的内核用的 KernelSU 模块，安装 ksu_susfs / sus_su 用户态工具和与内核通信的脚本，在内核层实现 root 隐藏（需 SUSFS 1.5.2+ 内核）。<br><sub>Root 隐藏 · SUSFS · KernelSU 模块 · 内核层隐藏 · 防检测</sub> | [Releases](https://github.com/sidex15/susfs4ksu-module/releases)<br>🕒 2026-12-22 |
-| **[BRENE](https://github.com/lvdao222/BRENE)**<br>👤 [lvdao222](https://github.com/lvdao222) | BRENE 中文版：SuSFS WebUI 的汉化 fork，加了 English / 简体中文 语言切换（跟随上游更新），AGPL-3.0 协议。<br><sub>Root 隐藏 · SuSFS WebUI · 中文汉化 · 语言切换 · AGPL</sub> | [Releases](https://github.com/lvdao222/BRENE/releases)<br>🕒 2026-12-25 |
-| **[ReSuSFS](https://github.com/KernelSU-Modules-Repo/ReSuSFS)** <sup>🗄️ 已归档</sup><br>👤 [ahmed-alnassif](https://github.com/ahmed-alnassif) | ReSuSFS：把 SuSFS 变成开箱即用的 KernelSU 模块 + WebUI，内置防检测/隐藏脚本，一键强隐藏，还提供脚本管理器给高级用户，全在 WebUI 里操作。<br><sub>Root 隐藏 · KernelSU 模块 · SuSFS · WebUI · 一键隐藏</sub> | [Releases](https://github.com/KernelSU-Modules-Repo/ReSuSFS/releases)<br>🕒 2026-09-12 |
-
-### VFS 路径重定向
-
-| 项目 | 介绍 · 特点 | 发行 · 更新 |
-|---|---|---|
-| **[nomount](https://github.com/maxsteeel/nomount)**<br>👤 [maxsteeel](https://github.com/maxsteeel) | NoMount：面向 Android 内核的 VFS 路径重定向框架（metamodule）。不同于 Magic Mount/OverlayFS 去改挂载表，它纯在内存中拦截路径解析和目录遍历，注入文件对系统和应用完全透明、不产生任何 mount 记录。<br><sub>内核框架 · VFS 重定向 · metamodule · 无 mount · Root 隐藏基础</sub> | [Releases](https://github.com/maxsteeel/nomount/releases)<br>🕒 2026-12-29 |
-
-### 性能与频率调节
-
-| 项目 | 介绍 · 特点 | 发行 · 更新 |
-|---|---|---|
-| **[mt6877_freq_cap](https://github.com/fenghao520/mt6877_freq_cap)**<br>👤 [fenghao520](https://github.com/fenghao520) | 天玑 920 / MT6877 的 KernelSU 限频模块：走 MTK PPM 原生通道限制 CPU 最高频，日用/游戏双场景自动切档，可自定义 16 个频点，支持熄屏解锁、刷新率管理与深度睡眠。<br><sub>KernelSU 模块 · CPU 限频 · MTK PPM · 日用 / 游戏 · 可自定义频点</sub> | [Releases](https://github.com/fenghao520/mt6877_freq_cap/releases)<br>🕒 2026-10-16 |
-| **[ruby-ultra-tune](https://github.com/official-Arvind/ruby-ultra-tune)**<br>👤 [official-Arvind](https://github.com/official-Arvind) | ruby（Redmi Note 12 Pro 5G，天玑1080 / MT6877）的省电与流畅度模块，兼容 Magisk / KernelSU / APatch 并带 WebUI；不抬高 CPU / GPU 最低频，按负载调 120Hz 与热控，侧重空闲省电和触控响应。<br><sub>KernelSU 模块 · MT6877 · 120Hz 调校 · 热控 · WebUI</sub> | [Releases](https://github.com/official-Arvind/ruby-ultra-tune/releases)<br>🕒 2026-12-27 |
-
-### 安装器模块
-
-| 项目 | 介绍 · 特点 | 发行 · 更新 |
-|---|---|---|
-| **[InstallerX-Revived-AOSP-Module](https://github.com/ByteJuno/InstallerX-Revived-AOSP-Module)**<br>👤 [ByteJuno](https://github.com/ByteJuno) | Magisk / KernelSU / APatch 模块，把 InstallerX Revived 安装成系统默认包安装器（替换 com.android.packageinstaller）。GitHub Actions 每 6 小时同步上游最新版，签名后打包成 AOSP 目录结构。<br><sub>安装器替换 · Magisk/KSU 模块 · InstallerX · 系统应用 · 自动同步</sub> | [Releases](https://github.com/ByteJuno/InstallerX-Revived-AOSP-Module/releases)<br>🕒 2026-12-16 |
-
-### 桌面与系统界面
-
-| 项目 | 介绍 · 特点 | 发行 · 更新 |
-|---|---|---|
-| **[PixelLauncherEnhanced](https://github.com/Mahmud0808/PixelLauncherEnhanced)**<br>👤 [Mahmud0808](https://github.com/Mahmud0808) | Pixel Launcher Enhanced：Xposed 模块，解锁 Pixel Launcher（也完整支持 Launcher3）的各种隐藏功能，自定义桌面外观、图标、手势等，minimal  effort 增强桌面体验。<br><sub>桌面增强 · Xposed 模块 · Pixel Launcher · Launcher3 · 自定义</sub> | [Releases](https://github.com/Mahmud0808/PixelLauncherEnhanced/releases)<br>🕒 2026-12-28 |
-| **[PixelXpert-Next](https://github.com/anirudhgupta109/PixelXpert-Next)**<br>👤 [anirudhgupta109](https://github.com/anirudhgupta109) | PixelXpert-Next：原 PixelXpert 停更后的续作，Xposed + Magisk/KSU 混合模块，给 Pixel 原生 ROM（Android 17+）深度自定义 SystemUI 等，原项目归档后继续维护。<br><sub>系统增强 · Xposed+Magisk · Pixel ROM · SystemUI · 续作维护</sub> | [Releases](https://github.com/anirudhgupta109/PixelXpert-Next/releases)<br>🕒 2026-12-27 |
-| **[AOSPStackingRecent](https://github.com/C70246247/AOSPStackingRecent)**<br>👤 [C70246247](https://github.com/C70246247) | AOSPStackingRecent：Xposed 模块，给 Launcher3 / Pixel Launcher 带来 iOS 风格的卡片堆叠式多任务效果，通过 Hook RecentsView 实现卡片层叠和缩放动画。支持 Android 12-16。<br><sub>多任务增强 · Xposed 模块 · iOS 堆叠 · 卡片动画 · Launcher3</sub> | [Releases](https://github.com/C70246247/AOSPStackingRecent/releases)<br>🕒 2026-05-31 |
-
-### 多任务与侧边栏
-
-| 项目 | 介绍 · 特点 | 发行 · 更新 |
-|---|---|---|
-| **[OneStep4](https://github.com/SangLuoCN/OneStep4)**<br>👤 [SangLuoCN](https://github.com/SangLuoCN) | OneStep4.0：面向 root / 系统特权环境的多应用桌面容器，延续锤子 One Step 的多窗口交互，自身作为系统 Home，主窗口+多个侧边小窗口+应用栏，快速切换真实应用。需 Magisk 模块/systemless 权限。<br><sub>多窗口容器 · 系统 Home · One Step 延续 · Magisk 模块 · 需 Root</sub> | [Releases](https://github.com/SangLuoCN/OneStep4/releases)<br>🕒 2026-08-11 |
-| **[NativeComplements](https://github.com/AIXINJUELUOAI/NativeComplements)**<br>👤 [AIXINJUELUOAI](https://github.com/AIXINJUELUOAI) | 类原生补全计划：给类原生 Android 补上日常功能——小窗、后台管理、游戏模式、弹幕通知、骚扰拦截、防摇一摇、防误触、控制中心调整等。原生设置风格，不依赖无障碍，需 LSPosed（libxposed API 101）。<br><sub>功能补全 · LSPosed 模块 · 类原生适配 · 小窗 · 骚扰拦截</sub> | [Releases](https://github.com/AIXINJUELUOAI/NativeComplements/releases)<br>🕒 2026-12-04 |
-| **[com.hyper.sidebar](https://github.com/Xposed-Modules-Repo/com.hyper.sidebar)**<br>👤 [LAOBILAXI233](https://github.com/LAOBILAXI233) | Van Step：把 SmartisanOS 的 One Step 侧边栏和 Big Bang 拆词以 LSPosed 模块形式带入 HyperOS。边缘滑出查看最近图片/文件/剪贴板并拖拽分享，点按文字炸裂成可点词语。<br><sub>LSPosed 模块 · One Step · Big Bang · HyperOS · 侧边栏</sub> | [Releases](https://github.com/Xposed-Modules-Repo/com.hyper.sidebar/releases)<br>🕒 2026-07-27 |
-
-### 系统动画美化
-
-| 项目 | 介绍 · 特点 | 发行 · 更新 |
-|---|---|---|
-| **[OpenAlive](https://github.com/Maga-King/OpenAlive)**<br>👤 [Maga-King](https://github.com/Maga-King) | OpenAlive：把 Flyme Alive 的息屏-锁屏-桌面连贯动画带到 ColorOS，含魅族动态壁纸、通知光效、Vivo/小米 Alive 壁纸（月球、雪山、地球等），锁屏编辑器加入魅族/澎湃/Vivo 时钟。<br><sub>锁屏美化 · 息屏动画 · 动态壁纸 · ColorOS · Alive 效果</sub> | [Releases](https://github.com/Maga-King/OpenAlive/releases)<br>🕒 2026-12-26 |
-
-### HyperOS 系统增强
-
-| 项目 | 介绍 · 特点 | 发行 · 更新 |
-|---|---|---|
-| **[HyperCeiler](https://github.com/ReChronoRain/HyperCeiler)**<br>👤 [ReChronoRain](https://github.com/ReChronoRain) | 澎湃 OS 的功能增强模块：在 LSPosed 中启用后开关状态栏、控制中心、桌面文件夹、手势与系统应用的众多定制项；当前基于 HyperOS 3（Android 16）适配，旧版 MIUI 需用 1.3.130 分支。<br><sub>LSPosed 模块 · HyperOS 增强 · 状态栏 / 控制中心 · 桌面与手势 · 功能开关</sub> | [Releases](https://github.com/ReChronoRain/HyperCeiler/releases)<br>🕒 2026-12-29 |
-
-### Kakashi · HyperOS 魔改
-
-| 项目 | 介绍 · 特点 | 发行 · 更新 |
-|---|---|---|
-| **[HyperOS-Rust-Launcher-Mod](https://gitlab.com/mods-center/HyperOS-Rust-Launcher-Mod)** <sup>GitLab</sup><br>👤 [Kakashi](https://gitlab.com/kakashi1v1) | Kakashi 面向 HyperOS 4 的新版桌面魔改：针对 Rust/Flutter 版 com.miui.home 做二进制补丁，附带 HyperLauncherExt 设置应用，可实时调整 Dock 背景与材质、柔光玻璃、搜索胶囊、图标 / 小组件 / 最近任务等；需 HyperOS 4 与 arm64，支持 Magisk / KernelSU / APatch。<br><sub>HyperOS 4 · Rust/Flutter 桌面 · HyperLauncherExt · Dock / 柔光玻璃 · 模块</sub> | [下载页](https://modscenter.org/modules/hyperos-rust-launcher-mod)<br>🕒 2026-12-25 |
-| **[HyperOS-Package-Installer](https://gitlab.com/mods-center/HyperOS-Package-Installer)** <sup>GitLab</sup><br>👤 [Kakashi](https://gitlab.com/kakashi1v1) | HyperOS 自带包安装器的魔改版：新 UI 展示更完整的应用信息，允许安装系统应用，去掉广告与弹窗，适配 HyperOS 4（5.5.4.0.0 底包）。<br><sub>HyperOS 4 · 新 UI · 系统应用安装 · 去广告 · 模块</sub> | [下载页](https://modscenter.org/modules/hyperos-package-installer)<br>🕒 2026-11-25 |
-| **[HyperOS-Theme-Manager](https://gitlab.com/mods-center/HyperOS-Theme-Manager)** <sup>GitLab</sup><br>👤 [Kakashi](https://gitlab.com/kakashi1v1) | HyperOS 主题应用魔改：可切换多个主题服务器、解锁付费主题与 AI 壁纸、导入第三方主题、启用超级图标和超级小组件，并给低端机开放高端机特性。<br><sub>主题服务器 · 付费主题 · AI 壁纸 · 超级图标/组件 · 模块</sub> | [下载页](https://modscenter.org/modules/hyperos-theme-manager)<br>🕒 2026-12-25 |
-| **[HyperOS-AOD](https://gitlab.com/mods-center/HyperOS-AOD)** <sup>GitLab</sup><br>👤 [Kakashi](https://gitlab.com/kakashi1v1) | HyperOS 息屏显示与锁屏编辑器魔改：全设备解锁杂志（景深）与动物风格、AI 动态壁纸、更多大号时钟、常亮 / 智能 AOD，并支持 IPS 屏幕。<br><sub>息屏显示 · 景深/动物样式 · AI 动态壁纸 · 大时钟 · 模块</sub> | [下载页](https://modscenter.org/modules/hyperos-aod)<br>🕒 2026-12-25 |
-| **[HyperOS-App-Vault](https://gitlab.com/mods-center/HyperOS-App-Vault)** <sup>GitLab</sup><br>👤 [Kakashi](https://gitlab.com/kakashi1v1) | HyperOS 负一屏（App Vault）魔改：解锁高端机小组件与功能，支持在线小组件实时翻译、小组件毛玻璃模糊与模糊强度调节，并扩展主屏小组件。<br><sub>负一屏 · 解锁高端组件 · 实时翻译 · 毛玻璃 · 模块</sub> | [下载页](https://modscenter.org/modules/hyperos-app-vault)<br>🕒 2026-12-25 |
-| **[HyperOS-Security-Center](https://gitlab.com/mods-center/HyperOS-Security-Center)** <sup>GitLab</sup><br>👤 [Kakashi](https://gitlab.com/kakashi1v1) | HyperOS 安全中心魔改：侧边栏加入剪贴板与 Circle to Search 快捷入口、保存短语、两栏布局；视频工具箱加睡眠定时 / 屏蔽通知 / 触摸锁定，支持自定义充电上限、游戏加速额外功能、按应用流量限制与系统应用 Wi-Fi 控制，并去除 root 与账号限制。<br><sub>安全中心 · 侧边栏/视频工具箱 · 充电上限 · Game Turbo · 模块</sub> | [下载页](https://modscenter.org/modules/hyperos-security-center)<br>🕒 2026-12-25 |
-| **[HyperOS-Screen-Recorder](https://gitlab.com/mods-center/HyperOS-Screen-Recorder)** <sup>GitLab</sup><br>👤 [Kakashi](https://gitlab.com/kakashi1v1) | HyperOS 录屏增强：解锁 120fps（原厂限制 90）、录制中暂停 / 继续，支持超级岛（增强 / 原版）与悬浮窗指示，录制时隐藏状态栏 / 通知 / 岛屿等元素、给视频套设备边框，还能在屏幕上涂鸦；提供 root 模块与 LSPosed（Recorder Plus）两种版本。<br><sub>120fps · 暂停/继续 · 超级岛控制 · 录制隐藏 · 模块 + LSPosed</sub> | [下载页](https://modscenter.org/modules/hyperos-screen-recorder)<br>🕒 2026-12-25 |
-| **[HyperOS-Screenshot-mod](https://gitlab.com/mods-center/HyperOS-Screenshot-mod)** <sup>GitLab</sup><br>👤 [Kakashi](https://gitlab.com/kakashi1v1) | HyperOS 截屏 / 截图编辑器魔改：给截图套任意机型边框、显示应用名胶囊、保存预设并在截屏时自动套用上次选项，不用每次手动进编辑器。<br><sub>截图编辑 · 设备边框 · 应用名胶囊 · 预设自动应用 · 模块</sub> | [下载页](https://modscenter.org/modules/hyperos-screenshot-mod)<br>🕒 2026-11-25 |
-| **[HyperOS-Launcher](https://gitlab.com/mods-center/HyperOS-Launcher)** <sup>GitLab</sup><br>👤 [Kakashi](https://gitlab.com/kakashi1v1) | HyperOS 2/3 桌面魔改（V7.5 为最终版）：小组件堆叠、任意应用超级图标、iOS 风格应用打开动画、图标形状、自适应 Dock 背景、自定义应用名、应用抽屉直接搜索、堆叠最近任务与更好模糊；HyperOS 4 请改用 Rust Launcher Mod。<br><sub>HyperOS 2/3 · 小组件堆叠 · 超级图标 · iOS 动画 · 模块</sub> | [下载页](https://modscenter.org/modules/hyperos-launcher)<br>🕒 2026-12-08 |
-| **[HyperOS-launcher-mod-lite](https://gitlab.com/mods-center/HyperOS-launcher-mod-lite)** <sup>GitLab</sup><br>👤 [Kakashi](https://gitlab.com/kakashi1v1) | HyperOS 桌面魔改的轻量版：面向低端设备优化应用打开动画，支持自定义网格、隐藏应用、堆叠最近任务与选择小组件提供器，保留部分主版本的小组件和性能调整。<br><sub>轻量版 · 低端机 · 自定义网格 · 隐藏应用 · 模块</sub> | [下载页](https://modscenter.org/modules/hyperos-launcher-mod-lite)<br>🕒 2026-11-25 |
-| **[Apk-Protection-Patch](https://gitlab.com/mods-center/Apk-Protection-Patch)** <sup>GitLab</sup><br>👤 [Kakashi](https://gitlab.com/kakashi1v1) | APK 保护补丁：在 Android 13+ 上移除系统对修改版 / 未签名 APK 的签名校验，让它们能作为系统应用运行；AOSP、HyperOS、ColorOS 等 ROM 通用，安装时按本机文件就地修改，也可以自己放 framework.jar / services.jar 让模块打补丁。多数 Mods Center 模块依赖它。<br><sub>去签名校验 · 系统应用 · HyperOS / ColorOS · 离线补丁 · 模块</sub> | [下载页](https://modscenter.org/modules/apk-protection-patch)<br>🕒 2026-12-05 |
-| **[Apk-Signature-Verification-Patch](https://gitlab.com/mods-center/Apk-Signature-Verification-Patch)** <sup>GitLab</sup><br>👤 [Kakashi](https://gitlab.com/kakashi1v1) | 彻底关闭 APK 签名校验：在设备上修改 framework.jar、services.jar 和可选的 miui-services.jar，让修改版应用可以直接安装，不必再装其他模块；支持 Android 16 与 ColorOS，工具全部内置可离线运行。<br><sub>关闭签名校验 · 直接安装修改版 · Android 16 · 离线 · 模块</sub> | [下载页](https://modscenter.org/modules/apk-signature-verification-patch)<br>🕒 2026-12-05 |
-| **[Package-Installer](https://gitlab.com/mods-center/Package-Installer)** <sup>GitLab</sup><br>👤 [Kakashi](https://gitlab.com/kakashi1v1) | 通用新 UI 包安装器：动画界面与 Monet 配色，拖动顶部胶囊展开应用详情，支持安装 .apks / .apkm、应用内更新与跳转应用信息页，不需要允许未知来源或登录小米账号；Android 17 可用。<br><sub>新 UI · Monet 配色 · .apks/.apkm · Android 17 · 模块</sub> | [下载页](https://modscenter.org/modules/package-installer)<br>🕒 2026-11-25 |
-| **[FPS-Limitation-Patcher](https://gitlab.com/mods-center/FPS-Limitation-Patcher)** <sup>GitLab</sup><br>👤 [Kakashi](https://gitlab.com/kakashi1v1) | FPS 限制解除补丁：安装时直接修改设备上的 PowerKeeper，去掉 MIUI/HyperOS 的帧率上限，让游戏更流畅；支持最高 Android 16。<br><sub>解锁帧率 · PowerKeeper · HyperOS / MIUI · Android 16 · 模块</sub> | [下载页](https://modscenter.org/modules/fps-limitation-patcher)<br>🕒 2026-11-25 |
-| **[iOS-Control-Center-HyperOS](https://gitlab.com/mods-center/iOS-Control-Center-HyperOS)** <sup>GitLab</sup><br>👤 [Kakashi](https://gitlab.com/kakashi1v1) | 把 HyperOS 控制中心换成 iOS 风格：连接 / 媒体 / Smart Hub 模块原地展开，果冻动画与开关动画可切换回原版，iOS 音量面板（可关）、玻璃模糊与可调半径、媒体输出设备显示、磁贴分组与 iOS 图标，长按页面进入编辑。<br><sub>iOS 控制中心 · 果冻动画 · 玻璃模糊 · iOS 音量面板 · 模块</sub> | [下载页](https://modscenter.org/modules/ios-control-center)<br>🕒 2026-12-25 |
-| **[ColorOS_Control_Center](https://gitlab.com/mods-center/ColorOS_Control_Center)** <sup>GitLab</sup><br>👤 [Kakashi](https://gitlab.com/kakashi1v1) | ColorOS 风格控制中心：方形可调整大小的磁贴、自由拖拽布局，声音 / 耳机 / 咖啡因磁贴、可调模糊半径、iOS 风格音量面板与动态音乐岛设置；HyperOS 4 适配（HyperOS 3 用 Releases 里的 V4）。<br><sub>ColorOS 风格 · 方形磁贴 · 自由布局 · 模糊调节 · 模块</sub> | [下载页](https://modscenter.org/modules/coloros-control-center)<br>🕒 2026-12-25 |
-| **[FreeStyle-Control-Center](https://gitlab.com/mods-center/FreeStyle-Control-Center)** <sup>GitLab</sup><br>👤 [Kakashi](https://gitlab.com/kakashi1v1) | 解锁 HyperOS FreeStyle 控制中心：任意磁贴可换成不同样式，媒体播放器可展开，扩展电源菜单（Xiaomi.eu 也可用），新增 5G 与重启 SystemUI 磁贴，HyperOS 4 上为每种磁贴样式加毛玻璃；支持 HyperOS 3/4。<br><sub>FreeStyle 控制中心 · 磁贴样式 · 扩展电源菜单 · 5G/RestartUI · 模块</sub> | [下载页](https://modscenter.org/modules/freestyle-control-center)<br>🕒 2026-11-25 |
-| **[Enhanced-keyboard-unlocker](https://gitlab.com/mods-center/Enhanced-keyboard-unlocker)** <sup>GitLab</sup><br>👤 [Kakashi](https://gitlab.com/kakashi1v1) | 解锁 MIUI/HyperOS 增强输入法工具栏，让 Gboard 等第三方输入法也能用：常用栏加入助手与笔记快捷，短语面板颜色跟随键盘，修复 Gboard 底栏颜色并减少 Global ROM 键盘下方空白，可选移除下箭头。<br><sub>输入法工具栏 · Gboard 支持 · 短语面板 · 底栏配色 · 模块</sub> | [下载页](https://modscenter.org/modules/enhanced-keyboard-unlocker)<br>🕒 2026-11-25 |
-
-### Kakashi · MIUI 旧版 Mod
-
-| 项目 | 介绍 · 特点 | 发行 · 更新 |
-|---|---|---|
-| **[Miui_Launcher_Mod](https://gitlab.com/mods-center/Miui_Launcher_Mod)** <sup>GitLab</sup><br>👤 [Kakashi](https://gitlab.com/kakashi1v1) | 旧版 MIUI 13–14 桌面魔改（基于 CN 版）：新 UI 与大量额外选项，测试覆盖 Global/CN/EU ROM；属于 Legacy 项目，Android 11+ 与 Magisk 使用。<br><sub>Legacy · MIUI · MIUI 13–14 · 新 UI · 多区域 ROM · 模块</sub> | [下载页](https://modscenter.org/modules/miui-launcher-mod)<br>🕒 2026-11-25 |
-| **[Lawnchair_Mod](https://gitlab.com/mods-center/Lawnchair_Mod)** <sup>GitLab</sup><br>👤 [Kakashi](https://gitlab.com/kakashi1v1) | 给 MIUI 12–13 或 AOSP（Android 11/12）用的 Lawnchair 系统桌面魔改：附带 LawnExtension 设置应用控制更多偏好，可切换主题图标包，安装时选择 MIUI 或 AOSP。<br><sub>Legacy · MIUI · Lawnchair · LawnExtension · 主题图标包 · 模块</sub> | [下载页](https://modscenter.org/modules/lawnchair-mod)<br>🕒 2026-11-25 |
-
-### 来电与通知
-
-| 项目 | 介绍 · 特点 | 发行 · 更新 |
-|---|---|---|
-| **[CallerID_Module](https://github.com/aksb/CallerID_Module)**<br>👤 [aksb](https://github.com/aksb) | 来电识别/拦截 LSPosed 模块：无需 API Key，解析百度号码查询页，来电弹悬浮窗显示归属地、骚扰标记、企业名称，内置企业号码库本地秒回，可联动 SpamBlocker 拦截骚扰电话。<br><sub>来电识别 · LSPosed 模块 · 骚扰拦截 · 归属地 · 悬浮窗</sub> | [Releases](https://github.com/aksb/CallerID_Module/releases)<br>🕒 2026-10-26 |
-| **[StatusNotificationFold](https://github.com/leyodr9000/StatusNotificationFold)**<br>👤 [leyodr9000](https://github.com/leyodr9000) | 状态通知折叠：给 PixelOS Android 17 通知栏加一个可展开的"状态通知"区，长按通知可收纳进去，按通知渠道保存，点铃铛展开/收起。适配小米 15。<br><sub>通知增强 · LSPosed 模块 · PixelOS 17 · 通知收纳 · SystemUI</sub> | [Releases](https://github.com/leyodr9000/StatusNotificationFold/releases)<br>🕒 2026-12-05 |
-
-### 小米推送
-
-| 项目 | 介绍 · 特点 | 发行 · 更新 |
-|---|---|---|
-| **[MiPushFramework-Unified_Push_Broker](https://github.com/WeiguangTWK/MiPushFramework-Unified_Push_Broker)**<br>👤 [WeiguangTWK](https://github.com/WeiguangTWK) | MiPushFramework：让非 MIUI 系统也能用上小米系统级推送的框架，适配 Neko-LineageOS 的 Push Broker API。App 无需常驻后台即可收推送，更省电省内存。<br><sub>推送框架 · 小米推送 · 非 MIUI · 省电 · Push Broker</sub> | [Releases](https://github.com/WeiguangTWK/MiPushFramework-Unified_Push_Broker/releases)<br>🕒 2026-07-11 |
-
-### 小米云服务
-
-| 项目 | 介绍 · 特点 | 发行 · 更新 |
-|---|---|---|
-| **[micloud-on-anything](https://github.com/flben233/micloud-on-anything)**<br>👤 [flben233](https://github.com/flben233) | Xiaomi Cloud Port Pipeline：把小米 17（HyperOS 3 / Android 16）的小米云服务、相册、录音机移植到任意 AOSP Android 16 设备的 Magisk/KSU 模块构建流水线，含账号 dex 补丁、相册替换、云同步验证。<br><sub>小米云移植 · Magisk/KSU 模块 · AOSP 适配 · 相册云同步 · 构建流水线</sub> | [Releases](https://github.com/flben233/micloud-on-anything/releases)<br>🕒 2026-10-20 |
-| **[miui-cloud-fix](https://github.com/Xcge/miui-cloud-fix)**<br>👤 [Xcge](https://github.com/Xcge) | 小米云服务/相册 PixelOS 适配模块：针对小米 14 Ultra + PixelOS（Android 17），刷入一个 zip 就自动完成账号可见性、权限放行、开机保护等全部补丁，让云服务登录和相册自动同步正常工作。<br><sub>云服务适配 · PixelOS 模块 · 小米相册同步 · 免手动改库 · 刷入即用</sub> | [Releases](https://github.com/Xcge/miui-cloud-fix/releases)<br>🕒 2026-12-26 |
-
-### 小米 AI 适配
-
-| 项目 | 介绍 · 特点 | 发行 · 更新 |
-|---|---|---|
-| **[xiaoi-plus](https://github.com/xuanyuanluoxue/xiaoi-plus)**<br>👤 [xuanyuanluoxue](https://github.com/xuanyuanluoxue) | 小爱同学+：只在自己设备生效的 LSPosed 模块，给小米"超级小爱"换模型、加标记、留本机 MCP 能力桥接口。不修改/重打包/分发小爱任何代码。0.x 预览版。<br><sub>LSPosed 模块 · 小爱同学 · 换模型 · MCP 能力桥 · 预览版</sub> | [Releases](https://github.com/xuanyuanluoxue/xiaoi-plus/releases)<br>🕒 2026-12-29 |
-
-### 钱包与登录适配
-
-| 项目 | 介绍 · 特点 | 发行 · 更新 |
-|---|---|---|
-| **[nfc-wallet-compat](https://github.com/jimmywang620/nfc-wallet-compat)**<br>👤 [jimmywang620](https://github.com/jimmywang620) | OPPO / 一加钱包 AOSP 兼容模块：在类原生 ROM 上运行 OPPO 钱包并支持 NFC 交通卡，补齐 ColorOS 私有框架缺失的兼容行为。已在一加 Ace 3 + PixelOS 验证开卡和刷卡。<br><sub>NFC 兼容 · 钱包适配 · 类原生 ROM · 交通卡 · PixelOS 验证</sub> | [Releases](https://github.com/jimmywang620/nfc-wallet-compat/releases)<br>🕒 2026-12-06 |
-| **[AliLoginCompat](https://github.com/LIghtJUNction/AliLoginCompat)**<br>👤 [LIghtJUNction](https://github.com/LIghtJUNction) | AliLoginCompat（实验版）：LSPosed / Vector 模块，把淘宝拒绝访问的全屏页收起成可关闭的小悬浮球，并提供匹配安全库的 WUA 状态改写实验，尝试解决自动退登。仅兼容性实验，不改账号/设备标识。<br><sub>LSPosed 模块 · 淘宝适配 · 悬浮球 · 登录兼容 · 实验性</sub> | [Releases](https://github.com/LIghtJUNction/AliLoginCompat/releases)<br>🕒 2026-12-13 |
 
 
 ---
