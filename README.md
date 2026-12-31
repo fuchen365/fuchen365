@@ -4,7 +4,7 @@
 
 **开发资源库**
 
-面向个人开发者与愿意自己动手的人：沿设备与系统、应用与生态、开发与建站、服务与自托管、AI 与大模型五个领域整理开源项目，另设「闭源免费推荐」收录少量精干、克制的闭源小工具；类原生 ROM、内核与设备专题独立成页，分类、专题、平台与标签相互交叉。
+五个领域整理开源项目，另附少量精干闭源免费工具。
 
 <p><sub>开源资源库 · 个人开发者 · Dev Tools · Apps · AI · FOSS</sub></p>
 
@@ -15,8 +15,8 @@
 [![Dev & Build](https://img.shields.io/badge/Dev%20%26%20Build-38-79c0ff?style=for-the-badge)](https://fuchen365.github.io/cat/build.html)
 [![Self Host](https://img.shields.io/badge/Self%20Host-26-f0883e?style=for-the-badge)](https://fuchen365.github.io/cat/selfhost.html)
 [![Flash Tools](https://img.shields.io/badge/Flash%20Tools-37-39c5cf?style=for-the-badge)](https://fuchen365.github.io/cat/tools.html)
-[![APP](https://img.shields.io/badge/APP-118-3fb950?style=for-the-badge)](https://fuchen365.github.io/cat/apps.html)
-[![闭源免费推荐](https://img.shields.io/badge/%E9%97%AD%E6%BA%90%E5%85%8D%E8%B4%B9%E6%8E%A8%E8%8D%90-34-80868b?style=for-the-badge)](https://fuchen365.github.io/cat/closed.html)
+[![APP](https://img.shields.io/badge/APP-119-3fb950?style=for-the-badge)](https://fuchen365.github.io/cat/apps.html)
+[![闭源免费推荐](https://img.shields.io/badge/%E9%97%AD%E6%BA%90%E5%85%8D%E8%B4%B9%E6%8E%A8%E8%8D%90-41-80868b?style=for-the-badge)](https://fuchen365.github.io/cat/closed.html)
 [![Device](https://img.shields.io/badge/Redmi%20Note%2011%20Pro-30-1f6feb?style=for-the-badge)](https://fuchen365.github.io/device.html)
 [![MT6877](https://img.shields.io/badge/MT6877-47-ffa657?style=for-the-badge)](https://fuchen365.github.io/mt6877.html)
 [![AOSP](https://img.shields.io/badge/AOSP-116-d29922?style=for-the-badge)](https://fuchen365.github.io/aosp.html)
@@ -24,7 +24,7 @@
 [![HyperOS Mods](https://img.shields.io/badge/HyperOS%20Mods-19-db61a2?style=for-the-badge)](https://fuchen365.github.io/mods.html)
 [![Cross OS](https://img.shields.io/badge/Cross%20OS-25-6cb6ff?style=for-the-badge)](https://fuchen365.github.io/crossos.html)
 [![F-Droid](https://img.shields.io/badge/F-Droid-45-3fb950?style=for-the-badge)](https://fuchen365.github.io/fdroid.html)
-[![Picks](https://img.shields.io/badge/Picks-68-e3b341?style=for-the-badge)](https://fuchen365.github.io/picks.html)
+[![Picks](https://img.shields.io/badge/Picks-75-e3b341?style=for-the-badge)](https://fuchen365.github.io/picks.html)
 [![Web](https://img.shields.io/badge/Web-22-6cb6ff?style=for-the-badge)](https://fuchen365.github.io/web.html)
 [![Server](https://img.shields.io/badge/Server-55-a5d6ff?style=for-the-badge)](https://fuchen365.github.io/server.html)
 [![Local AI](https://img.shields.io/badge/Local%20AI-54-d2a8ff?style=for-the-badge)](https://fuchen365.github.io/localai.html)
@@ -54,7 +54,7 @@
 - [HyperOS / MIUI 魔改模块（19）](https://fuchen365.github.io/mods.html)
 - [跨系统运行 · iOS / Android / HarmonyOS（25）](https://fuchen365.github.io/crossos.html)
 - [F-Droid（45）](https://fuchen365.github.io/fdroid.html)
-- [特色应用收集（68）](https://fuchen365.github.io/picks.html)
+- [特色应用收集（75）](https://fuchen365.github.io/picks.html)
 - [静态站点与建站（22）](https://fuchen365.github.io/web.html)
 - [服务器与编译链（55）](https://fuchen365.github.io/server.html)
 - [本地 AI 与编码（54）](https://fuchen365.github.io/localai.html)
@@ -65,8 +65,8 @@
 - [App 开发 · 建站 · 服务器（38）](https://fuchen365.github.io/cat/build.html)
 - [自托管与组网（26）](https://fuchen365.github.io/cat/selfhost.html)
 - [刷机与系统工具（37）](https://fuchen365.github.io/cat/tools.html)
-- [日常应用（118）](https://fuchen365.github.io/cat/apps.html)
-- [闭源免费（34）](https://fuchen365.github.io/cat/closed.html)
+- [日常应用（119）](https://fuchen365.github.io/cat/apps.html)
+- [闭源免费（41）](https://fuchen365.github.io/cat/closed.html)
 
 - [标签索引 · 交叉浏览](https://fuchen365.github.io/tags.html) · [最近更新](https://fuchen365.github.io/updates.html) · [完整清单](https://fuchen365.github.io/projects.html) · [RSS 订阅](https://fuchen365.github.io/feed.xml)
 <!-- NAV:END -->
