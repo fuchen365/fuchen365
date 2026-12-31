@@ -9,8 +9,8 @@ Redmi Note 11 Pro（pissarro / MT6877）的类原生内核与 ROM 是这里的�
 <p><sub>pissarro · MT6877 · Kernel 4.14/4.19/6.x · HyperOS Port · FOSS</sub></p>
 
 <!-- BADGES:START -->
-[![All](https://img.shields.io/badge/Total-534-24292f?style=for-the-badge)](https://fuchen365.github.io/)
-[![AI](https://img.shields.io/badge/AI-26-d2a8ff?style=for-the-badge)](https://fuchen365.github.io/cat/ai.html)
+[![All](https://img.shields.io/badge/Total-553-24292f?style=for-the-badge)](https://fuchen365.github.io/)
+[![AI](https://img.shields.io/badge/AI-45-d2a8ff?style=for-the-badge)](https://fuchen365.github.io/cat/ai.html)
 [![Dev Tools](https://img.shields.io/badge/Dev%20Tools-125-58a6ff?style=for-the-badge)](https://fuchen365.github.io/cat/dev.html)
 [![Dev & Build](https://img.shields.io/badge/Dev%20%26%20Build-38-79c0ff?style=for-the-badge)](https://fuchen365.github.io/cat/build.html)
 [![Self Host](https://img.shields.io/badge/Self%20Host-22-f0883e?style=for-the-badge)](https://fuchen365.github.io/cat/selfhost.html)
@@ -27,7 +27,7 @@ Redmi Note 11 Pro（pissarro / MT6877）的类原生内核与 ROM 是这里的�
 [![Picks](https://img.shields.io/badge/Picks-35-e3b341?style=for-the-badge)](https://fuchen365.github.io/picks.html)
 [![Web](https://img.shields.io/badge/Web-22-6cb6ff?style=for-the-badge)](https://fuchen365.github.io/web.html)
 [![Server](https://img.shields.io/badge/Server-38-a5d6ff?style=for-the-badge)](https://fuchen365.github.io/server.html)
-[![Local AI](https://img.shields.io/badge/Local%20AI-26-d2a8ff?style=for-the-badge)](https://fuchen365.github.io/localai.html)
+[![Local AI](https://img.shields.io/badge/Local%20AI-45-d2a8ff?style=for-the-badge)](https://fuchen365.github.io/localai.html)
 [![Reverse](https://img.shields.io/badge/Reverse-23-ff7b72?style=for-the-badge)](https://fuchen365.github.io/reverse.html)
 [![Rust](https://img.shields.io/badge/Rust-101-f0883e?style=for-the-badge)](https://fuchen365.github.io/rust.html)
 <!-- BADGES:END -->
@@ -57,10 +57,10 @@ Redmi Note 11 Pro（pissarro / MT6877）的类原生内核与 ROM 是这里的�
 - [特色应用收集（35）](https://fuchen365.github.io/picks.html)
 - [静态站点与建站（22）](https://fuchen365.github.io/web.html)
 - [服务器与编译链（38）](https://fuchen365.github.io/server.html)
-- [本地 AI 与编码（26）](https://fuchen365.github.io/localai.html)
+- [本地 AI 与编码（45）](https://fuchen365.github.io/localai.html)
 - [Android 逆向与调试（23）](https://fuchen365.github.io/reverse.html)
 - [Rust 项目与生态（101）](https://fuchen365.github.io/rust.html)
-- [AI 与大模型（26）](https://fuchen365.github.io/cat/ai.html)
+- [AI 与大模型（45）](https://fuchen365.github.io/cat/ai.html)
 - [开发者工具与基础设施（125）](https://fuchen365.github.io/cat/dev.html)
 - [App 开发 · 建站 · 服务器（38）](https://fuchen365.github.io/cat/build.html)
 - [自托管与组网（22）](https://fuchen365.github.io/cat/selfhost.html)
