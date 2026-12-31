@@ -4,9 +4,9 @@
 
 **开发资源库**
 
-Redmi Note 11 Pro（pissarro / MT6877）的类原生内核与 ROM 是这里的主线，顺带整理 MT6877 同平台机型的源码、设备树与固件；其余按 F-Droid、刷机与系统工具、AOSP、移植复刻、跨系统运行及开发建站分列，分类、专题与标签可交叉查找。
+面向个人开发者与愿意自己动手的人：按设备与系统、应用与生态、开发与建站、服务与自托管、AI 与大模型五个领域收录项目；类原生 ROM、内核与设备专题独立成页，分类、专题、平台与标签相互交叉。
 
-<p><sub>pissarro · MT6877 · Kernel 4.14/4.19/6.x · HyperOS Port · FOSS</sub></p>
+<p><sub>开源资源库 · 个人开发者 · Dev Tools · Apps · AI · FOSS</sub></p>
 
 <!-- BADGES:START -->
 [![All](https://img.shields.io/badge/Total-604-24292f?style=for-the-badge)](https://fuchen365.github.io/)
