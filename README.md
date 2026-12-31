@@ -4,7 +4,7 @@
 
 **开发资源库**
 
-五个领域整理开源项目，另附少量精干闭源免费工具。
+五个领域整理实用开源项目，另附少量实用的闭源免费工具。
 
 <p><sub>开源资源库 · 个人开发者 · Dev Tools · Apps · AI · FOSS</sub></p>
 
@@ -14,9 +14,9 @@
 [![Dev Tools](https://img.shields.io/badge/Dev%20Tools-157-58a6ff?style=for-the-badge)](https://fuchen365.github.io/cat/dev.html)
 [![Dev & Build](https://img.shields.io/badge/Dev%20%26%20Build-39-79c0ff?style=for-the-badge)](https://fuchen365.github.io/cat/build.html)
 [![Self Host](https://img.shields.io/badge/Self%20Host-26-f0883e?style=for-the-badge)](https://fuchen365.github.io/cat/selfhost.html)
-[![闭源免费工具](https://img.shields.io/badge/%E9%97%AD%E6%BA%90%E5%85%8D%E8%B4%B9%E5%B7%A5%E5%85%B7-41-80868b?style=for-the-badge)](https://fuchen365.github.io/cat/closed.html)
 [![APP](https://img.shields.io/badge/APP-120-3fb950?style=for-the-badge)](https://fuchen365.github.io/cat/apps.html)
-[![Flash Tools](https://img.shields.io/badge/Flash%20Tools-37-39c5cf?style=for-the-badge)](https://fuchen365.github.io/cat/tools.html)
+[![F-Droid](https://img.shields.io/badge/F-Droid-45-3fb950?style=for-the-badge)](https://fuchen365.github.io/cat/fdroid.html)
+[![闭源免费工具](https://img.shields.io/badge/%E9%97%AD%E6%BA%90%E5%85%8D%E8%B4%B9%E5%B7%A5%E5%85%B7-41-80868b?style=for-the-badge)](https://fuchen365.github.io/cat/closed.html)
 [![Local AI](https://img.shields.io/badge/Local%20AI-55-d2a8ff?style=for-the-badge)](https://fuchen365.github.io/localai.html)
 [![Web](https://img.shields.io/badge/Web-22-6cb6ff?style=for-the-badge)](https://fuchen365.github.io/web.html)
 [![Server](https://img.shields.io/badge/Server-55-a5d6ff?style=for-the-badge)](https://fuchen365.github.io/server.html)
@@ -64,9 +64,9 @@
 - [开发者工具与基础设施（157）](https://fuchen365.github.io/cat/dev.html)
 - [App 开发 · 建站 · 服务器（39）](https://fuchen365.github.io/cat/build.html)
 - [自托管与组网（26）](https://fuchen365.github.io/cat/selfhost.html)
-- [闭源免费（41）](https://fuchen365.github.io/cat/closed.html)
 - [日常应用（120）](https://fuchen365.github.io/cat/apps.html)
-- [刷机与系统工具（37）](https://fuchen365.github.io/cat/tools.html)
+- [F-Droid（45）](https://fuchen365.github.io/cat/fdroid.html)
+- [闭源免费（41）](https://fuchen365.github.io/cat/closed.html)
 
 - [标签索引 · 交叉浏览](https://fuchen365.github.io/tags.html) · [最近更新](https://fuchen365.github.io/updates.html) · [完整清单](https://fuchen365.github.io/projects.html) · [RSS 订阅](https://fuchen365.github.io/feed.xml)
 <!-- NAV:END -->
