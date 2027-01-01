@@ -2,9 +2,9 @@
 
 <h1><a href="https://fuchen365.github.io" style="color:inherit;text-decoration:none">fuchen365</a></h1>
 
-**装了就用的软件清单**
+**资源收集站**
 
-只收能直接装、打开就用的东西。要折腾的（刷机、内核、开发库、自托管）单独放在专题里。
+收集平时用到的软件、应用和工具，按类别整理。
 
 <p><sub>Android · Windows · macOS · Linux · AI 客户端 · FOSS</sub></p>
 
@@ -28,9 +28,8 @@
 
 </div>
 
-> **怎么逛**
-> 首页只放三类：AI 客户端、Android 应用、电脑软件，点卡片上的「F-Droid / Releases / 官网下载」直接拿包。
-> 需要 Root、刷机、编译、自建服务的，在 [专题目录](https://fuchen365.github.io/topics/) 里；每个专题页都带搜索、平台与获取方式筛选。
+> 首页按类别列出收集到的软件与应用，点卡片上的「F-Droid / Releases / 官网下载」可前往下载页。
+> 按主题整理的内容在 [专题目录](https://fuchen365.github.io/topics/) 里，每个专题页都带搜索、平台与获取方式筛选。
 
 <!-- NAV:START -->
 ### 专题
@@ -40,7 +39,7 @@
 - [开发与命令行（256）](https://fuchen365.github.io/topics/dev.html)
 - [自托管服务（35）](https://fuchen365.github.io/topics/selfhost.html)
 
-### 原有专题
+### 其他专题
 
 - [AOSP 与类原生](https://fuchen365.github.io/topics/aosp.html)
 - [移植与复刻](https://fuchen365.github.io/topics/port.html)
